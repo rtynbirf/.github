@@ -1,9 +1,9 @@
 {
- "generated": "2026-11-23T15:24:22.220376+00:00",
- "run_id": "45204836778",
- "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 33",
- "public_repos": 33,
- "public_hole_repos": 33,
+ "generated": "2026-11-30T16:14:06.282368+00:00",
+ "run_id": "46459478162",
+ "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 28",
+ "public_repos": 28,
+ "public_hole_repos": 28,
  "active_wave_repos": 47,
  "private_billing_frozen": 0,
  "private_hole_flags": 0,
@@ -25,7 +25,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/28 uses без SHA-пина",
+    "T24: 5/29 uses без SHA-пина",
     "T25: 1 пустых файлов: records.jsonl"
    ],
    "info": {}
@@ -46,7 +46,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/6 uses без SHA-пина"
+    "T24: 5/7 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -66,7 +66,48 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 6/6 uses без SHA-пина"
+    "T24: 7/7 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/factum",
+   "holes": [
+    "флаг allow_squash_merge≠канон",
+    "флаг allow_rebase_merge≠канон",
+    "флаг delete_branch_on_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "projects включён",
+    "secret scanning выкл",
+    "push protection выкл",
+    "dependabot-алерты выкл",
+    "автофиксы выкл",
+    "main не защищён"
+   ],
+   "notes": [
+    "T24: 9/9 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/genesis-v05",
+   "holes": [
+    "флаг allow_squash_merge≠канон",
+    "флаг allow_rebase_merge≠канон",
+    "флаг delete_branch_on_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "secret scanning выкл",
+    "push protection выкл",
+    "dependabot-алерты выкл",
+    "автофиксы выкл",
+    "main не защищён"
+   ],
+   "notes": [
+    "T24: 4/4 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -86,7 +127,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/30 uses без SHA-пина"
+    "T24: 5/31 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -106,7 +147,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/11 uses без SHA-пина"
+    "T24: 5/12 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -126,7 +167,8 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 8/22 uses без SHA-пина"
+    "PR открытых: 5: #13 Bump actions/checkout from 4 to 7; #12 Bump actions/upload-artifact from 4 to 7; #11 Bump github/codeql-action/init from 4.39.3 to 4.39; #10 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #9 Bump github/codeql-action/upload-sarif from 4.39.3",
+    "T24: 9/23 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -146,7 +188,30 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/6 uses без SHA-пина"
+    "T24: 5/7 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/lex-domus",
+   "holes": [
+    "флаг allow_squash_merge≠канон",
+    "флаг allow_rebase_merge≠канон",
+    "флаг delete_branch_on_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "topics=0 (канон 5–15)",
+    "projects включён",
+    "wiki включён",
+    "secret scanning выкл",
+    "push protection выкл",
+    "dependabot-алерты выкл",
+    "автофиксы выкл",
+    "main не защищён"
+   ],
+   "notes": [
+    "T24: 3/3 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -169,7 +234,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/4 uses без SHA-пина"
+    "T24: 5/5 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -189,8 +254,29 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 10/28 uses без SHA-пина",
+    "T24: 11/29 uses без SHA-пина",
     "T25: 8 пустых файлов: py.typed, __init__.py, py.typed, __init__.py, __init__.py"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/noosetka",
+   "holes": [
+    "флаг allow_squash_merge≠канон",
+    "флаг allow_rebase_merge≠канон",
+    "флаг delete_branch_on_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "projects включён",
+    "secret scanning выкл",
+    "push protection выкл",
+    "dependabot-алерты выкл",
+    "автофиксы выкл",
+    "main не защищён"
+   ],
+   "notes": [
+    "T24: 2/2 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -210,7 +296,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 3/34 uses без SHA-пина"
+    "T24: 4/35 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -230,7 +316,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/9 uses без SHA-пина"
+    "T24: 5/10 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -250,7 +336,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/19 uses без SHA-пина"
+    "T24: 5/20 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -270,7 +356,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 3/9 uses без SHA-пина",
+    "T24: 4/10 uses без SHA-пина",
     "T25: 4 пустых файлов: receipt_for_file.py, p1.md, p4.md, p6.md"
    ],
    "info": {}
@@ -291,7 +377,8 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/13 uses без SHA-пина"
+    "PR открытых: 2: #8 Bump github/codeql-action/upload-sarif from 4.39.3; #7 Bump ossf/scorecard-action from 2.5.0 to 2.6.0",
+    "T24: 6/14 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -312,7 +399,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 7/11 uses без SHA-пина"
+    "T24: 8/12 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -333,7 +420,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/10 uses без SHA-пина"
+    "T24: 5/11 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -353,8 +440,8 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #6 build(deps): bump the actions group with 3 updates",
-    "T24: 4/9 uses без SHA-пина",
+    "PR открытых: 1: #6 build(deps): bump the actions group across 1 direc",
+    "T24: 5/10 uses без SHA-пина",
     "T25: 1 пустых файлов: __init__.py"
    ],
    "info": {}
@@ -377,7 +464,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 3/6 uses без SHA-пина"
+    "T24: 4/7 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -397,7 +484,8 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/19 uses без SHA-пина"
+    "PR открытых: 2: #12 ci: bump github/codeql-action/upload-sarif from 4.; #11 ci: bump ossf/scorecard-action from 2.5.0 to 2.6.0",
+    "T24: 5/20 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -418,7 +506,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/11 uses без SHA-пина"
+    "T24: 5/12 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -439,7 +527,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/9 uses без SHA-пина"
+    "T24: 5/10 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -459,7 +547,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/9 uses без SHA-пина"
+    "T24: 5/10 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -481,7 +569,7 @@
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/5 uses без SHA-пина"
+    "T24: 5/6 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -501,193 +589,8 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #11 Bump github/codeql-action/upload-sarif from 4.38.3",
-    "T24: 8/25 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/ruvson-rse2",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/11 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/singulyar",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "PR открытых: 1: #80 Bump github/codeql-action/upload-sarif from 4.39.1",
-    "T24: 15/38 uses без SHA-пина",
-    "T25: 1 пустых файлов: .nojekyll"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/singulyar-llm",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/9 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/task-graph-propagator",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "topics=4 (канон 5–15)",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/9 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/uace-pml",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/10 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/uace-polymat",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/13 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/web-evolution-1991-2026",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 5/8 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/windows-chronicle",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/7 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/yazyk-skvoz-epohi",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "projects включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
-   "notes": [
-    "T24: 4/6 uses без SHA-пина",
-    "T25: 1 пустых файлов: .nojekyll"
+    "PR открытых: 5: #17 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #16 Bump github/codeql-action/analyze from 4.39.3 to 4; #15 Bump actions/upload-artifact from 4 to 7; #14 Bump github/codeql-action/upload-sarif from 4.38.3; #13 Bump actions/checkout from 4 to 7",
+    "T24: 9/26 uses без SHA-пина"
    ],
    "info": {}
   }

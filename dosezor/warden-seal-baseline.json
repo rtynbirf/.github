@@ -1,5 +1,5 @@
 {
- "generated": "2026-11-29T16:17:59.563711+00:00",
+ "generated": "2026-11-30T20:17:09.152425+00:00",
  "sealed": [
   "universal-agent"
  ],
@@ -15,6 +15,7 @@
   "code",
   "combain-v2",
   "commons",
+  "disciplina-myshleniya",
   "dogovor",
   "domovenok",
   "domovoy",
@@ -42,6 +43,7 @@
   "khozyain",
   "language-through-the-ages",
   "lean-canon",
+  "lex-domus",
   "lex-naturae",
   "lfs-core",
   "linguistic-code",

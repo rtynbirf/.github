@@ -1,9 +1,21 @@
 # KNOWN ISSUES · .github — известные красные и шрамы
-> Снимок Волны ×5 (2026-11-09).
 
-## Живые красные прогоны
-- красных прогонов на момент среза 0
+> Срез **2026-12-01 18:51 UTC (R-1201-B)**. Полный append-only журнал: docs/КАРТА-ОРГАНИЗМА-2026-12-01.md → раздел 5 (К-1…К-38).
+
+## Живые красные на срезе
+- CodeQL failure ×5 тел (autobuild в «Analyze (Python)»; единый шаблон) — .github, khozyain, repo-doctrine, free-man, hologram → ТЗ-14
+- disciplina-myshleniya «дисциплина» ×4 красных за день → ТЗ-8
+- meta «meta-drift» failure 15:32 → ТЗ-8
+- lex-domus «zhurnal-takt» failure (11-30, пропущен R-1201-A) — К-36
+- universal-agent «Push on main» (архив) — К-23
+- rtynbirf «Доктор гейтов» cancelled 15:42 — прогон поглощён; на новом sha проверить
+
+## Закрыто в этом раунде
+- 17 runs action_required одобрены (lfs-core ×10, karta ×4, lex-naturae ×3) — К-35
+- pages-cancelled ×8 — доброкачественно: latest build = built на HEAD всех тел
+- assembly-protocol «pasichnik» — зелёный на срезе 18:51
 
 ## Известные квирки
-- dependabot.yml дыра (.github — единственное репо без файла) подтверждена закрытой 09.11: файл на месте, 40/40 по аккаунту
-- репо-дефолты аккаунта: от них наследуются формы issues всех 42 репо — менять аккуратно, append-only
+- GitHub Release вычищает кириллицу из имён активов (К-12) — ASCII-имена
+- urllib с 'Method: DELETE' не выполняет DELETE (К-13) — u.Request(method=)
+- имя тега, побывавшее у иммутабельного релиза, не создаётся повторно (agryp: v1.0/v1.1/kit-round-12 выжжены)

@@ -18,7 +18,7 @@ concurrency:
 
 on:
   schedule:
-    - cron: '43 4 * * 1' # понедельник 04:43 UTC — после фасада (03:37)
+    - cron: '34 6 * * 1' # понедельник 04:43 UTC — после фасада (03:37)
   workflow_dispatch: {}
 
 jobs:

@@ -11,7 +11,7 @@ on:
     types: [repo-born]
   workflow_dispatch:
   schedule:
-    - cron: '37 3 * * 1' # страховка: еженедельно, как было у account-facade
+    - cron: '43 5 * * 1' # страховка: еженедельно, как было у account-facade
 
 permissions:
   contents: write

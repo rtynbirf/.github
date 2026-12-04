@@ -1,7 +1,7 @@
 name: РЕВО АККАУНТ
 on:
   schedule:
-    - cron: "0 6 * * 1"
+    - cron: "45 5 * * *" * * 1"
   workflow_dispatch:
 permissions:
   contents: write

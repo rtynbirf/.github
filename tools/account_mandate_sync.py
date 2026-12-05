@@ -78,7 +78,7 @@ def all_repositories(gh: GitHub) -> list[dict]:
             "GET", f"/user/repos?affiliation=owner&per_page=100&page={page}&sort=full_name")
         if status != 200:
             raise RuntimeError(f"cannot list repositories: HTTP {status}: {payload}")
-        result.extend(payload)
+        result.extend(row for row in payload if row.get("owner", {}).get("login", "").lower() == OWNER)
         if len(payload) < 100:
             return result
         page += 1
@@ -96,7 +96,7 @@ def get_file(gh: GitHub, repo: str, branch: str):
 
 def create_pr_for_repo(gh: GitHub, repo: dict, block: str, apply: bool, stamp: str):
     full_name = repo["full_name"]
-    if full_name in (f"{OWNER}/{repo['name']}" for _ in [0]) and repo["name"] in ("rtynbirf", ".github"):
+    if repo.get("owner", {}).get("login", "").lower() == OWNER and repo["name"] in ("rtynbirf", ".github"):
         return {"repo": full_name, "status": "canonical-source"}
     if repo.get("archived"):
         return {"repo": full_name, "status": "archived-skip"}
@@ -112,6 +112,9 @@ def create_pr_for_repo(gh: GitHub, repo: dict, block: str, apply: bool, stamp: s
             "status": "would-open-pr", "had_agents_file": content is not None}
     if not apply:
         return plan
+    status, existing = gh.request("GET", f"/repos/{full_name}/pulls?state=open&head={OWNER}:{branch}")
+    if status == 200 and existing:
+        return {**plan, "status": "already-open", "pr": existing[0].get("html_url")}
 
     status, ref = gh.request("GET", f"/repos/{full_name}/git/ref/heads/{base}")
     if status != 200:

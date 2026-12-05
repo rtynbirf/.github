@@ -161,7 +161,7 @@ def main(argv=None):
         parser.error(f"cannot read canonical source: HTTP {status}: {source}")
     source_text = base64.b64decode(source["content"]).decode("utf-8")
     block = extract_block(source_text)
-    stamp = datetime.now(timezone.utc).strftime("%Y%m%d")
+    stamp = datetime.now(timezone.utc).strftime("%Y%m%dT%H%M%S")
     results = []
     for repo in all_repositories(gh):
         try:

@@ -21,6 +21,14 @@ This file defines GitHub platform, repository hygiene, CI, and operational proce
 
 <!-- ACCOUNT-ORGANISM-MANDATE:END -->
 
+<!-- ACCOUNT-INITIATIVE-REGISTRY:BEGIN -->
+## ОБЩИЙ РЕЕСТР ИНИЦИАТИВ АККАУНТА
+
+До выбора задачи сверяй [реестр инициатив аккаунта](https://github.com/rtynbirf/rtynbirf/blob/docs/initiative-continuity/INITIATIVES.md) (PR [rtynbirf#17](https://github.com/rtynbirf/rtynbirf/pull/17)). Роли и положение органов сверяй с действующей [матрицей 91 репозитория](https://github.com/rtynbirf/polimat-hub/blob/main/REPOSITORY-ROLE-MATRIX-2026-12-05.md) и машинным [index/projects.json](https://github.com/rtynbirf/index/blob/main/projects.json).
+
+Реестр — только слой обнаружения. Локальный AGENTS.md, task board, контракт роли и права конкретного репозитория старше общей записи. Совпадение имени/упоминание не даёт мандата; при отсутствии подтверждённой задачи фиксируй UNKNOWN / NO DIRECT TASK.
+<!-- ACCOUNT-INITIATIVE-REGISTRY:END -->
+
 <!-- CONTINUITY-PACKAGE:BEGIN -->
 ## НЕПРЕРЫВНОСТЬ СЕССИЙ · обязательная точка входа для любого агента
 

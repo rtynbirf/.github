@@ -1,447 +1,637 @@
 {
- "generated": "2026-11-30T16:14:06.282368+00:00",
- "run_id": "46459478162",
- "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 28",
- "public_repos": 28,
- "public_hole_repos": 28,
- "active_wave_repos": 47,
+ "generated": "2026-12-07T20:07:25.867670+00:00",
+ "run_id": "47907629775",
+ "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 47",
+ "public_repos": 59,
+ "public_hole_repos": 47,
+ "active_wave_repos": 14,
  "private_billing_frozen": 0,
  "private_hole_flags": 0,
  "private_open_pr_repos": 0,
  "public": [
   {
-   "repo": "rtynbirf/commons",
+   "repo": "rtynbirf/.github",
    "holes": [
-    "флаг allow_squash_merge≠канон",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 1: #31 Установить закон завершённого результата",
+    "T24: 4/35 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/agryp",
+   "holes": [
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 1: #15 Внедрить закон завершённого результата",
+    "T24: 3/30 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/assembly-protocol",
+   "holes": [
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/29 uses без SHA-пина",
+    "PR открытых: 1: #2 Внедрить закон завершённого результата",
+    "T24: 2/15 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/cell-rs",
+   "holes": [],
+   "notes": [
+    "PR открытых: 2: #13 Внедрить закон завершённого результата; #12 Внедрить закон завершённого результата",
+    "T24: 3/19 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/code",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #10 Внедрить закон завершённого результата; #9 Внедрить закон завершённого результата",
+    "T24: 4/19 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/combain-v2",
+   "holes": [
+    "topics=4 (канон 5–15)",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #28 Внедрить закон завершённого результата; #27 Внедрить закон завершённого результата",
+    "T24: 3/34 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/commons",
+   "holes": [],
+   "notes": [
+    "PR открытых: 2: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата",
+    "T24: 1/31 uses без SHA-пина",
     "T25: 1 пустых файлов: records.jsonl"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/domovenok",
+   "repo": "rtynbirf/disciplina-myshleniya",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/7 uses без SHA-пина"
+    "PR открытых: 5: #10 Подтвердить LIVE: ядро присутствует в репозитории; #6 Внедрить закон завершённого результата; #5 Bump actions/setup-python from 5.6.0 to 7.1.0; #4 Bump actions/checkout from 4.4.0 to 7.0.1; #3 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T25: 1 пустых файлов: TESTS_UI_JS.txt"
+   ],
+   "info": {
+    "pins_ok": true
+   }
+  },
+  {
+   "repo": "rtynbirf/domovenok",
+   "holes": [],
+   "notes": [
+    "PR открытых: 3: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата; #15 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 1/9 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/domovoy",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 4: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 Bump github/codeql-action/upload-sarif from 4.38.3; #9 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2",
+    "T24: 3/19 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/domovoy-ritual",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 7/7 uses без SHA-пина"
+    "PR открытых: 2: #2 Внедрить закон завершённого результата; #1 Внедрить закон завершённого результата",
+    "T24: 2/10 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/factum",
+   "repo": "rtynbirf/door-zero",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 5: #13 Внедрить закон завершённого результата; #12 Внедрить закон завершённого результата; #11 build(deps): bump ossf/scorecard-action from 2.5.0; #10 build(deps): bump actions/checkout from 4.4.0 to 7; #9 build(deps): bump zizmorcore/zizmor-action from 0.",
+    "T24: 3/20 uses без SHA-пина",
+    "T25: 1 пустых файлов: void.txt"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/edinyy-svod",
+   "holes": [],
+   "notes": [
+    "PR открытых: 5: #19 Внедрить закон завершённого результата; #18 Внедрить закон завершённого результата; #17 chore(deps): bump ossf/scorecard-action from 2.5.0; #16 chore(deps): bump actions/checkout from 4.4.0 to 7; #15 chore(deps): bump zizmorcore/zizmor-action from 0.",
+    "T24: 3/20 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/ekonomika",
+   "holes": [
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "projects включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 7: #15 Внедрить закон завершённого результата; #14 Внедрить закон завершённого результата; #13 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #12 Bump actions/checkout from 4 to 7; #11 Bump zizmorcore/zizmor-action from 0.9.1 to 0.9.2",
+    "T24: 4/20 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/ekspozicii",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 2: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата",
+    "T24: 3/19 uses без SHA-пина",
+    "T25: 1 пустых файлов: .nojekyll"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/fond-host",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
     "main не защищён"
    ],
    "notes": [
-    "T24: 9/9 uses без SHA-пина"
+    "PR открытых: 3: #9 Внедрить закон завершённого результата; #8 Внедрить закон завершённого результата; #7 Bump actions/checkout from 4 to 7",
+    "T24: 4/22 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/free-man",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 chore(deps): bump github/codeql-action/upload-sari; #11 chore(deps): bump actions/checkout from 4 to 7; #10 chore(deps): bump ossf/scorecard-action from 2.5.0",
+    "T24: 4/21 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/genesis-v05",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/4 uses без SHA-пина"
+    "PR открытых: 3: #6 Внедрить закон завершённого результата; #5 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #4 Bump actions/checkout from 4.4.0 to 7.0.1"
+   ],
+   "info": {
+    "pins_ok": true
+   }
+  },
+  {
+   "repo": "rtynbirf/github-doctrine",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 2: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата",
+    "T24: 3/19 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/github-runbook",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/31 uses без SHA-пина"
+    "PR открытых: 2: #25 Внедрить закон завершённого результата; #24 Внедрить закон завершённого результата",
+    "T24: 2/32 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/global-practice-atlas",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "T24: 2/12 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/global-video-platforms-registry",
+   "holes": [],
+   "notes": [
+    "PR открытых: 6: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump actions/checkout from 4 to 7; #11 Bump github/codeql-action/upload-sarif from 4.38.3; #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 2/15 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/H-PE11-PHOENIX",
    "holes": [
-    "флаг allow_squash_merge≠канон",
+    "main не защищён",
+    "красный прогон: страж пломб (раз/сутки)"
+   ],
+   "notes": [
+    "PR открытых: 1: #15 Внедрить закон завершённого результата",
+    "T24: 3/24 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/index",
+   "holes": [
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 3: #16 Внедрить закон завершённого результата; #15 Внедрить закон завершённого результата; #14 docs(index): correct AGENTS.md discovery and inher",
+    "T24: 6/28 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/inv-automat",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/12 uses без SHA-пина"
+    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "T24: 1/10 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/invariant-manifest",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата",
+    "T24: 3/21 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/karaoke-dream",
+   "holes": [],
+   "notes": [
+    "PR открытых: 3: #20 Внедрить закон завершённого результата; #19 Внедрить закон завершённого результата; #18 Bump github/codeql-action/init from 4.39.3 to 4.39",
+    "T24: 3/23 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/karta",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 5: #13 Bump actions/checkout from 4 to 7; #12 Bump actions/upload-artifact from 4 to 7; #11 Bump github/codeql-action/init from 4.39.3 to 4.39; #10 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #9 Bump github/codeql-action/upload-sarif from 4.39.3",
-    "T24: 9/23 uses без SHA-пина"
+    "PR открытых: 4: #30 Внедрить закон завершённого результата; #29 Внедрить закон завершённого результата; #28 Audit Singulyar doors against the 91-repository fl; #25 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 4/25 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/kb",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 4: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #8 Bump github/codeql-action/upload-sarif from 4.39.4; #7 Bump actions/checkout from 4 to 7",
+    "T24: 4/19 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/khozyain",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #10 Внедрить закон завершённого результата; #9 Внедрить закон завершённого результата",
+    "T24: 3/28 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/language-through-the-ages",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/7 uses без SHA-пина"
+    "PR открытых: 4: #9 Внедрить закон завершённого результата; #8 Внедрить закон завершённого результата; #7 Bump actions/checkout from 4.4.0 to 7.0.1; #6 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 1/9 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/lean-canon",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 6: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #11 Bump actions/checkout from 4 to 7; #10 Bump github/codeql-action/upload-sarif from 4.39.4",
+    "T24: 4/20 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/lex-domus",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "topics=0 (канон 5–15)",
-    "projects включён",
-    "wiki включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 3/3 uses без SHA-пина"
+    "PR открытых: 4: #4 Внедрить закон завершённого результата; #3 Bump actions/setup-python from 5.6.0 to 7.1.0; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 1/6 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/lfs-core",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 6: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Bump actions/checkout from 4.4.0 to 7.0.1; #7 Bump ossf/scorecard-action from 2.5.0 to 2.6.0",
+    "T24: 3/20 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/linguistic-code",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "topics=4 (канон 5–15)",
-    "projects включён",
-    "wiki включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/5 uses без SHA-пина"
+    "PR открытых: 4: #4 Внедрить закон завершённого результата; #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 2/8 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/markitdown",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
+   "holes": [],
    "notes": [
-    "T24: 11/29 uses без SHA-пина",
+    "PR открытых: 2: #4 Внедрить закон завершённого результата; #3 Внедрить закон завершённого результата",
+    "T24: 6/29 uses без SHA-пина",
     "T25: 8 пустых файлов: py.typed, __init__.py, py.typed, __init__.py, __init__.py"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/noosetka",
+   "repo": "rtynbirf/meta-layer-kit",
    "holes": [
-    "флаг allow_squash_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 3: #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 1/6 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/mirror-vault",
+   "holes": [
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "projects включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 2/2 uses без SHA-пина"
+    "PR открытых: 3: #4 Внедрить закон завершённого результата; #3 Bump actions/checkout from 4 to 7; #2 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 1/4 uses без SHA-пина"
    ],
    "info": {}
+  },
+  {
+   "repo": "rtynbirf/nemoy-svidetel",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 6: #6 Внедрить закон завершённого результата; #5 witness: prevent self-confirmation and estimate in; #4 feat(nemoy): preserve SINGULAR EIR integration evi; #3 Bump actions/checkout from 4.4.0 to 7.0.1; #2 Bump actions/setup-python from 5.6.0 to 7.1.0",
+    "T25: 1 пустых файлов: __init__.py"
+   ],
+   "info": {
+    "pins_ok": true
+   }
+  },
+  {
+   "repo": "rtynbirf/noosetka",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 4: #15 Исправить гонку публикации снимка пульта; #3 Внедрить закон завершённого результата; #2 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #1 Bump actions/checkout from 4.4.0 to 7.0.1"
+   ],
+   "info": {
+    "pins_ok": true
+   }
   },
   {
    "repo": "rtynbirf/nous",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/35 uses без SHA-пина"
+    "PR открытых: 2: #35 Внедрить закон завершённого результата; #34 Внедрить закон завершённого результата"
+   ],
+   "info": {
+    "pins_ok": true
+   }
+  },
+  {
+   "repo": "rtynbirf/os-forge",
+   "holes": [],
+   "notes": [
+    "PR открытых: 2: #5 Внедрить закон завершённого результата; #4 Внедрить закон завершённого результата",
+    "T24: 2/13 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/os-forge",
+   "repo": "rtynbirf/phoenix-engine",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/10 uses без SHA-пина"
+    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "T24: 3/3 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polimat-hub",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/20 uses без SHA-пина"
+    "PR открытых: 3: #116 Внедрить закон завершённого результата; #115 Внедрить закон завершённого результата; #110 AUDIT: site ↔ repository crosswalk (2026-12-06)",
+    "T24: 9/30 uses без SHA-пина",
+    "T25: 1 пустых файлов: __init__.py"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/polimat-task174",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
+   "repo": "rtynbirf/polymat-hive",
+   "holes": [],
    "notes": [
-    "T24: 4/10 uses без SHA-пина",
-    "T25: 4 пустых файлов: receipt_for_file.py, p1.md, p4.md, p6.md"
+    "PR открытых: 3: #25 Внедрить закон завершённого результата; #24 Внедрить закон завершённого результата; #21 Fix mixed-language auditor gate and actionable fin",
+    "T24: 3/32 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polymath-atlas",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
+   "holes": [],
    "notes": [
-    "PR открытых: 2: #8 Bump github/codeql-action/upload-sarif from 4.39.3; #7 Bump ossf/scorecard-action from 2.5.0 to 2.6.0",
-    "T24: 6/14 uses без SHA-пина"
+    "PR открытых: 3: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 2/17 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "topics=3 (канон 5–15)",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
+    "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "T24: 8/12 uses без SHA-пина"
+    "PR открытых: 2: #5 Внедрить закон завершённого результата; #4 Внедрить закон завершённого результата",
+    "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polymath-atlas-v107",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "topics=3 (канон 5–15)",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
+    "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "T24: 5/11 uses без SHA-пина"
+    "PR открытых: 2: #6 Внедрить закон завершённого результата; #5 Внедрить закон завершённого результата",
+    "T24: 2/14 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/polymath-core",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 5: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 chore(deps): bump actions/checkout from 4 to 7; #9 chore(deps): bump github/codeql-action/upload-sari; #8 chore(deps): bump zizmorcore/zizmor-action from 0.",
+    "T24: 4/20 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polymath-gen",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
+   "holes": [],
    "notes": [
-    "PR открытых: 1: #6 build(deps): bump the actions group across 1 direc",
-    "T24: 5/10 uses без SHA-пина",
+    "PR открытых: 1: #7 Внедрить закон завершённого результата",
+    "T24: 1/12 uses без SHA-пина",
     "T25: 1 пустых файлов: __init__.py"
    ],
    "info": {}
@@ -449,150 +639,113 @@
   {
    "repo": "rtynbirf/polymath-multiagent",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "topics=3 (канон 5–15)",
-    "discussions включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
+    "topics=4 (канон 5–15)",
+    "discussions включён"
+   ],
+   "notes": [
+    "PR открытых: 3: #74 Добавить диспетчерскую ведомость и протокол интегр; #71 Внедрить закон завершённого результата; #70 Внедрить закон завершённого результата",
+    "T24: 8/17 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/polymath-os",
+   "holes": [
     "main не защищён"
    ],
    "notes": [
-    "T24: 4/7 uses без SHA-пина"
+    "PR открытых: 3: #59 Внедрить закон завершённого результата; #58 Внедрить закон завершённого результата; #57 Bump @changesets/cli from 2.31.1 to 3.1.0",
+    "T24: 3/67 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polymath-stckg-core",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #12 ci: bump github/codeql-action/upload-sarif from 4.; #11 ci: bump ossf/scorecard-action from 2.5.0 to 2.6.0",
-    "T24: 5/20 uses без SHA-пина"
+    "PR открытых: 3: #15 Внедрить закон завершённого результата; #14 Внедрить закон завершённого результата; #13 ci: bump actions/upload-artifact from 4.6.2 to 7.0",
+    "T24: 2/23 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/polymath-tools-atlas",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "topics=3 (канон 5–15)",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
+    "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "T24: 5/12 uses без SHA-пина"
+    "PR открытых: 2: #6 Внедрить закон завершённого результата; #5 Внедрить закон завершённого результата",
+    "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
   },
   {
    "repo": "rtynbirf/red-thread-debt-audit",
    "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "topics=4 (канон 5–15)",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/10 uses без SHA-пина"
+    "PR открытых: 2: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата",
+    "T24: 2/13 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/rent-mechanism-q43",
+   "repo": "rtynbirf/relomat",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/10 uses без SHA-пина"
+    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "T24: 1/9 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/rumu",
+   "repo": "rtynbirf/repo-seed",
    "holes": [
-    "флаг allow_squash_merge≠канон",
     "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
     "флаг allow_auto_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон",
-    "projects включён",
-    "wiki включён",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
     "main не защищён"
    ],
    "notes": [
-    "T24: 5/6 uses без SHA-пина"
+    "PR открытых: 1: #2 Внедрить закон завершённого результата",
+    "T24: 3/18 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/ruvson-lyrics",
-   "holes": [
-    "флаг allow_squash_merge≠канон",
-    "флаг allow_rebase_merge≠канон",
-    "флаг delete_branch_on_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "secret scanning выкл",
-    "push protection выкл",
-    "dependabot-алерты выкл",
-    "автофиксы выкл",
-    "main не защищён"
-   ],
+   "repo": "rtynbirf/revo",
+   "holes": [],
    "notes": [
-    "PR открытых: 5: #17 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #16 Bump github/codeql-action/analyze from 4.39.3 to 4; #15 Bump actions/upload-artifact from 4 to 7; #14 Bump github/codeql-action/upload-sarif from 4.38.3; #13 Bump actions/checkout from 4 to 7",
-    "T24: 9/26 uses без SHA-пина"
+    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump github/codeql-action/init from 4.39.3 to 4.39; #11 Bump github/codeql-action/analyze from 4.39.3 to 4; #10 Bump github/codeql-action/autobuild from 4.39.3 to",
+    "T24: 3/23 uses без SHA-пина"
    ],
    "info": {}
+  },
+  {
+   "repo": "rtynbirf/rtynbirf.github.io",
+   "holes": [
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 2: #16 Внедрить закон завершённого результата; #15 Внедрить закон завершённого результата"
+   ],
+   "info": {
+    "sweep_truncated": true
+   }
   }
  ]
 }

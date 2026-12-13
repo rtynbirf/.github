@@ -65,14 +65,48 @@ jobs:
           git config user.name "law-drift[bot]"
           git config user.email "law-drift[bot]@users.noreply.github.com"
           git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
-          # Урок WCH-05: сначала rebase, потом add+commit+push (гонка с другими тиками).
-          git pull --rebase --autostash origin main || true
-          if [ -n "$(git status --porcelain law/)" ]; then
-            git add law/coverage-latest.json law/COVERAGE.md
-            git commit -m "[закон-страж] тик: перепись покрытия пересчитана [skip ci]" || echo "пломба уже стоит"
-            git push
-          else
+          # Урок 2026-12-13 (гонка двух прогонов через 30 секунд, ср. WCH-05):
+          # autostash-pop при изменившихся теми же строками пломбах оставлял
+          # конфликт-маркеры В ФАЙЛЕ, а add+commit закоммитил их на main
+          # (маска "пломба уже стоит"). Новый порядок: коммит на своём HEAD
+          # → rebase → при конфликте тиков мой снапшот свежее (я только что
+          # считал перепись) → беру свой → tripwire на маркеры → push.
+          git add law/coverage-latest.json law/COVERAGE.md
+          if git diff --cached --quiet -- law/; then
             echo "state unchanged — nothing to seal"
+            exit 0
+          fi
+          git commit -m "[закон-страж] тик: перепись покрытия пересчитана [skip ci]"
+          git fetch origin main
+          if git rebase origin/main; then
+            :
+          else
+            git checkout --theirs -- law/coverage-latest.json law/COVERAGE.md
+            git add law/coverage-latest.json law/COVERAGE.md
+            GIT_EDITOR=true git rebase --continue || git rebase --skip || true
+          fi
+          # Ретрай гонки пломб (урок run 49162297875): соседний прогон
+          # запломбировал раньше — push non-FF. До 3 попыток: tripwire →
+          # push → при отказе rebase на свежий main (конфликт тиков → свой
+          # свежее) и повтор. Три неудачи = честный красный.
+          pushed=0
+          for i in 1 2 3; do
+            if grep -q '^<<<<<<< ' law/coverage-latest.json law/COVERAGE.md; then
+              echo "КОНФЛИКТ-МАРКЕРЫ в снапшоте — честный красный, пломба не коммитит такое"; exit 1
+            fi
+            if git push; then pushed=1; break; fi
+            echo "push отклонён (гонка пломб), попытка $i — rebase на свежий main"
+            git fetch origin main
+            if git rebase origin/main; then
+              :
+            else
+              git checkout --theirs -- law/coverage-latest.json law/COVERAGE.md
+              git add law/coverage-latest.json law/COVERAGE.md
+              GIT_EDITOR=true git rebase --continue || git rebase --skip || true
+            fi
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push не прошёл после 3 попыток — честный красный"; exit 1
           fi
 
       - name: Итог

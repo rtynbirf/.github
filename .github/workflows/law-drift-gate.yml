@@ -85,11 +85,29 @@ jobs:
             git add law/coverage-latest.json law/COVERAGE.md
             GIT_EDITOR=true git rebase --continue || git rebase --skip || true
           fi
-          # Tripwire ДО push: маркеры конфликта на main не проходят никогда.
-          if grep -q '^<<<<<<< ' law/coverage-latest.json law/COVERAGE.md; then
-            echo "КОНФЛИКТ-МАРКЕРЫ в снапшоте — честный красный, пломба не коммитит такое"; exit 1
+          # Ретрай гонки пломб (урок run 49162297875): соседний прогон
+          # запломбировал раньше — push non-FF. До 3 попыток: tripwire →
+          # push → при отказе rebase на свежий main (конфликт тиков → свой
+          # свежее) и повтор. Три неудачи = честный красный.
+          pushed=0
+          for i in 1 2 3; do
+            if grep -q '^<<<<<<< ' law/coverage-latest.json law/COVERAGE.md; then
+              echo "КОНФЛИКТ-МАРКЕРЫ в снапшоте — честный красный, пломба не коммитит такое"; exit 1
+            fi
+            if git push; then pushed=1; break; fi
+            echo "push отклонён (гонка пломб), попытка $i — rebase на свежий main"
+            git fetch origin main
+            if git rebase origin/main; then
+              :
+            else
+              git checkout --theirs -- law/coverage-latest.json law/COVERAGE.md
+              git add law/coverage-latest.json law/COVERAGE.md
+              GIT_EDITOR=true git rebase --continue || git rebase --skip || true
+            fi
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push не прошёл после 3 попыток — честный красный"; exit 1
           fi
-          git push
 
       - name: Итог
         if: always()

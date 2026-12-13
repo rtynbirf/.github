@@ -1,7 +1,11 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
+<<<<<<< Updated upstream
   "generated_at": "2026-12-13T20:43:05Z",
+=======
+  "generated_at": "2026-12-13T20:43:43Z",
+>>>>>>> Stashed changes
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {

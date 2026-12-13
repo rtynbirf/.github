@@ -1,0 +1,80 @@
+name: "ЗАКОН-СТРАЖ — перепись покрытия законом и drift-гейт (LAW-03)"
+
+# Задача LAW-03 (issue polimat-hub#118, разблокирована 2026-12-10 LAW-02 DONE):
+# публиковать coverage-числа и периодическую проверку маркеров
+# PRODUCT-COMPLETION-LAW в живых AGENTS.md по переписи; сирена при дрейфе —
+# по образцу СВЯЗЬ-СТРАЖ (polimat-hub, lessons WCH-04/WCH-05 зашиты ниже).
+# Дрейф = честный красный (exit 1) + один дедуплицированный тикет [ЗАКОН-СТРАЖ].
+# UNKNOWN ≠ FALSE: недоступные тела пишутся в снапшот, красного не поднимают.
+on:
+  schedule:
+    - cron: "23 4 * * *"
+  workflow_dispatch:
+  push:
+    paths:
+      - AGENTS.md
+      - REPOSITORY_LAW.md
+      - tools/law_coverage.py
+      - law/**
+
+permissions: {}
+
+concurrency:
+  group: law-drift-gate
+  cancel-in-progress: false
+
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    permissions:
+      contents: write
+      issues: write
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (SHA верифицирован в ci.yml)
+        with:
+          persist-credentials: false
+
+      - name: Прогон переписи и drift-гейта (красный = честный дрейф)
+        id: gate
+        continue-on-error: true
+        # Урок WCH-04: без токена скрипт ходит анонимно (60 req/ч на runner-IP)
+        # и молча слепнет; GITHUB_TOKEN = 1000+ req/ч — перепись видит территорию.
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/law_coverage.py \
+            --listing public \
+            --owner rtynbirf \
+            --compare law/coverage-latest.json \
+            --out law/coverage-latest.json \
+            --md law/COVERAGE.md \
+            --issue
+
+      - name: Пломба прогона — снапшот и отчёт в репо (state-only, skip ci)
+        if: always()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "law-drift[bot]"
+          git config user.email "law-drift[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          # Урок WCH-05: сначала rebase, потом add+commit+push (гонка с другими тиками).
+          git pull --rebase --autostash origin main || true
+          if [ -n "$(git status --porcelain law/)" ]; then
+            git add law/coverage-latest.json law/COVERAGE.md
+            git commit -m "[закон-страж] тик: перепись покрытия пересчитана [skip ci]" || echo "пломба уже стоит"
+            git push
+          else
+            echo "state unchanged — nothing to seal"
+          fi
+
+      - name: Итог
+        if: always()
+        env:
+          GATE_OUTCOME: ${{ steps.gate.outcome }}
+        run: |
+          if [ "$GATE_OUTCOME" = "failure" ]; then
+            echo "ЗАКОН-СТРАЖ: дрейф покрытия законом — см. тикет [ЗАКОН-СТРАЖ] и law/COVERAGE.md"; exit 1
+          fi
+          echo "ЗАКОН-СТРАЖ: дрейфа нет (coverage-числа и сверка независимого канала — в law/COVERAGE.md)"

@@ -1,9 +1,9 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-13T20:35:26Z",
+  "generated_at": "2026-12-13T20:43:05Z",
   "owner": "rtynbirf",
-  "listing_mode": "owner",
+  "listing_mode": "public",
   "totals": {
     "repos_total": 91,
     "live": 90,
@@ -1560,5 +1560,8 @@
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": []
+  "drift_events": [],
+  "sirena": {
+    "action": "none"
+  }
 }

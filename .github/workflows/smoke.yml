@@ -14,3 +14,4 @@ jobs:
       - uses: actions/checkout@v4
       - run: python3 tests/test_smoke.py
       - run: python3 tests/test_account_mandate_sync.py
+      - run: python3 tests/test_law_coverage.py

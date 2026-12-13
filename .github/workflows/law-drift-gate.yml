@@ -11,6 +11,8 @@ on:
     - cron: "23 4 * * *"
   workflow_dispatch:
   push:
+    branches:
+      - main
     paths:
       - AGENTS.md
       - REPOSITORY_LAW.md
@@ -52,7 +54,11 @@ jobs:
             --issue
 
       - name: Пломба прогона — снапшот и отчёт в репо (state-only, skip ci)
-        if: always()
+        # Урок этого PR (run 49160752468): гейт срабатывает и на push PR-ветки —
+        # rebase PR-ветки на main внутри job конфликтен и оставляет detached HEAD,
+        # push с exit 128. Пломба имеет смысл только на main; на PR-ветках гейт
+        # проверяется смоуком/zizmor, снапшот пломбится плановым прогоном на main.
+        if: always() && github.ref == 'refs/heads/main'
         env:
           GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: |

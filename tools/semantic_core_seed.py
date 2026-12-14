@@ -56,8 +56,13 @@ from pathlib import Path
 sys.dont_write_bytecode = True  # не сорить __pycache__ (Ф1 закон клининга)
 
 # --- связь указателем на канон дома (не копия): КВ-ФСМ v2.1 -------------------
-sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "ДОМ"))
-from claim_verifier_fsm import Claim, VerifierFSM, VERDICTS  # noqa: E402
+try:
+    sys.path.insert(0, str(Path(__file__).resolve().parent.parent / "ДОМ"))
+    from claim_verifier_fsm import Claim, VerifierFSM  # noqa: E402
+except ImportError:
+    print("СЕМЯ ЖИВЁТ В РЕПО: рядом нужен ДОМ/claim_verifier_fsm.py (связь указателем, не копией). "
+          "Запусти из клона rtynbirf/.github. exit 3 (fail-closed, не подделка).", file=sys.stderr)
+    sys.exit(3)
 
 STAGES = ("R", "P", "D", "U", "A", "N", "S")
 STATUSES = ("OBSERVED", "INFERRED", "PROPOSED", "UNKNOWN")

@@ -1,12 +1,20 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-СЕМЯ СЕМАНТИЧЕСКОГО ЯДРА (P0) — исполняемое зерно D/U/R/P/A/N/S · v0.1 · 2026-12-14
+СЕМЯ СЕМАНТИЧЕСКОГО ЯДРА (P0) — исполняемое зерно D/U/R/P/A/N/S · v0.2 · 2026-12-14
 
 Мандат дома (AGENTS.md, ОБЩИЙ МАНДАТ ОРГАНИЗМА): организм rtynbirf, «в центре которого —
 семантическое ядро письменного текста». P0 = реальная сквозная работа ядра. Это семя —
 первый исполняемый сквозной такт: текст проходит R→P→D→U→A→N→S, каждый этап пишет узел
 генеалогии (N — Немой, append-only хеш-цепь), финальный отчёт читает человек (S).
+
+v0.2 (такт s31) — СТРУКТУРИРОВАННЫЕ ПРИКЛАДЫ (честный хвост отчёта v0.1 §3.2):
+  сквозной прогон пишет claims.json — каждое утверждение несёт приклад в машиночитаемых
+  полях (exit_code, stdout_sha256, источник+sha, пломба узла D в Немое). «Приклад
+  снимает призрака» теперь работает не только внутри прогона (В3), но и ПЕРЕДАЁТСЯ
+  наружу: любой инструмент дома читает поля, а не пересказ. Новый самотест: В10
+  (приклад в полях JSON снимает призрака на перечитанном файле), В11 (хеш-цепь
+  Немоя выживает сериализацию на диск и верифицируется офлайн).
 
 СЕМЬ БУКВ (по мандату аккаунта rtynbirf):
   R — RUVSON: корпус источников с provenance (путь + sha256 + verbatim-фрагмент).
@@ -191,9 +199,10 @@ class SemanticCoreSeed:
             rec = {**c, "fsm_verdict": v, "status": status, "reason": "; ".join(reasons) or "мост вердиктов"}
             if ghost:
                 rec["ghost"] = True
+            dnode = self.nemoy.append("D", {"text": c["text"], "fsm_verdict": v, "status": status,
+                                            "reason": rec["reason"], "ghost": ghost})
+            rec["nemoy_seal_D"] = dnode["seal"]  # v0.2: приклад = ссылка в узел генеалогии
             verdicted.append(rec)
-            self.nemoy.append("D", {"text": c["text"], "fsm_verdict": v, "status": status,
-                                    "reason": rec["reason"], "ghost": ghost})
         self.claims = verdicted
         return verdicted
 
@@ -230,8 +239,9 @@ class SemanticCoreSeed:
     def through_run(self, source: Path, context: str, out_dir: Path,
                     exec_cmd: list[str] | None = None, assess: float | None = None) -> Path:
         out_dir.mkdir(parents=True, exist_ok=True)
-        self.nemoy.append("TAKT", {"name": "P0-зерно сквозной такт", "stages": list(STAGES)})
-        self.stage_R(source)
+        self.nemoy.append("TAKT", {"name": "P0-зерно сквозной такт", "stages": list(STAGES),
+                                   "version": "v0.2"})
+        src_node = self.stage_R(source)
         raw = source.read_text(encoding="utf-8", errors="replace")
         claims = self.stage_P(raw, context)
         self.stage_D(claims)
@@ -251,12 +261,36 @@ class SemanticCoreSeed:
         report = self.stage_S()
         (out_dir / "S-отчёт.md").write_text(report, encoding="utf-8")
         self.nemoy.write(out_dir / "nemoy.jsonl")
+        # v0.2: структурированные приклады — машиночитаемый слой поверх человеческого отчёта
+        source_sha = src_node.get("source_sha256", "")
+        claims_doc = {
+            "schema": "rtynbirf/semantic-core-seed claims v0.2",
+            "source": str(source),
+            "source_sha256": source_sha,
+            "stages": list(STAGES),
+            "nemoy_chain": dict(zip(("ok", "msg"), self.nemoy.verify())),
+            "claims": [self._evidence_row(c, source_sha) for c in self.claims],
+        }
+        (out_dir / "claims.json").write_text(
+            json.dumps(claims_doc, ensure_ascii=False, indent=1), encoding="utf-8")
         with (out_dir / "verdicts.csv").open("w", newline="", encoding="utf-8") as f:
             w = csv.writer(f)
             w.writerow(["text", "ctype", "fsm_verdict", "status", "reason", "ghost"])
             for c in self.claims:
                 w.writerow([c["text"], c.get("ctype", "inference"), c.get("fsm_verdict"), c["status"], c["reason"], c.get("ghost", False)])
         return out_dir / "S-отчёт.md"
+
+    def _evidence_row(self, c: dict, source_sha: str) -> dict:
+        """v0.2: строка клейма с прикладом в полях (правило 48: клейм несёт артефакт)."""
+        evidence = {k: c[k] for k in ("exit_code", "run_id", "artifact_sha256", "raw_sha256", "log_sha256") if c.get(k) is not None}
+        if c.get("stdout_sha256"):
+            evidence["stdout_sha256"] = c["stdout_sha256"]
+        evidence["source_sha256"] = source_sha
+        evidence["nemoy_seal_D"] = c.get("nemoy_seal_D", "")
+        return {"text": c["text"], "ctype": c.get("ctype", "inference"),
+                "fsm_verdict": c.get("fsm_verdict"), "status": c["status"],
+                "reason": c["reason"], "ghost": bool(c.get("ghost")),
+                "evidence": evidence}
 
 
 # --- самотест: векторы против классов косяков ----------------------------------
@@ -328,6 +362,32 @@ def selftest() -> int:
     # В9: цепь Немоя целы после всех тактов
     results.append(("В9 цепь Немоя целы", s.nemoy.verify()[0], s.nemoy.verify()[1]))
 
+    # В10 (v0.2): приклад в полях JSON снимает призрака НА ПЕРЕЧИТАННОМ файле —
+    # призрак через-прогон живёт в claims.json как UNKNOWN, приклад в полях
+    # поднимает его без повторного прогона (транспорт честности между инструментами)
+    import tempfile, json as _json
+    with tempfile.TemporaryDirectory() as td:
+        src = Path(td) / "источник.md"
+        src.write_text("вопрос роста\nтесты прошли 11/11\n", encoding="utf-8")
+        seed2 = SemanticCoreSeed()
+        seed2.through_run(src, "В10", Path(td) / "out", exec_cmd=[sys.executable, "-c", "print(2 + 2)"])
+        doc = _json.loads((Path(td) / "out" / "claims.json").read_text(encoding="utf-8-sig"))
+        ghost_row = next(r for r in doc["claims"] if r.get("ghost"))
+        lifted = dict(ghost_row)
+        lifted["evidence"] = {**ghost_row["evidence"], "exit_code": 0}
+        ghost_after, why10 = ghost_check({"text": lifted["text"], **lifted["evidence"]})
+        ok10 = (doc["source_sha256"] != "" and ghost_row["status"] == "UNKNOWN"
+                and not ghost_after and ghost_row["evidence"]["nemoy_seal_D"] != "")
+        results.append(("В10 приклад в полях JSON снимает призрака", ok10,
+                        f"призрак={ghost_row["text"][:24]!r} -> снят: {not ghost_after} · {why10}"))
+
+        # В11 (v0.2): хеш-цепь Немоя выживает сериализацию на диск и верифицируется офлайн
+        chain2 = Nemoy()
+        chain2.nodes = [json.loads(l) for l in (Path(td) / "out" / "nemoy.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
+        okv11, msg11 = chain2.verify()
+        results.append(("В11 цепь Немоя верифицируется офлайн с диска", okv11 and len(chain2.nodes) > 3,
+                        f"узлов: {len(chain2.nodes)} · {msg11}"))
+
     bad = 0
     for label, cond, extra in results:
         bad += 0 if cond else 1
@@ -354,7 +414,7 @@ if __name__ == "__main__":
         report = seed.through_run(src, args.context, Path(args.out),
                                   exec_cmd=[sys.executable, "-c", "print(2 + 2)"], assess=0.87)
         print(report.read_text(encoding="utf-8"))
-        print(f"\nартефакты: {args.out}/(S-отчёт.md, nemoy.jsonl, verdicts.csv)")
+        print(f"\nартефакты: {args.out}/(S-отчёт.md, nemoy.jsonl, claims.json, verdicts.csv)")
         sys.exit(0)
 
     print(__doc__)

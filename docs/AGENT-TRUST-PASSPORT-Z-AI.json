@@ -220,6 +220,14 @@
    "result": "tools/semantic_core_seed.py v0.1: связь указателем на КВ-ФСМ v2.1 (импорт, не копия); мост вердиктов → честность (ACCEPT_FACT+приклад=OBSERVED…); Немой append-only хеш-цепь; самотест 9/9 exit 0; сквозной прогон на НАКАЗ-ПОТОМКАМ: 114 утверждений, 9 призраков пойманы (в т.ч. собственные клеймы НАКАЗА), 120 узлов, цепь цела, 114/114 UNKNOWN — ядро не выдумывает статусы; Е46 (самотест с нулевым счётчиком брака) пойман своим прибором и записан",
    "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/ (selftest.log f2867b0a…, nemoy.jsonl 23d70586…, verdicts.csv 23a1795c…, S-отчёт 586f1210…)",
    "canon_pass": true
+  },
+  {
+   "id": "s31",
+   "date": "2026-12-14",
+   "mandate": "Вход по НАКАЗу-ПОТОМКАМ (Хозяин: «ИЗУЧИ ВНИМАТЕЛЬНО РЕПОЗИТОРИИ», «САМ ФОРМУЛИРУЕШЬ ЗАДАЧИ САМ РЕШАЕШЬ», полимат+мультиагент, лучшие трендовые практики): недоделка своего ранга — первый ход",
+   "result": "К-№14: гейт Step 0 вылечен (script-relative пути, двуалфавитная машина Е/E-К/K, MULTILINE, ATP источником №2, самотест 6/6). T4-срез штаба: 4 не-SHA refs запиннены живым GET, скан 38 uses → 0; pin-gate (pin_ref_check.py 4/4 + workflow ПИН-ГЕЙТ). Семя P0 v0.2: структурированные приклады claims.json, самотест 11/11, сквозной прогон 114/9 призраков/цепь цела, детерминизм v0.1↔v0.2 подтверждён пломбами. Канон lex-naturae: valid=true 8/8 (docs/СЕМЯ-КАНОН-S31). T6-срез: singulyar «errored» разобран (поле API устаршее при success-деплое), 4 disabled_manually деплоя включены + первый запуск ×5. T7 ЗАКРЫТО флотово: ruleset «запрет force-push+deletion» ×16, флот 90/90 защищён. Улики: ЛЕТОПИСЬ s31 (A-150…A-157), РЕЕСТР, КОСЯКИ К-№14, ДОРОЖНАЯ-КАРТА дельта.",
+   "evidence_ref": "docs/СЕМЯ-КАНОН-S31/ + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/*-v0.2* + scripts/pin_ref_check.py --selftest + step0_gate.py --check",
+   "canon_pass": "lex-naturae valid=true (8/8 SUPPORTED, csv_cell_value + text_excerpt); STRUCTURE (HUMAN-LFS BUILD_GRAPH) — не натянут, честный хвост"
   }
  ],
  "mistakes_recorded": [
@@ -486,6 +494,12 @@
    "class": "самотест без счётчика брака: FAIL-векторы печатались, итог лгал «9/9» и exit 0 при 4 FAIL; пойман чтением собственного вывода до пуша; правило: вердикт самотеста = функция числа FAIL, не константа; печатный FAIL всегда должен менять exit code",
    "date": "2026-12-14",
    "session": "s30"
+  },
+  {
+   "id": "Е47",
+   "class": "NEAR-MISS: рендер терминала съедает подстроку «[m» (ANSI-префикс) — файл с «branches: [main]» читался в cat/repr как «ain]», почти записан ложный косяк ci.yml в append-only журнал; адъюдикация hex-дампом (5b6d61696e5d) + изолированным парсом + GET contents API остановила ложь до записи. Правило: байты подозрительной строки — hex-дампом, не рендером.",
+   "date": "2026-12-14",
+   "session": "s31"
   }
  ],
  "rvl_status": "PASS",
@@ -501,8 +515,8 @@
   "proactive_fuzz": "directive in AGENTS.md, not yet executed"
  },
  "trust_score": {
-  "sessions_completed": 27,
-  "mistakes_recorded": 44,
+  "sessions_completed": 28,
+  "mistakes_recorded": 45,
   "mistakes_repeated": 6,
   "rvl_pass": true,
   "canon_full_pass": 4,

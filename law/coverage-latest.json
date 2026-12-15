@@ -1,14 +1,14 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-15T09:41:58Z",
+  "generated_at": "2026-12-15T10:21:20Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
     "repos_total": 91,
-    "live": 90,
-    "archived": 1,
-    "ref_covered": 90,
+    "live": 91,
+    "archived": 0,
+    "ref_covered": 91,
     "block_covered": 82,
     "no_reference": 0,
     "no_agents": 0,
@@ -16,12 +16,10 @@
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "90/90",
-    "block": "82/90"
+    "reference": "91/91",
+    "block": "82/91"
   },
-  "exceptions": [
-    "rtynbirf/universal-agent"
-  ],
+  "exceptions": [],
   "repos": [
     {
       "repo": "rtynbirf/.github",
@@ -1485,15 +1483,18 @@
     {
       "repo": "rtynbirf/universal-agent",
       "branch": "main",
-      "archived": true,
+      "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "ac8749050dd108ea8409207532cd863e7e4f91ca",
-      "ref_needles": [],
+      "agents_sha": "234dc7c6a4d9b1df30f468d3e00bf41a34c2d47e",
+      "ref_needles": [
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
+      ],
       "block": false,
-      "covered_ref": false,
-      "state": "ARCHIVED_NO_REF",
-      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
+      "covered_ref": true,
+      "state": "COVERED_REF",
+      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
     },
     {
       "repo": "rtynbirf/voice-atlas-llm",
@@ -1567,16 +1568,22 @@
   "cross_check": {
     "mode": "public-listing+raw",
     "status": "MATCH",
-    "total": 90,
-    "live": 90,
-    "ref_covered": 90,
+    "total": 91,
+    "live": 91,
+    "ref_covered": 91,
     "block_covered": 82,
-    "census_ref_covered": 90,
+    "census_ref_covered": 91,
     "census_block_covered": 82,
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": [],
+  "drift_events": [
+    {
+      "type": "UNARCHIVED_COVERED",
+      "repo": "rtynbirf/universal-agent",
+      "detail": "окаменелость разморожена"
+    }
+  ],
   "sirena": {
     "action": "none"
   }

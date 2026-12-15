@@ -3,7 +3,7 @@ name: agent protocol smoke preflight
 on:
   push:
     branches:
-      - experiment/phase1-smoke-implementation
+      - experiment/phase1-smoke-clean
     paths:
       - "tools/agent_protocol_smoke_preflight.py"
       - "tests/test_agent_protocol_smoke_preflight.py"

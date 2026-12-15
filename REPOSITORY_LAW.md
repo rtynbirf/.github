@@ -60,3 +60,12 @@ GitHub распространяет default community health files (наприм
 ## Account-wide agent execution algorithm · 2026-12-15
 
 The shared operational algorithm is defined in [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). It is mandatory guidance for all repositories in this account and is additive to this law: this law governs completion and production readiness; the protocol governs task framing, evidence-driven execution, multi-agent coordination, SSOT/provenance, safe change control, REAP, and reproducible handoff. Repository-specific AGENTS.md files must retain their domain rules and reference the canonical account law/protocol. Do not overwrite local doctrine or claim rollout solely because this file exists; verify the live repository inventory, local references, and commit SHAs using the fleet adoption audit.
+
+
+## Account-wide agent execution protocol · 2026-12-15
+
+The canonical operational core is [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). It is additive to this law and to each repository's local doctrine. It introduces task-scaled contracts (T0–T3), evidence labels for material claims, a five-attempt reassessment threshold, proportional STATE.md handoffs, and an evidence-led protocol evolution cycle.
+
+The universal core deliberately excludes repository-specific architecture. Each root `AGENTS.md` remains the local project profile and must explicitly direct agents to read the canonical core. A link is adoption evidence only when the target resolves and the local instruction tells the agent when/how to use it.
+
+Effectiveness is not presumed: evaluate exact versions against identical tasks, including a no-instructions control where safe. Three runs per condition are a pilot only. Keep hidden acceptance tests outside the agent-visible workspace and execute evaluation in a separate trusted context.

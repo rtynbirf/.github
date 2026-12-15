@@ -125,6 +125,7 @@ def main():
     }
     try:
         repos = list_repos()
+        report["token_mode"] = TOKEN_MODE[0]  # честный режим после пробы аутентификации
         with ThreadPoolExecutor(max_workers=12) as ex:
             inspected = list(ex.map(inspect, repos))
         targets = [n for n, st, _ in inspected if st == "no_eol"]

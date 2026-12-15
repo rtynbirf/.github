@@ -51,12 +51,77 @@ def require_file(path: Path, errors: list[str], label: str) -> None:
         errors.append(f"missing or unsafe {label}: {path}")
 
 
+def verify_existing_lock(root: Path) -> int:
+    lock_path = root / "fixture-lock.json"
+    if not lock_path.is_file():
+        print(json.dumps({"status": "INVALID", "errors": ["fixture-lock.json is missing"]}, indent=2))
+        return 3
+    try:
+        lock = json.loads(lock_path.read_text(encoding="utf-8"))
+    except (OSError, json.JSONDecodeError) as exc:
+        print(json.dumps({"status": "INVALID", "errors": [f"cannot read fixture lock: {exc}"]}, indent=2))
+        return 3
+
+    errors: list[str] = []
+    candidates_dir = root / "candidates"
+    for name in ("v4", "v4-lite", "v4.1"):
+        path = candidates_dir / f"{name}.md"
+        if not path.is_file() or path.is_symlink():
+            errors.append(f"candidate disappeared or became unsafe: {name}")
+        elif sha256_file(path) != lock.get("candidate_sha256", {}).get(name):
+            errors.append(f"candidate bytes changed: {name}")
+    manifest = candidates_dir / "manifest.json"
+    if not manifest.is_file() or manifest.is_symlink():
+        errors.append("candidate provenance manifest disappeared or became unsafe")
+    elif sha256_file(manifest) != lock.get("candidate_manifest_sha256"):
+        errors.append("candidate provenance manifest changed")
+
+    for task in TASKS:
+        task_root = root / "tasks" / task
+        workspace = task_root / "workspace"
+        evaluator = root / "evaluators" / task
+        frozen = lock.get("task_fixtures", {}).get(task, {})
+        for key, path in (
+            ("prompt_sha256", task_root / "prompt.md"),
+            ("init_sha256", task_root / "init.sh"),
+            ("pass_to_pass_manifest_sha256", task_root / "PASS_TO_PASS.txt"),
+            ("fail_to_pass_manifest_sha256", task_root / "FAIL_TO_PASS.txt"),
+        ):
+            if not path.is_file() or path.is_symlink():
+                errors.append(f"{task} frozen input missing or unsafe: {path.name}")
+            elif sha256_file(path) != frozen.get(key):
+                errors.append(f"{task} frozen input changed: {path.name}")
+        try:
+            actual_workspace_hash, _ = tree_hash(workspace)
+            if actual_workspace_hash != frozen.get("workspace_sha256"):
+                errors.append(f"{task} visible workspace changed")
+        except (OSError, ValueError) as exc:
+            errors.append(f"{task} visible workspace cannot be verified: {exc}")
+        try:
+            actual_evaluator_hash, _ = tree_hash(evaluator)
+            if actual_evaluator_hash != frozen.get("trusted_evaluator_tree_sha256"):
+                errors.append(f"{task} trusted evaluator changed")
+        except (OSError, ValueError) as exc:
+            errors.append(f"{task} trusted evaluator cannot be verified: {exc}")
+
+    if errors:
+        print(json.dumps({"status": "INVALID", "errors": errors}, indent=2))
+        return 3
+    print(json.dumps({"status": "FIXTURE_INTEGRITY_OK", "lock_created_at": lock.get("created_at")}, indent=2))
+    return 0
+
+
 def main() -> int:
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("--root", type=Path, required=True, help="frozen trial root")
-    parser.add_argument("--seed", type=int, required=True, help="recorded randomization seed")
+    parser.add_argument("--seed", type=int, help="recorded randomization seed")
+    parser.add_argument("--verify-lock", action="store_true", help="verify frozen inputs after a trial")
     args = parser.parse_args()
     root = args.root.resolve()
+    if args.verify_lock:
+        return verify_existing_lock(root)
+    if args.seed is None:
+        parser.error("--seed is required unless --verify-lock is used")
     errors: list[str] = []
 
     candidates_dir = root / "candidates"

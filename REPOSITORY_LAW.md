@@ -62,6 +62,10 @@ GitHub распространяет default community health files (наприм
 The shared operational algorithm is defined in [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). It is mandatory guidance for all repositories in this account and is additive to this law: this law governs completion and production readiness; the protocol governs task framing, evidence-driven execution, multi-agent coordination, SSOT/provenance, safe change control, REAP, and reproducible handoff. Repository-specific AGENTS.md files must retain their domain rules and reference the canonical account law/protocol. Do not overwrite local doctrine or claim rollout solely because this file exists; verify the live repository inventory, local references, and commit SHAs using the fleet adoption audit.
 
 
+## Принцип участия: «наши = свои + пока не задействованные»
+
+«Чужой» не означает врага или угрозу. В рамках общей системы «наши» включают уже участвующих и пока не задействованных. Принадлежность, состояние участия, роль/полномочия и проверка доверия — четыре разные оси. Незадействованный участник не считается враждебным по умолчанию; ему нужен понятный путь приглашения, наблюдения, запроса доступа или вклада. Ограничения применяются к конкретным действиям и ресурсам на основании полномочий и доказательств, а не к предполагаемой лояльности человека или агента. См. обязательное уточнение в [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md).
+
 ## Account-wide agent execution protocol · 2026-12-15
 
 The canonical operational core is [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). Every agent working in any account repository MUST read it after the local AGENTS.md and before T1–T3 work. This requirement applies transitively to every repository whose root AGENTS.md already links to this mandatory law. The core is additive to this law and to each repository's local doctrine. It introduces task-scaled contracts (T0–T3), evidence labels for material claims, a five-attempt reassessment threshold, proportional STATE.md handoffs, and an evidence-led protocol evolution cycle.

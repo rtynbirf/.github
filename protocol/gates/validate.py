@@ -92,7 +92,7 @@ def validate(protocol, hypotheses_doc, evidence_doc):
         if not isinstance(refs, list):
             errors.append(f"{hid}: evidence_ids must be a list")
             refs = []
-        if kind in {"direct", "paraphrase"} and not refs:
+        if kind in {"direct", "paraphrase", "inference"} and not refs:
             errors.append(f"{hid}: {kind} attribution requires evidence")
         if kind == "our_hypothesis" and refs:
             errors.append(f"{hid}: our_hypothesis cannot be used to attribute external evidence")

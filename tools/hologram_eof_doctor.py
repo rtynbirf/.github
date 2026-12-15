@@ -35,12 +35,14 @@ TOKEN_MODE = ["аноним (GH_TOKEN пуст)"]
 
 def api(path, method="GET", data=None):
     body = json.dumps(data).encode() if data else None
-    req = urllib.request.Request(f"{API}{path}", data=body, method=method, headers={
-        "Authorization": f"token {TOKEN}" if TOKEN else "",
+    headers = {
         "Accept": "application/vnd.github+json",
         "User-Agent": "hologram-eof-doctor",
         "Content-Type": "application/json",
-    })
+    }
+    if TOKEN:  # шрам 19:48Z: пустой заголовок Authorization = 401 вместо анонимного режима
+        headers["Authorization"] = f"token {TOKEN}"
+    req = urllib.request.Request(f"{API}{path}", data=body, method=method, headers=headers)
     with urllib.request.urlopen(req, timeout=30) as r:
         raw = r.read()
         return json.loads(raw) if raw else {}

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-15T11:11:35Z",
+  "generated_at": "2026-12-15T15:02:13Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -27,7 +27,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "54fac3cd395444a35c9bee8c0ac1ebfe4ca38814",
+      "agents_sha": "035959f580e0fd6124948e2fc45d7df2d7681a72",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"
@@ -43,7 +43,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "0016a74d6a87bdfb8d770ce42dfbb51cc132019d",
+      "agents_sha": "c2b7240a32054ed65232b8b1d6f1bca3369c65c4",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -60,7 +60,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4fd21bf919766a83d90c0c75e601f6c518cb8bca",
+      "agents_sha": "6077df06062772a10d1e193f85a17d350922b756",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -77,7 +77,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "1b638e94b0b623429099a5693a09d6435e6ff974",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -94,7 +94,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "c848daa7661c1de1371ef22b1c82ade2ed9269fa",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -111,7 +111,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
+      "agents_sha": "b1d077061bdd3b17f2927067c501ae7dfdcab61b",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -128,7 +128,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "cbdffbea2670af2156b69b216e336d1bc36ad2af",
+      "agents_sha": "0d51a06c13ac197a302ee289b5e3fafe536964a2",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -145,7 +145,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "1eddbd8df5759d50279593457205834a849f4eb2",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -162,7 +162,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "43ec3e95e86c4fb879cc5202da3eb54bb5b017cc",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -179,7 +179,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "a09a1565ebf5afcf41250c96d552570e79e1fb50",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -196,7 +196,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "c1f25674f6d7eba848691503903e5d12fb9c0f32",
+      "agents_sha": "aa1e64fb017a920f9d2afdb9617e8697af0742bb",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -213,7 +213,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "cecbd2ee59c6bbccc6a5a61a4af3bc60b6558609",
+      "agents_sha": "3968268548604501d29fa7e46b802a6aed6e3e9d",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -230,7 +230,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "6a306bf9efd9ce9dd84fde99921d469bf0f2a28a",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -247,7 +247,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "83da80b1392629b7fb0905742178a855050b3f61",
+      "agents_sha": "e0d5d35382ef1ad8dc635413459aba8726f538f8",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -264,7 +264,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "34fdb85310e95a6b4a67a90c99de7596b914f095",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -281,7 +281,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "d9a193beebea46a11d60a65bc4617319b62fbdbb",
+      "agents_sha": "d997db56a25ac1e9e7e540240503c90091b7b1a6",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -298,7 +298,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "a3d85ae8a9e4dbb738f8575155641df9c2710885",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -315,7 +315,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "24e197657265bbae196cc9e173a740c9b2fa2597",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -332,7 +332,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
+      "agents_sha": "ee38c194c48db7c60539928a2c972775bbdf5a61",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -349,7 +349,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "e1733fe0f9330f1e2028740f875f5f0395678f11",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -366,7 +366,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "233652fb154b114771d10fa81608d7b10ad37f04",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -383,7 +383,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "d1de73720142829c4eae6ce70240b21b7a5bce50",
+      "agents_sha": "ffbe67f9db91d96ebf4a5931a6f0b87cdf6e324c",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -400,7 +400,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "cdcfb60f16b52817e2ab7275c8b324e38e4c0b55",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -417,7 +417,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "b5dbf0fddad4fc005e921c16fb57b867c8755107",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -434,7 +434,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4d38c62fb59f456e54ee7c0443bccbedfb5249f7",
+      "agents_sha": "84959a62e602cc83ef03e990cda610561a988f61",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -451,7 +451,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "b40244393d47efdb0dba9cb0f0e8b60f0d55edf5",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -468,7 +468,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4a52819428b64e86cc4a7e782ff9d3cb48a1b4ff",
+      "agents_sha": "22d17c1062885442477fe7b1060fbcde5efd4f9a",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -485,7 +485,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "3833a27643ef5d03319e07ec4accaa952244671b",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -502,7 +502,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "7bd1886acf7317a1a81a80dc5c5b5e060540add3",
+      "agents_sha": "3e74366c2d59ad793a3d660b2a351c42c011eca6",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -519,7 +519,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "9d753bb64d3625f619456509fffb4f6aa9e37bc4",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -536,7 +536,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "f04f1c0e686edf325fde6da26ef39df94e27e67f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -553,7 +553,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "104aaa621b95fef9b2951e201688f7df41aca1bb",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -570,7 +570,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "a2d0afb5b2e24a8b110a91c781a0339ded5a2522",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -587,7 +587,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
+      "agents_sha": "c1b7a2f4140542d43ae5306861d225d360b3134e",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -604,7 +604,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "024aa8ef2589f16a2b9545538da15b327d337a69",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -621,7 +621,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "bf0ed27129812fcbec497d5776ac2eb204f480cc",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -638,7 +638,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "9e9d9afa3a499c03a9bb67d0816250f2727be365",
+      "agents_sha": "f5e6174d7d314ef967e70eea03c980abf4978515",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -655,7 +655,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "83ffe3015e49e84ccb986d8ac68f092269342f5f",
+      "agents_sha": "6c16319e0dc7bee650cb22ffa4660c2905abcb10",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -672,7 +672,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "1c146fd588ffbad36fa0d8f91502a477ebccc74a",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -689,7 +689,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6e08e57410eb8437ec215473970aa4b32be4accb",
+      "agents_sha": "34386218c0b6d62fa1db051fa97804d8d4ecf43f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -706,7 +706,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "48264c19865fad157d19449b58ca1d8eb32c6ea7",
+      "agents_sha": "e877af144c4707ba417eac8aaa98a779f497e3c0",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -723,7 +723,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1aa452f017235c4d9cbc17ee2578d912b2e338c1",
+      "agents_sha": "319c4811990e0436287032bdce9941943e540415",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -740,7 +740,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "8d7f3dfaeb900c076a40055ab13dc0c9ea104a9e",
+      "agents_sha": "3464db7b532c18c250bf5f225a372f2b12a08485",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -757,7 +757,7 @@
       "archived": false,
       "private": false,
       "fork": true,
-      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
+      "agents_sha": "a396d2044fbabdd2dab25a6f2e8f54c4631be2de",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -774,7 +774,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1449e3fa5c4865c167396e8c6cf931ba1e4d7667",
+      "agents_sha": "5fc139fa74d7e85486d438e08cec81e83a2b6f40",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -791,7 +791,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6225d03cc3a149d57b58bd81fe521c1dfbea3c35",
+      "agents_sha": "d1475d379e89f44a5b4dc06a78ef5f91ba8177c6",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -808,7 +808,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6e08e57410eb8437ec215473970aa4b32be4accb",
+      "agents_sha": "992f05465666904d122721f33b52e93806f0a3aa",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -825,7 +825,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "1449e3fa5c4865c167396e8c6cf931ba1e4d7667",
+      "agents_sha": "6db65361921a478d7f90bab5e1fb381af3244708",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -842,7 +842,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "5b5de6fd6de70ee53506cc0f0e7b7e31d03fa984",
+      "agents_sha": "ca10eacf01482fd0d545afd7cdd65ca6c7f5f1f2",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -859,7 +859,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "14f0fd98c5bbb7561d9facdc624857f360226a37",
+      "agents_sha": "763b4181aec825ab685d882c126a6e3f3eef7328",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -876,7 +876,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "9dc552f6dcf78853dbe1a868a3cb64257ea3d615",
+      "agents_sha": "b903893ed2871194c40a8918b106946080c2dcfb",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -893,7 +893,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "2da58a598cd1e3862df224d609312b4c4fbcb315",
+      "agents_sha": "28e8b9b38d282c9f6cde85fa98f8cb59dd9c2b58",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -910,7 +910,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "b465430fcf8e341b2a9887a45872ce850a9c2485",
+      "agents_sha": "f078a203f1e689f22b3666c4967b9d0241567984",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -927,7 +927,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "7de696a5c80913c0aaa51c666c845832dff529b6",
+      "agents_sha": "f63d825621b99263ac7dbf1adec1c9fd2916a8dc",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -944,7 +944,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e677f1d3df01c9793649bfda8a7e148b9bd54e50",
+      "agents_sha": "55448e2b1ea5d1377bf4badb1e8fc55022415302",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -961,7 +961,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
+      "agents_sha": "8d5607c02d359b8e970c63baa58d7c232025f283",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -978,7 +978,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "90bd7b99df8414839a7ca382ff09b04ea164bb1b",
+      "agents_sha": "391864a59f287484d1e012dbedd6b9e34e3a63ec",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -995,7 +995,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "7b27f1b4143e92bf254ab1dabc4dadaf95b6e4f3",
+      "agents_sha": "56e5a2010c7f9621db80053ddccacaf61ee15995",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1012,7 +1012,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "c53871ca15a5e2b07d1c92412c8a5dcf79be23aa",
+      "agents_sha": "464d8fc8ffed0e2ef1294affb452f37b9c3d8e30",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1029,7 +1029,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6ee28e9d847bfb040800d0bf36d1a23900eebd0f",
+      "agents_sha": "0274a64434ba3943adedeb20fd5e38abf67f7c78",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1046,7 +1046,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "f5e61f665fcc6a832836ce4fde0ed3f50ee5e697",
+      "agents_sha": "37ae3c23e7153e7dfdd3dc37eb4f8b09e8babfe1",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1063,7 +1063,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "5b5de6fd6de70ee53506cc0f0e7b7e31d03fa984",
+      "agents_sha": "1f46726a274099fb5fdbc33df1e1128b83e78e46",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1080,7 +1080,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "81966d06300586f464e053661565c904dd96c41e",
+      "agents_sha": "143730633c89c4c848dbd6a0ada74e53fedb906f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1097,7 +1097,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e603a690fd3f97f52f40a0828c217ee780956f46",
+      "agents_sha": "0fbf936f6c58e862437a0aa49fe6fa96564edb45",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1114,7 +1114,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "5f7037073f4beb46b907f0252bb4b3f2dc4b76f7",
+      "agents_sha": "5501a2bca7f398053b368a8c1e430cde4f05ad6c",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1131,7 +1131,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "0e2c733b827c6db81e1c9ced8f7dfb5853607203",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1148,7 +1148,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "8d134647f775ac10b58175d4ebb015bea9ea0d4b",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1165,7 +1165,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "9d4465d0433c44d924ba3759fc034bdf934bd855",
+      "agents_sha": "f59b498fb6fe536714a2f0785639fa877a8129f8",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1182,7 +1182,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "b2957772e6b11d006cc090756c38753237dff3a6",
+      "agents_sha": "44e8eadaa1d748451a4bdec9bc5488e448308d51",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1199,7 +1199,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6e08e57410eb8437ec215473970aa4b32be4accb",
+      "agents_sha": "157ac151abd5ded2635f2b4e08e1edc47cfd8944",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1216,7 +1216,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "5b5de6fd6de70ee53506cc0f0e7b7e31d03fa984",
+      "agents_sha": "455d8e2748b852c740988514007aae950b21b123",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1249,7 +1249,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "4667341fbbe384273373464295ddff891ad2e1af",
+      "agents_sha": "0bf226f242b57e8e78722364c89630688200304b",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1266,7 +1266,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "856a5376395495b887297b6c18251f6ede7df30f",
+      "agents_sha": "2ce279c46157499492b52054a9f2414e77b42149",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1283,7 +1283,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "fa90ebc9f143e05fa3b5aad2a25b003c611a68d4",
+      "agents_sha": "f8f98d82409dabb728ac96f1275b7b5c67030881",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1300,7 +1300,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "c53871ca15a5e2b07d1c92412c8a5dcf79be23aa",
+      "agents_sha": "b5d47870993be0c2b83644080abf8be60a68f0a0",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1317,7 +1317,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "ed0fbf4beaf35471e1f0fe6ba1a9ab2caacf4cf4",
+      "agents_sha": "62bf9f415f40e929d2f4993c51efad81b1a5537f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1334,7 +1334,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "0900f6bfdb67d5f0f6fc7e13293c835584d2d36d",
+      "agents_sha": "d0d9f9bdbea20c52c532fe9338bdca5be3d6de9a",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1351,7 +1351,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "c343987dda7d75117cf86f3cf9227c11e4ae751e",
+      "agents_sha": "77605c40a802fe3383ad43dc580050fd092b4fc0",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"
@@ -1367,7 +1367,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "734b1f557c32c2b647554b6f858f5914be0fe84d",
+      "agents_sha": "8d4d2e2fcc678a3e7df3022d9122caa0ca02a60e",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1384,7 +1384,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "e18faf190f5264e5f3041879391df415ca03dde1",
+      "agents_sha": "4e2358a209b7e5762b659ffe4a0d60fd8cde1ba1",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1401,7 +1401,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6e08e57410eb8437ec215473970aa4b32be4accb",
+      "agents_sha": "e5338caae1196f749a935e1f20e59db2dbe67858",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1418,7 +1418,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "6b0a0dd981476371cb2be23a8f214c04c7ae2c47",
+      "agents_sha": "aaf9786e56f2e6aa101b70fef3020b43f28b8286",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1435,7 +1435,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "94a0da42527c66fb84e1505687bc92c73d3ee8de",
+      "agents_sha": "aad2f45c9cd90325a807cb30e63092053981f499",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1452,7 +1452,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "fcef1688d6fe1c4946c545ca6a490003f1bb7939",
+      "agents_sha": "df0b7b1da910a3ed50ddd6a1cae2054513163a40",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1469,7 +1469,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "da2b74f0b457b8638765e0ca111a1322cc830320",
+      "agents_sha": "945e181c018a227fb2f6bc96d33ceed055c7f201",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1486,7 +1486,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "234dc7c6a4d9b1df30f468d3e00bf41a34c2d47e",
+      "agents_sha": "a6a1e00159a45cfd1387955b4d7e6266e7db33e2",
       "ref_needles": [
         "REPOSITORY_LAW",
         "Закон завершённого результата"
@@ -1502,7 +1502,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "500e8a32d860ae111f4172e359346ca9c9057e47",
+      "agents_sha": "d366a1b70dd86ea907c93884e1c9d460859602e7",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1519,7 +1519,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "7836b64d64e838e760228e5cc1767629c42d7885",
+      "agents_sha": "6dc50a813bb2ca77d5159b9e14496be2c9040c77",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1536,7 +1536,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "eff66ee5b55d471df13ee1e8128bfe839b1e1975",
+      "agents_sha": "f52c3976c70c86c15664a8d2c49d9b369d8e7497",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1553,7 +1553,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "2710924ef1e1bda9df5db8728eed446833feb841",
+      "agents_sha": "8d51876c7d5ec2a713cb9608a33993f945868588",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",

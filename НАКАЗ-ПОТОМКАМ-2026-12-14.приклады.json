@@ -1,0 +1,70 @@
+{
+  "schema": "prilady.v1",
+  "doc": "НАКАЗ-ПОТОМКАМ-2026-12-14.md",
+  "date": "2026-12-14",
+  "basis": "Приклады вычислены в клоне rtynbirf/.github 2026-12-14 (sha256sum, rg), не выдуманы. Ядро (tools/semantic_core_seed.py v0.2) воспроизводит каждый приклад само; OBSERVED только при сходстве, иначе UNKNOWN + причина (fail-closed).",
+  "seal_note": "Текст НАКАЗа запечатан и не переписывается; sidecar — транспорт прикладов, MEANING ≠ TRANSPORT. Якорь match обязан быть дословной подстрокой строки-утверждения (Е47).",
+  "doc_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+  "claims": [
+    {
+      "match": "Приклад (правило №48): отчёт с пломбой",
+      "ctype": "fact",
+      "note": "пломба отчёта второго исполнителя (assembly-protocol v7), §4 НАКАЗа",
+      "prilad": {
+        "kind": "file_sha256",
+        "path": "docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md",
+        "sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217"
+      }
+    },
+    {
+      "match": "| assembly-protocol v7 | **ВЕРИФИЦИРОВАНО** вторым исполнителем |",
+      "ctype": "fact",
+      "note": "вердикт верификации v7 подтверждается живой пломбой отчёта в docs/",
+      "prilad": {
+        "kind": "file_sha256",
+        "path": "docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md",
+        "sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217"
+      }
+    },
+    {
+      "match": "| Отчёт второго исполнителя | `docs/ОТЧЁТ",
+      "ctype": "fact",
+      "note": "сведение пломб §10 НАКАЗа: файл отчёта с его пломбой",
+      "prilad": {
+        "kind": "file_sha256",
+        "path": "docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md",
+        "sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217"
+      }
+    },
+    {
+      "match": "| Пиннинг `actions/checkout` в `.github` |",
+      "ctype": "fact",
+      "note": "T4-срез (правило +1): SHA-пин в revomat.yml",
+      "prilad": {
+        "kind": "file_contains",
+        "path": "revomat.yml",
+        "needle": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262"
+      }
+    },
+    {
+      "match": "| Пиннинг checkout | `actions/checkout` →",
+      "ctype": "fact",
+      "note": "T4-срез (правило +1): SHA-пин в workflows/chronicle-audit.yml",
+      "prilad": {
+        "kind": "file_contains",
+        "path": "workflows/chronicle-audit.yml",
+        "needle": "actions/checkout@11d5960a326750d5838078e36cf38b85af677262"
+      }
+    },
+    {
+      "match": "(ATP) — трек-рекорд агента Z.ai",
+      "ctype": "fact",
+      "note": "ATP ведёт сессии: s28/s29 живы в паспорте доверия",
+      "prilad": {
+        "kind": "file_contains",
+        "path": "docs/AGENT-TRUST-PASSPORT-Z-AI.json",
+        "needle": "\"s28\""
+      }
+    }
+  ]
+}

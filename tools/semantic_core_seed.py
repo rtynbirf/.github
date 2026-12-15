@@ -1,20 +1,29 @@
 #!/usr/bin/env python3
 # -*- coding: utf-8 -*-
 """
-СЕМЯ СЕМАНТИЧЕСКОГО ЯДРА (P0) — исполняемое зерно D/U/R/P/A/N/S · v0.2 · 2026-12-14
+СЕМЯ СЕМАНТИЧЕСКОГО ЯДРА (P0) — исполняемое зерно D/U/R/P/A/N/S · v0.3 · 2026-12-14
 
 Мандат дома (AGENTS.md, ОБЩИЙ МАНДАТ ОРГАНИЗМА): организм rtynbirf, «в центре которого —
 семантическое ядро письменного текста». P0 = реальная сквозная работа ядра. Это семя —
 первый исполняемый сквозной такт: текст проходит R→P→D→U→A→N→S, каждый этап пишет узел
 генеалогии (N — Немой, append-only хеш-цепь), финальный отчёт читает человек (S).
 
-v0.2 (такт s31) — СТРУКТУРИРОВАННЫЕ ПРИКЛАДЫ (честный хвост отчёта v0.1 §3.2):
-  сквозной прогон пишет claims.json — каждое утверждение несёт приклад в машиночитаемых
-  полях (exit_code, stdout_sha256, источник+sha, пломба узла D в Немое). «Приклад
-  снимает призрака» теперь работает не только внутри прогона (В3), но и ПЕРЕДАЁТСЯ
-  наружу: любой инструмент дома читает поля, а не пересказ. Новый самотест: В10
-  (приклад в полях JSON снимает призрака на перечитанном файле), В11 (хеш-цепь
-  Немоя выживает сериализацию на диск и верифицируется офлайн).
+v0.2 (такт s31, второй исполнитель на origin) — СТРУКТУРИРОВАННЫЕ ПРИКЛАДЫ (честный хвост
+  отчёта v0.1 §3.2): сквозной прогон пишет claims.json — каждое утверждение несёт приклад
+  в машиночитаемых полях (exit_code, stdout_sha256, источник+sha, пломба узла D в Немое).
+  «Приклад снимает призрака» теперь работает не только внутри прогона (В3), но и
+  ПЕРЕДАЁТСЯ наружу: любой инструмент дома читает поля, а не пересказ.
+
+v0.3 (такт s32, вливание двух параллельных исполнителей — G-2 в жизни дома): ПРИКЛАД-
+  ВЕРИФИКАТОР (правило 48 в обе стороны). Приклад клейма не принимается на веру — ядро
+  само воспроизводит его (file_sha256 / file_contains / file_exists / cmd) и только при
+  сходстве поднимает статус в OBSERVED с пометой «приклад воспроизведён ядром».
+  Несошедшийся приклад — не ложь и не призрак: UNKNOWN + причина (fail-closed,
+  противоречие сохраняется в генеалогии). Приклады подаются машиночитаемым sidecar-файлом
+  (schema prilady.v1, --claims): каждый — якорем-подстрокой к строке-утверждению
+  запечатанного документа. Текст запечатанного документа не переписывается:
+  MEANING ≠ TRANSPORT, sidecar — транспорт прикладов. Страж пути: только относительные
+  пути внутри корня клона — чужой sidecar не увидит ядром за пределы дома.
 
 СЕМЬ БУКВ (по мандату аккаунта rtynbirf):
   R — RUVSON: корпус источников с provenance (путь + sha256 + verbatim-фрагмент).
@@ -46,8 +55,8 @@ v0.2 (такт s31) — СТРУКТУРИРОВАННЫЕ ПРИКЛАДЫ (ч�
 
 Запуск:
   python3 tools/semantic_core_seed.py --selftest            (exit 0 зелёный, 2 красный)
-  python3 tools/semantic_core_seed.py --through-run --out <dir> [--source <файл>]
-                                                            (сквозной прогон: S-отчёт + nemoy.jsonl + verdicts.csv)
+  python3 tools/semantic_core_seed.py --through-run --out <dir> [--source <файл>] [--claims <json>]
+                                                            (сквозной прогон: S-отчёт + nemoy.jsonl + claims.json + verdicts.csv)
 """
 from __future__ import annotations
 
@@ -83,6 +92,81 @@ _GHOST_RE = re.compile(
     r"ВЕРИФИЦИРОВАНО|GREEN|ALL\s+OK)\b", re.IGNORECASE)
 
 ARTIFACT_KEYS = ("exit_code", "run_id", "artifact_sha256", "raw_sha256", "log_sha256")
+
+# --- приклад-верификатор (v0.3): ядро воспроизводит приклад само ---------------
+PRILAD_KINDS = ("file_sha256", "file_contains", "file_exists", "cmd")
+
+
+def verify_artifact(art: dict, root: Path) -> tuple[bool, str, dict]:
+    """Воспроизведение приклада ядром. Возврат (сошёлся?, причина, честные поля приклада).
+
+    Страж пути: только относительные пути внутри корня клона, без «..» —
+    чужой sidecar не может увести ядро за пределы дома. Fail-closed:
+    любой сбой — (False, причина, {}), никакого traceback-подделывания.
+    """
+    kind = art.get("kind")
+    path = art.get("path")
+    try:
+        target = None
+        if kind != "cmd":
+            if not path or Path(path).is_absolute() or ".." in Path(path).parts:
+                return False, "путь вне корня клона (страж)", {}
+            target = root / path
+        if kind == "file_sha256":
+            real = hashlib.sha256(target.read_bytes()).hexdigest()
+            ok = real == art.get("sha256")
+            return (ok, "" if ok else f"sha256 не сошёлся: ждано {str(art.get('sha256'))[:12]}…, есть {real[:12]}…",
+                    {"artifact_sha256": real})
+        if kind == "file_contains":
+            needle = art.get("needle", "")
+            raw = target.read_bytes()
+            ok = needle.encode("utf-8") in raw
+            return (ok, "" if ok else f"игла не найдена в {path}",
+                    {"artifact_sha256": hashlib.sha256(raw).hexdigest()})
+        if kind == "file_exists":
+            ok = target.exists()
+            return (ok, "" if ok else f"файла нет: {path}",
+                    {"run_id": f"file_exists:{path}"})
+        if kind == "cmd":
+            proc = subprocess.run(art.get("cmd", []), capture_output=True, text=True, timeout=60, cwd=root)
+            out_sha = hashlib.sha256(proc.stdout.encode()).hexdigest()
+            ok = proc.returncode == art.get("exit_code") and (not art.get("stdout_sha256") or out_sha == art["stdout_sha256"])
+            why = "" if ok else f"исполнение не сошлось: exit {proc.returncode} (ждано {art.get('exit_code')})"
+            return (ok, why, {"exit_code": proc.returncode, "stdout_sha256": out_sha})
+        return False, f"неизвестный род приклада: {kind} (жанно {', '.join(PRILAD_KINDS)})", {}
+    except Exception as exc:  # fail-closed: сбой воспроизведения — причина, не трейсбек
+        return False, f"приклад не воспроизведён: {type(exc).__name__}: {exc}", {}
+
+
+def load_sidecar(path: Path) -> dict:
+    """Sidecar прикладов (schema prilady.v1). Чужая схема — ValueError (fail-closed)."""
+    data = json.loads(Path(path).read_text(encoding="utf-8"))
+    if data.get("schema") != "prilady.v1":
+        raise ValueError(f"схема sidecar не prilady.v1: {data.get('schema')!r}")
+    if not isinstance(data.get("claims"), list):
+        raise ValueError("claims не список — fail-closed")
+    return data
+
+
+def merge_sidecar(claims: list[dict], sidecar: dict) -> list[dict]:
+    """Прикрепление прикладов к утверждениям по якорю-подстроке (первый подходящий якорь).
+
+    Е48: якорь обязан быть ДОСЛОВНОЙ подстрокой строки-утверждения — падеж/форма
+    не совпали, merge честно не прикрепил (поймано самотестом до коммита).
+    """
+    out = []
+    for c in claims:
+        nc = dict(c)
+        for entry in sidecar.get("claims", []):
+            anchor = entry.get("match", "")
+            if anchor and anchor in nc["text"] and "prilad" not in nc:
+                nc["prilad"] = dict(entry.get("prilad", {}))
+                if entry.get("ctype"):
+                    nc["ctype"] = entry["ctype"]
+                nc["prilad_ref"] = entry.get("note", "")
+                break
+        out.append(nc)
+    return out
 
 
 def ghost_check(claim: dict) -> tuple[bool, str]:
@@ -145,7 +229,8 @@ class Nemoy:
 
 # --- ядро: сквозной такт R→P→D→U→A→N→S ----------------------------------------
 class SemanticCoreSeed:
-    def __init__(self) -> None:
+    def __init__(self, root: Path | None = None) -> None:
+        self.root = root or Path(__file__).resolve().parent.parent
         self.nemoy = Nemoy()
         self.fsm = VerifierFSM()
         self.claims: list[dict] = []
@@ -175,23 +260,35 @@ class SemanticCoreSeed:
     def stage_D(self, claims: list[dict]) -> list[dict]:
         verdicted = []
         for c in claims:
+            # приклад-верификатор (v0.3): приклад воспроизводится ядром, не принимается на веру
+            prilad = c.get("prilad")
+            prilad_ok, prilad_why, prilad_real = None, "", {}
+            if prilad is not None:
+                prilad_ok, prilad_why, prilad_real = verify_artifact(prilad, self.root)
+                if prilad_ok:
+                    c = {**c, **prilad_real}
             matches_exec = bool(_GHOST_RE.search(c.get("text", "")))
             has_art = c.get("exit_code") is not None or any(c.get(k) for k in ARTIFACT_KEYS)
-            ghost = matches_exec and not has_art
+            # призрак = клейм о выполнении БЕЗ приклада; заявленный, но не воспроизведённый
+            # приклад — другой класс: не призрак, а несошедшийся приклад (fail-closed)
+            ghost = matches_exec and not has_art and prilad is None
             why = ""
             if ghost:
                 why = "клейм о выполнении без приклада: пусто " + ", ".join(
                     k for k in ARTIFACT_KEYS if not c.get(k))
-            # приклад = источник (правило 48 в обе стороны): клейм с прикладом проверяем сам собой
-            fsm_fields = dict(has_source=bool(c.get("has_source")) or has_art,
-                              source_checkable=bool(c.get("source_checkable")) or has_art,
+            fsm_fields = dict(has_source=bool(c.get("has_source")) or has_art or prilad_ok,
+                              source_checkable=bool(c.get("source_checkable")) or has_art or prilad_ok,
                               derivation_shown=bool(c.get("derivation_shown")),
                               counterexample=c.get("counterexample"),
                               spec=c.get("spec"))
             hc = Claim(c["text"], c.get("ctype", "inference"),
                        context=c.get("context", "канва ядра"), **fsm_fields)
             v, _trace, _seal = self.fsm.run(hc)
-            if matches_exec and has_art:
+            if prilad is not None and prilad_ok:
+                status, tag = "OBSERVED", "приклад воспроизведён ядром (факт запуска = артефакт)"
+            elif prilad is not None:
+                status, tag = "UNKNOWN", f"приклад не сошёлся: {prilad_why}"
+            elif matches_exec and has_art:
                 status, tag = "OBSERVED", "приклад исполнен (факт запуска = артефакт)"
             else:
                 status, tag = verdict_to_status(v, ghost, has_art)
@@ -199,6 +296,8 @@ class SemanticCoreSeed:
             rec = {**c, "fsm_verdict": v, "status": status, "reason": "; ".join(reasons) or "мост вердиктов"}
             if ghost:
                 rec["ghost"] = True
+            if prilad is not None:
+                rec["prilad"] = {**prilad, "verdict": "воспроизведён" if prilad_ok else "не сошёлся"}
             dnode = self.nemoy.append("D", {"text": c["text"], "fsm_verdict": v, "status": status,
                                             "reason": rec["reason"], "ghost": ghost})
             rec["nemoy_seal_D"] = dnode["seal"]  # v0.2: приклад = ссылка в узел генеалогии
@@ -233,17 +332,30 @@ class SemanticCoreSeed:
         lines.append("")
         ghosts = [c for c in self.claims if c.get("ghost")]
         lines.append(f"Привидения-прогоны пойманы: {len(ghosts)} из {len(self.claims)} утверждений.")
+        pr_ok = [c for c in self.claims if isinstance(c.get("prilad"), dict) and c["prilad"].get("verdict") == "воспроизведён"]
+        pr_bad = [c for c in self.claims if isinstance(c.get("prilad"), dict) and c["prilad"].get("verdict") == "не сошёлся"]
+        lines.append(f"Приклады воспроизведены ядром: {len(pr_ok)} · не сошлись (fail-closed): {len(pr_bad)}.")
         return "\n".join(lines)
 
     # сквозной прогон
     def through_run(self, source: Path, context: str, out_dir: Path,
-                    exec_cmd: list[str] | None = None, assess: float | None = None) -> Path:
+                    exec_cmd: list[str] | None = None, assess: float | None = None,
+                    claims_path: Path | None = None) -> Path:
         out_dir.mkdir(parents=True, exist_ok=True)
         self.nemoy.append("TAKT", {"name": "P0-зерно сквозной такт", "stages": list(STAGES),
-                                   "version": "v0.2"})
+                                   "version": "v0.3"})
         src_node = self.stage_R(source)
         raw = source.read_text(encoding="utf-8", errors="replace")
         claims = self.stage_P(raw, context)
+        if claims_path is not None:
+            # v0.3: sidecar прикладов — транспорт прикладов к запечатанному документу
+            sidecar = load_sidecar(claims_path)
+            self.nemoy.append("R", {"source": str(claims_path),
+                                    "source_sha256": hashlib.sha256(claims_path.read_bytes()).hexdigest(),
+                                    "excerpt": json.dumps(sidecar, ensure_ascii=False, sort_keys=True)[:180]})
+            claims = merge_sidecar(claims, sidecar)
+            self.nemoy.append("P", {"context": context, "sidecar": str(claims_path),
+                                    "prilady_attached": sum(1 for c in claims if c.get("prilad"))})
         self.stage_D(claims)
         exec_note = self.stage_U(exec_cmd, "selfcheck арифметики исполнением") if exec_cmd else None
         if exec_note and self.claims:
@@ -261,10 +373,10 @@ class SemanticCoreSeed:
         report = self.stage_S()
         (out_dir / "S-отчёт.md").write_text(report, encoding="utf-8")
         self.nemoy.write(out_dir / "nemoy.jsonl")
-        # v0.2: структурированные приклады — машиночитаемый слой поверх человеческого отчёта
+        # v0.2 (s31): структурированные приклады — машиночитаемый слой поверх человеческого отчёта
         source_sha = src_node.get("source_sha256", "")
         claims_doc = {
-            "schema": "rtynbirf/semantic-core-seed claims v0.2",
+            "schema": "rtynbirf/semantic-core-seed claims v0.3",
             "source": str(source),
             "source_sha256": source_sha,
             "stages": list(STAGES),
@@ -287,6 +399,8 @@ class SemanticCoreSeed:
             evidence["stdout_sha256"] = c["stdout_sha256"]
         evidence["source_sha256"] = source_sha
         evidence["nemoy_seal_D"] = c.get("nemoy_seal_D", "")
+        if isinstance(c.get("prilad"), dict) and c["prilad"].get("verdict"):
+            evidence["prilad"] = c["prilad"]["verdict"]  # v0.3: вердикт воспроизведения приклада
         return {"text": c["text"], "ctype": c.get("ctype", "inference"),
                 "fsm_verdict": c.get("fsm_verdict"), "status": c["status"],
                 "reason": c["reason"], "ghost": bool(c.get("ghost")),
@@ -362,7 +476,7 @@ def selftest() -> int:
     # В9: цепь Немоя целы после всех тактов
     results.append(("В9 цепь Немоя целы", s.nemoy.verify()[0], s.nemoy.verify()[1]))
 
-    # В10 (v0.2): приклад в полях JSON снимает призрака НА ПЕРЕЧИТАННОМ файле —
+    # В10 (v0.2, s31): приклад в полях JSON снимает призрака НА ПЕРЕЧИТАННОМ файле —
     # призрак через-прогон живёт в claims.json как UNKNOWN, приклад в полях
     # поднимает его без повторного прогона (транспорт честности между инструментами)
     import tempfile, json as _json
@@ -381,12 +495,64 @@ def selftest() -> int:
         results.append(("В10 приклад в полях JSON снимает призрака", ok10,
                         f"призрак={ghost_row["text"][:24]!r} -> снят: {not ghost_after} · {why10}"))
 
-        # В11 (v0.2): хеш-цепь Немоя выживает сериализацию на диск и верифицируется офлайн
+        # В11 (v0.2, s31): хеш-цепь Немоя выживает сериализацию на диск и верифицируется офлайн
         chain2 = Nemoy()
         chain2.nodes = [json.loads(l) for l in (Path(td) / "out" / "nemoy.jsonl").read_text(encoding="utf-8").splitlines() if l.strip()]
         okv11, msg11 = chain2.verify()
         results.append(("В11 цепь Немоя верифицируется офлайн с диска", okv11 and len(chain2.nodes) > 3,
                         f"узлов: {len(chain2.nodes)} · {msg11}"))
+
+    # В12 (v0.3, s32): ложный приклад cmd (ожидание не сходится) -> UNKNOWN, не призрак
+    s = SemanticCoreSeed()
+    claims = s.stage_D([{"text": "компендиум прогнан, 12 случаев", "ctype": "fact",
+                         "prilad": {"kind": "cmd", "cmd": [sys.executable, "-c", "print(2 + 2)"],
+                                    "exit_code": 7, "stdout_sha256": "ab" * 32}}])
+    results.append(("В12 ложный приклад cmd -> UNKNOWN", claims[0]["status"] == "UNKNOWN"
+                    and "не сошёлся" in claims[0]["reason"] and not claims[0].get("ghost"),
+                    f"status={claims[0]['status']}, reason={claims[0]['reason'][:44]}"))
+
+    # В13 (v0.3, s32): честный приклад cmd -> OBSERVED «воспроизведён ядром»
+    s = SemanticCoreSeed()
+    expected = hashlib.sha256(("4\n").encode()).hexdigest()
+    claims = s.stage_D([{"text": "арифметика ядра прогнана", "ctype": "fact",
+                         "prilad": {"kind": "cmd", "cmd": [sys.executable, "-c", "print(2 + 2)"],
+                                    "exit_code": 0, "stdout_sha256": expected}}])
+    results.append(("В13 честный приклад cmd -> OBSERVED", claims[0]["status"] == "OBSERVED"
+                    and "воспроизведён ядром" in claims[0]["reason"],
+                    f"status={claims[0]['status']}"))
+
+    # В14 (v0.3, s32): честный file_sha256 -> OBSERVED (пломба файла сходится)
+    s = SemanticCoreSeed()
+    lic = s.root / "LICENSE"
+    claims = s.stage_D([{"text": "лицензия в корне дома с пломбой", "ctype": "fact",
+                         "prilad": {"kind": "file_sha256", "path": "LICENSE",
+                                    "sha256": hashlib.sha256(lic.read_bytes()).hexdigest()}}])
+    results.append(("В14 честный file_sha256 -> OBSERVED", claims[0]["status"] == "OBSERVED",
+                    f"status={claims[0]['status']}"))
+
+    # В15 (v0.3, s32): ложный file_sha256 -> UNKNOWN (пломба не сошлась), fail-closed
+    s = SemanticCoreSeed()
+    claims = s.stage_D([{"text": "лицензия в корне дома с пломбой", "ctype": "fact",
+                         "prilad": {"kind": "file_sha256", "path": "LICENSE", "sha256": "de" * 32}}])
+    results.append(("В15 ложный file_sha256 -> UNKNOWN", claims[0]["status"] == "UNKNOWN",
+                    f"status={claims[0]['status']}, reason={claims[0]['reason'][:36]}"))
+
+    # В16 (v0.3, s32): страж пути — «..» и абсолютный путь отвергнуты
+    ok_up, why_up, _ = verify_artifact({"kind": "file_sha256", "path": "../вне-дома.txt", "sha256": "00" * 32}, Path.cwd())
+    ok_abs, why_abs, _ = verify_artifact({"kind": "file_sha256", "path": "/etc/passwd", "sha256": "00" * 32}, Path.cwd())
+    results.append(("В16 страж пути fail-closed", not ok_up and not ok_abs and "страж" in why_up,
+                    f"../: {why_up}; /: {why_abs}"))
+
+    # В17 (v0.3, s32): merge_sidecar прикрепляет приклад по якорю (Е48: якорь обязан
+    # быть дословной подстрокой строки-утверждения — падеж вектора не совпал, прибор поймал)
+    sidecar = {"schema": "prilady.v1", "claims": [
+        {"match": "пломбой отчёта", "ctype": "fact",
+         "prilad": {"kind": "file_exists", "path": "LICENSE"}, "note": "n1"}]}
+    merged = merge_sidecar([{"text": "строка с пломбой отчёта рядом", "context": "x"},
+                            {"text": "строка без якоря", "context": "x"}], sidecar)
+    results.append(("В17 sidecar-якорь прикреплён", merged[0].get("prilad", {}).get("kind") == "file_exists"
+                    and "prilad" not in merged[1],
+                    f"ref={merged[0].get('prilad_ref')}"))
 
     bad = 0
     for label, cond, extra in results:
@@ -401,6 +567,7 @@ if __name__ == "__main__":
     ap.add_argument("--selftest", action="store_true")
     ap.add_argument("--through-run", action="store_true")
     ap.add_argument("--source", type=str, default="")
+    ap.add_argument("--claims", type=str, default="")
     ap.add_argument("--context", type=str, default="канва ядра P0")
     ap.add_argument("--out", type=str, default="/tmp/seed_out")
     args = ap.parse_args()
@@ -410,9 +577,12 @@ if __name__ == "__main__":
 
     if args.through_run:
         seed = SemanticCoreSeed()
-        src = Path(args.source) if args.source else Path(__file__).resolve().parent.parent / "НАКАЗ-ПОТОМКАМ-2026-12-14.md"
+        root = Path(__file__).resolve().parent.parent
+        src = Path(args.source) if args.source else root / "НАКАЗ-ПОТОМКАМ-2026-12-14.md"
+        cl = Path(args.claims) if args.claims else None
         report = seed.through_run(src, args.context, Path(args.out),
-                                  exec_cmd=[sys.executable, "-c", "print(2 + 2)"], assess=0.87)
+                                  exec_cmd=[sys.executable, "-c", "print(2 + 2)"], assess=0.87,
+                                  claims_path=cl)
         print(report.read_text(encoding="utf-8"))
         print(f"\nартефакты: {args.out}/(S-отчёт.md, nemoy.jsonl, claims.json, verdicts.csv)")
         sys.exit(0)

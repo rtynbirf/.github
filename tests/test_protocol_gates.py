@@ -20,6 +20,9 @@ class GateTests(unittest.TestCase):
  def test_external_attribution_requires_quote_reference(self):
   h=copy.deepcopy(self.h); h["hypotheses"][0]["source_kind"]="direct"
   self.assertTrue(any("requires evidence" in x for x in validator.validate(self.p,h,self.e)))
+ def test_inference_requires_evidence(self):
+  h=copy.deepcopy(self.h); h["hypotheses"][0]["source_kind"]="inference"
+  self.assertTrue(any("requires evidence" in x for x in validator.validate(self.p,h,self.e)))
  def test_missing_environment_section(self):
   p=copy.deepcopy(self.p); p["required_sections"].remove("Environment")
   self.assertTrue(any("canonical section set" in x for x in validator.validate(p,self.h,self.e)))

@@ -387,3 +387,7 @@ non-fast-forward (гонка за main между ботами и заливка
 
 Обязателен для всех агентов и исполнителей аккаунта @rtynbirf. Канонический текст и Definition of Done: [REPOSITORY_LAW.md](REPOSITORY_LAW.md). Не ослаблять локальными инструкциями. Исполнитель сам находит и устраняет замечания; не перекладывает аудит и приёмку на заказчика; не объявляет работу готовой без проверки реального результата и доказательств.
 <!-- PRODUCT-COMPLETION-LAW:END -->
+
+## Shared execution algorithm
+
+The account-wide execution algorithm is maintained in [`AGENT_EXECUTION_PROTOCOL.md`](AGENT_EXECUTION_PROTOCOL.md). This document is additive to the account mandate and repository law above; it does not replace platform-specific rules or local safeguards. Preserve stricter local requirements and raise conflicts explicitly.

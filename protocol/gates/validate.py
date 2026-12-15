@@ -37,10 +37,34 @@ def validate(protocol, hypotheses_doc, evidence_doc):
             if type(limits.get(key)) is not int or limits[key] <= 0:
                 errors.append(f"stop_limits.{key} must be a positive integer")
     fields = protocol.get("state_contract", {}).get("required_fields", {})
-    if set(fields) != {"status", "stop_reason", "done", "not_done", "verified", "not_verified", "files_changed"}:
+    expected_fields = {"status", "stop_reason", "done", "not_done", "verified", "not_verified", "files_changed"}
+    if not isinstance(fields, dict) or set(fields) != expected_fields:
         errors.append("STATE.md contract has missing or unexpected fields")
-    if not protocol.get("reporting", {}).get("rule"):
+    else:
+        if fields.get("status") != ["DONE", "PARTIAL", "BLOCKED", "FAILED"]:
+            errors.append("STATE.md status enum must be DONE, PARTIAL, BLOCKED, FAILED")
+        if fields.get("stop_reason") != ["COMPLETED", "LIMIT_STEPS", "LIMIT_TIME", "LIMIT_RETRIES", "BLOCKED", "FAILED"]:
+            errors.append("STATE.md stop_reason enum is incomplete or invalid")
+        for key in ("done", "not_done", "verified", "not_verified", "files_changed"):
+            if fields.get(key) != "list":
+                errors.append(f"STATE.md {key} must be declared as list")
+    reporting = protocol.get("reporting")
+    if not isinstance(reporting, dict) or not reporting.get("rule"):
         errors.append("reporting consistency rule is required")
+    elif reporting.get("required_sections") != ["Done", "Not done", "Verified", "Not verified"]:
+        errors.append("reporting required_sections must be Done, Not done, Verified, Not verified")
+    topology = protocol.get("topology")
+    if not isinstance(topology, dict) or topology.get("default") != "T0":
+        errors.append("topology must explicitly keep T0 as the default")
+    else:
+        role_fields = {"role", "objective", "input_snapshot", "allowed_scope", "constraints", "acceptance_criteria", "output_schema", "budget", "evidence_required"}
+        if set(topology.get("role_card_required_fields", [])) != role_fields:
+            errors.append("T1 role card is missing required fields")
+        handoff_fields = {"completed", "not_completed", "decisions", "changed_files", "checks", "evidence_refs", "open_questions"}
+        if set(topology.get("handoff_required_fields", [])) != handoff_fields:
+            errors.append("T1 handoff contract is incomplete")
+        if not topology.get("journal_isolation"):
+            errors.append("T1 journal isolation requirement is mandatory")
     evidence = evidence_doc.get("evidence", [])
     if not isinstance(evidence, list):
         errors.append("evidence must be a list")

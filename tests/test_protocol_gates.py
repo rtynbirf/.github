@@ -45,4 +45,10 @@ class GateTests(unittest.TestCase):
   errors=validator.validate_state(invalid,"pass")
   self.assertTrue(any("status" in x for x in errors))
   self.assertTrue(any("done must be a list" in x for x in errors))
+ def test_state_contract_enum_is_exact(self):
+  p=copy.deepcopy(self.p); p["state_contract"]["required_fields"]["status"]=["DONE","MAYBE"]
+  self.assertTrue(any("status enum" in x for x in validator.validate(p,self.h,self.e)))
+ def test_role_card_schema_is_complete(self):
+  p=copy.deepcopy(self.p); p["topology"]["role_card_required_fields"].remove("evidence_required")
+  self.assertTrue(any("role card" in x for x in validator.validate(p,self.h,self.e)))
 if __name__=="__main__": unittest.main()

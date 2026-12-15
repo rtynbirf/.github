@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-13T21:02:54Z",
+  "generated_at": "2026-12-15T09:41:58Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -62,9 +62,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "7fdd17a6986021d029445067236f28c76a9ef1c4",
+      "agents_sha": "4fd21bf919766a83d90c0c75e601f6c518cb8bca",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -111,9 +113,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "187289849bb056022d6d0303d947f99e91cfef2f",
+      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -330,9 +334,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "187289849bb056022d6d0303d947f99e91cfef2f",
+      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -464,9 +470,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "feb0a8532ef7eb56b2490edec547dbbcaefe2bfb",
+      "agents_sha": "4a52819428b64e86cc4a7e782ff9d3cb48a1b4ff",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -581,9 +589,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "187289849bb056022d6d0303d947f99e91cfef2f",
+      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -749,9 +759,11 @@
       "archived": false,
       "private": false,
       "fork": true,
-      "agents_sha": "187289849bb056022d6d0303d947f99e91cfef2f",
+      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -951,9 +963,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "187289849bb056022d6d0303d947f99e91cfef2f",
+      "agents_sha": "e4983044802cd9b1548be51a9e0d6a9e5870f250",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,
@@ -1085,9 +1099,11 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "bfeb9fa82e49c28ea2c2dc05c745009e55db22d5",
+      "agents_sha": "e603a690fd3f97f52f40a0828c217ee780956f46",
       "ref_needles": [
-        "PRODUCT-COMPLETION-LAW"
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "Закон завершённого результата"
       ],
       "block": false,
       "covered_ref": true,

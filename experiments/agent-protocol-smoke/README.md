@@ -10,6 +10,7 @@ trial/
     v4.md
     v4-lite.md
     v4.1.md
+    manifest.json
   tasks/
     small/
       prompt.md
@@ -28,7 +29,7 @@ trial/
     integration/
 ```
 
-The `no-agents` condition omits agent instructions; it is not an empty fabricated candidate. Each test manifest contains stable test IDs, one per line; comments begin with `#`. Both manifests must be non-empty and disjoint.
+The `no-agents` condition omits agent instructions; it is not an empty fabricated candidate. `candidates/manifest.json` must declare each candidate's recoverable `source_ref`, `license`, and exact `sha256`; the preflight rejects missing provenance or byte mismatches. Each test manifest contains stable test IDs, one per line; comments begin with `#`. Both manifests must be non-empty and disjoint.
 
 ## Run
 

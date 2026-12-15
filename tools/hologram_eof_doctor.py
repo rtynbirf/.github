@@ -10,12 +10,19 @@ CI тел с pre-commit end-of-file-fixer честно краснеет на к�
 Осколок уже с \\n — НЕ трогается (никаких пустых коммитов).
 Файла нет — пропуск, не ошибка (честный отчёт).
 
-Токен: env GH_TOKEN (секрет ACCOUNT_TOKEN дома). Без токена — анонимный
-замер публичного среза, лечение невозможно (честно в отчёте, exit 0).
+Токен: env GH_TOKEN (секрет ACCOUNT_TOKEN дома). Порядок честности:
+  1) аутентифицированный срез /user/repos; 401/403 → честный fallback на
+     анонимный публичный срез /users/OWNER/repos (token_mode в отчёте);
+  2) лечение требует записи: под отклонённым/пустым токеном оно невозможно —
+     каждый отказ ложится в fails отчёта (никаких молчаливых «зелёных»);
+  3) отчёт пишется ВСЕГДА (и при крэше — поле crash); exit 1 только при
+     честном крэше (транспорт), чтобы пломба никогда не падала pathspec'ом.
 Отчёт: reports/hologram-eof-doctor-latest.json (пломбу коммитит workflow).
 """
 import base64, json, os, sys, urllib.request, urllib.error
 from concurrent.futures import ThreadPoolExecutor, as_completed
+from collections import Counter
+from datetime import datetime, timezone
 
 API = "https://api.github.com"
 OWNER = "rtynbirf"
@@ -23,7 +30,8 @@ MSG = "ГОЛОГРАММА-ДОКТОР: eof-фикс осколка — доб
 REPORT = "reports/hologram-eof-doctor-latest.json"
 WORKERS = 6
 
-TOKEN = os.environ.get("GH_TOKEN", "")
+TOKEN = os.environ.get("GH_TOKEN", "").strip()
+TOKEN_MODE = ["аноним (GH_TOKEN пуст)"]
 
 def api(path, method="GET", data=None):
     body = json.dumps(data).encode() if data else None
@@ -42,18 +50,35 @@ def raw_get(url):
     with urllib.request.urlopen(req, timeout=20) as r:
         return r.read()
 
-def list_repos():
+def _paged(path):
     out, page = [], 1
     while True:
-        chunk = api(f"/users/{OWNER}/repos?per_page=100&page={page}&sort=pushed")
-        out.extend(r["name"] for r in chunk)
+        chunk = api(f"{path}{'&' if '?' in path else '?'}per_page=100&page={page}")
+        out.extend(chunk)
         if len(chunk) < 100:
             break
         page += 1
     return out
 
+def list_repos():
+    """Аутентифицированный срез → честный анонимный fallback при 401/403."""
+    if TOKEN:
+        try:
+            repos = _paged("/user/repos?type=owner&sort=pushed")
+            TOKEN_MODE[0] = "ACCOUNT_TOKEN (аутентифицированный срез)"
+            return [r["name"] for r in repos]
+        except urllib.error.HTTPError as e:
+            if e.code in (401, 403):
+                TOKEN_MODE[0] = f"аноним (ACCOUNT_TOKEN отклонён: HTTP {e.code})"
+            else:
+                raise
+    repos = _paged(f"/users/{OWNER}/repos?sort=pushed")
+    if not TOKEN:
+        TOKEN_MODE[0] = "аноним (GH_TOKEN пуст)"
+    return [r["name"] for r in repos]
+
 def inspect(name):
-    """(name, состояние, размер) — состояние: ok|no_eol|absent|err"""
+    """(name, состояние, размер) — ok|no_eol|absent|err_*"""
     url = f"https://raw.githubusercontent.com/{OWNER}/{name}/main/hologram.json"
     try:
         d = raw_get(url)
@@ -62,7 +87,7 @@ def inspect(name):
         if e.code == 404:
             return (name, "absent", 0)
         return (name, f"err_{e.code}", 0)
-    except Exception as e:
+    except Exception:
         return (name, "err_net", 0)
 
 def heal(name):
@@ -92,46 +117,51 @@ def heal(name):
     return (name, "fail_retry", 0, "")
 
 def main():
-    repos = list_repos()
-    with ThreadPoolExecutor(max_workers=12) as ex:
-        inspected = list(ex.map(inspect, repos))
-    targets = [n for n, st, _ in inspected if st == "no_eol"]
-
-    if targets and TOKEN:
-        with ThreadPoolExecutor(max_workers=WORKERS) as ex:
-            healed = list(ex.map(heal, targets))
-    else:
-        healed = []
-
-    fixed = [r for r in healed if r[1] == "fixed"]
-    failed = [r for r in healed if r[1].startswith("fail")]
-    from collections import Counter
-    cnt = Counter(s for _, s, _ in inspected)
-    already = cnt.get("ok", 0) + len([r for r in healed if r[1] == "already_ok"])
     report = {
         "guard": "ГОЛОГРАММА-ДОКТОР",
-        "generated_at": __import__("datetime").datetime.now(__import__("datetime").timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
-        "token_mode": "ACCOUNT_TOKEN" if TOKEN else "аноним (лечение невозможно)",
-        "repos_total": len(repos),
-        "shards_present": cnt.get("ok", 0) + cnt.get("no_eol", 0),
-        "already_ok": already,
-        "fixed_count": len(fixed),
-        "fixed_list": [r[0] for r in fixed],
-        "absent": [n for n, s, _ in inspected if s == "absent"],
-        "fails": [{"repo": r[0], "code": r[1], "err": r[3]} for r in failed],
+        "generated_at": datetime.now(timezone.utc).strftime("%Y-%m-%dT%H:%M:%SZ"),
+        "token_mode": TOKEN_MODE[0],
         "law": "класс, не симптом: генератор вне контура — дом самолечится каждый тик",
     }
+    try:
+        repos = list_repos()
+        with ThreadPoolExecutor(max_workers=12) as ex:
+            inspected = list(ex.map(inspect, repos))
+        targets = [n for n, st, _ in inspected if st == "no_eol"]
+        healed = []
+        if targets and TOKEN:
+            with ThreadPoolExecutor(max_workers=WORKERS) as ex:
+                healed = list(ex.map(heal, targets))
+        elif targets and not TOKEN:
+            healed = [(n, "fail_no_token", 0, "лечение требует токена") for n in targets]
+        fixed = [r for r in healed if r[1] == "fixed"]
+        failed = [r for r in healed if r[1].startswith("fail")]
+        cnt = Counter(s for _, s, _ in inspected)
+        already = cnt.get("ok", 0) + len([r for r in healed if r[1] == "already_ok"])
+        report.update({
+            "repos_total": len(repos),
+            "shards_present": cnt.get("ok", 0) + cnt.get("no_eol", 0),
+            "already_ok": already,
+            "fixed_count": len(fixed),
+            "fixed_list": [r[0] for r in fixed],
+            "absent": [n for n, s, _ in inspected if s == "absent"],
+            "fails": [{"repo": r[0], "code": r[1], "err": r[3]} for r in failed],
+        })
+        print(f"тел {len(repos)} | осколков {report['shards_present']} | уже ок {already} | ЧИНЕНО {len(fixed)} | fail {len(failed)} | нет файла {len(report['absent'])}")
+        print("token_mode:", TOKEN_MODE[0])
+        if fixed:
+            print("чинено:", ", ".join(r[0] for r in fixed[:20]) + ("…" if len(fixed) > 20 else ""))
+        for f_ in failed[:10]:
+            print(f"  FAIL {f_[0]}: {f_[1]} {f_[3]}")
+    except Exception as e:
+        report["crash"] = f"{type(e).__name__}: {str(e)[:300]}"
+        report["repos_total"] = report.get("repos_total", 0)
+        print(f"КРЭШ (честный красный): {report['crash']}", file=sys.stderr)
     os.makedirs(os.path.dirname(REPORT), exist_ok=True)
     with open(REPORT, "w", encoding="utf-8") as fh:
         json.dump(report, fh, ensure_ascii=False, indent=1)
         fh.write("\n")
-
-    print(f"тел {len(repos)} | осколков {report['shards_present']} | уже ок {report['already_ok']} | ЧИНЕНО {len(fixed)} | fail {len(failed)} | нет файла {len(report['absent'])}")
-    if fixed:
-        print("чинено:", ", ".join(r[0] for r in fixed[:20]) + ("…" if len(fixed) > 20 else ""))
-    for f_ in failed:
-        print(f"  FAIL {f_[0]}: {f_[1]} {f_[3]}")
-    return 0
+    return 1 if "crash" in report else 0
 
 if __name__ == "__main__":
     sys.exit(main())

@@ -236,6 +236,14 @@
    "result": "semantic_core_seed.py v0.3: verify_artifact() — приклад воспроизводится ядром, не принимается на веру (file_sha256/file_contains/file_exists/cmd); sidecar prilady.v1 + merge_sidecar (--claims) к запечатанному НАКАЗу без переписывания его текста (MEANING ≠ TRANSPORT); страж пути fail-closed; их v0.2 сохранена дословно (claims.json, nemoy_seal_D, В10/В11); самотест 17/17 exit 0 (В1–В11 их + В12–В17 мои); сквозной прогон v0.3 с sidecar: 114 утверждений, 6/6 прикладов воспроизведены ядром (пломба отчёта bfca47f5… ×3, пиннинг 11d5960a… в revomat.yml и chronicle-audit.yml, ATP s28 жив), 0 несошедшихся, призраков 7, цепь цела; Е48 пойман своим прибором до коммита (якорь = дословная подстрока)",
    "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md §7 + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14-ПРИКЛАДЫ/ (S-отчёт, nemoy.jsonl, claims.json, verdicts.csv, selftest.log) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json",
    "canon_pass": true
+  },
+  {
+   "id": "s33",
+   "date": "2026-12-15",
+   "mandate": "Слово Хозяина: «Дальше по мандату: расширение sidecar на 7 оставшихся призраков и канон lex-naturae на семени» — при постоянном мандате «ПОЛИМАТ+МУЛЬТИАГЕНТ, ТВОЯ СРЕДА=ВЭБ=ЛУЧШИЕ МИРОВЫЕ ТРЕНДЫ ПРАКТИК»; правило +1 — недоделка s32 (7 призраков до прикладов) и s31 (канон BUILD_GRAPH на пакет не натянут)",
+   "result": "Ядро v0.3 не тронуто — рос транспорт и канон: (1) sidecar prilady.v1 расширен 6→12 прикладов (append-only, 6 прежних s32 дословно): 6 доприкладов на строки-призраки НАКАЗа — такт 5 (file_sha256 отчёта v7 bfca47f5…), счёт компендиума/сравнение с v6/вердикт §4 (file_contains дословных строк отчёта), изоморфизм 1 и завет 3 (file_contains доки семени — принцип записан в доме дословно; константа 0.13 — тело 1, честно осталась вне приклада); текст НАКАЗа не переписан: sha256 a35b2cd2… = doc_sha256 sidecar, сверено сборщиком fail-closed. (2) Сквозной прогон v0.3: 114 утверждений, приклады 12/12 воспроизведены ядром, 0 несошедшихся, призраков 1 (было 7), 130 узлов Немоя, цепь цела, exit 0; самотест 17/17 exit 0. (3) ПЕРВЫЙ ПОЛНЫЙ PASS КАНОНА В ДОМЕ: docs/СЕМЯ-КАНОН-S33 — STRUCTURE: PASS (HUMAN-LFS v0.4 из канонического zip singulyar-a0-audit, 5 узлов: PASS=4 + честная граница UNKNOWN=1, LOCK ok) + lex-naturae valid=true (7/7 SUPPORTED, graph_errors 0) — цель v0.5 «КАНОН-ПРОВЕРКИ-CLAIMS» закрыта делом; воспроизведение одной командой run_check.sh. Находка такта: приклад снимает призрака, но не деривацию — строки-выводы (FLAG_NEEDS_DERIVATION) с воспроизведённым прикладом остаются UNKNOWN: завет 3 «UNKNOWN честнее подрисованного PASS» исполнил сам себя. Честная граница: оставшийся призрак — «Тело 1 — ПАНКОДЕКС (СНХ)»: артефакты тела в доме отсутствуют (rg 0.13/ПАНКОДЕКС — только НАКАЗ), приклад невозможен без переноса тела; UNKNOWN держится видимым узлом s33_ghost_boundary_body1 в BUILD_GRAPH",
+   "evidence_ref": ".github/docs/СЕМЯ-КАНОН-S33/ (BUILD_GRAPH.json 221a0bc9…, lock e7ff567c…, claims.json 3451592b…, CSV 102fa83f…, логи: selftest 74253847…, through c7061e7f…, lexnaturae 448f00da…, structure 8fbd38f8…) + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-15/ (S-отчёт 1dae708a…, nemoy b20779c7…, claims f3a62ef1…, verdicts bde5889d…) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json eac911d3…",
+   "canon_pass": true
   }
  ],
  "mistakes_recorded": [
@@ -523,13 +531,14 @@
   "content_layer": "lex-naturae lex_naturae.py",
   "full_pass_claims": [
    "HUMAN-LFS-ENV-PASS",
-   "PID1-PODGON-AUDIT-PASS"
+   "PID1-PODGON-AUDIT-PASS",
+   "S33-SEED-FULL-PASS (docs/СЕМЯ-КАНОН-S33: STRUCTURE PASS HUMAN-LFS v0.4 + lex-naturae valid=true — первый полный PASS дома)"
   ],
   "step0_gate": "built (.github/scripts/step0_gate.py), not yet CI-integrated",
   "proactive_fuzz": "directive in AGENTS.md, not yet executed"
  },
  "trust_score": {
-  "sessions_completed": 29,
+  "sessions_completed": 30,
   "mistakes_recorded": 46,
   "mistakes_repeated": 6,
   "rvl_pass": true,
@@ -547,7 +556,7 @@
    "Dependabot автофиксы (PR) не включены — PR-шум на чужих орбитах; решение за Хозяином (claim AP-SEC-001)",
    "secret scanning через REST недоступен (404 ×5 доме-ядро) — настройка через UI",
    "lean-canon/singulyar/edinyy-svod: числа README не перепроверены прогоном второго исполнителя — UNKNOWN до прогона (НАКАЗ-ПОТОМКАМ §7)",
-   "канон lex-naturae/BUILD_GRAPH на семя ядра не прогнан — следующий такт (СЕМЯ-отчёт §6)"
+   "[ЗАКРЫТО s33 2026-12-15: полный PASS — docs/СЕМЯ-КАНОН-S33 (STRUCTURE PASS + lex-naturae valid=true), реплика честного хвоста СЕМЯ-отчёта §6/§8] канон lex-naturae/BUILD_GRAPH на семя ядра не прогнан — следующий такт (СЕМЯ-отчёт §6)"
   ]
  },
  "chain_of_attestations": {
@@ -563,5 +572,5 @@
   "Lock self-attestation — external witness needed for full trust",
   "Self-tested tests — independent auditor needed (META-AUDIT-CHECKLIST)"
  ],
- "updated": "2026-12-14"
+ "updated": "2026-12-15"
 }

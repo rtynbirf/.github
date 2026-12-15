@@ -101,22 +101,46 @@ def validate(protocol, hypotheses_doc, evidence_doc):
                 errors.append(f"{hid}: dangling evidence id {ref!r}")
     return errors
 
+def validate_state(state, acceptance_status=None):
+    errors = []
+    expected = {"status", "stop_reason", "done", "not_done", "verified", "not_verified", "files_changed"}
+    if not isinstance(state, dict) or set(state) != expected:
+        return ["STATE.md must contain exactly: " + ", ".join(sorted(expected))]
+    if state.get("status") not in {"DONE", "PARTIAL", "BLOCKED", "FAILED"}:
+        errors.append("STATE.md status has an invalid enum value")
+    if state.get("stop_reason") not in {"COMPLETED", "LIMIT_STEPS", "LIMIT_TIME", "LIMIT_RETRIES", "BLOCKED", "FAILED"}:
+        errors.append("STATE.md stop_reason has an invalid enum value")
+    for key in ("done", "not_done", "verified", "not_verified", "files_changed"):
+        if not isinstance(state.get(key), list) or any(not isinstance(x, str) for x in state.get(key, [])):
+            errors.append(f"STATE.md {key} must be a list of strings")
+    if state.get("status") == "DONE" and acceptance_status != "pass":
+        errors.append("STATE.md cannot be DONE unless acceptance-status is pass")
+    if state.get("status") == "DONE" and state.get("stop_reason") != "COMPLETED":
+        errors.append("STATE.md DONE requires stop_reason COMPLETED")
+    if state.get("status") == "BLOCKED" and state.get("stop_reason") != "BLOCKED":
+        errors.append("STATE.md BLOCKED requires stop_reason BLOCKED")
+    return errors
+
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--root", type=Path, default=ROOT)
+    parser.add_argument("--state", type=Path, help="optional STATE.md YAML file to validate")
+    parser.add_argument("--acceptance-status", choices=("pass", "fail", "unknown"), default="unknown")
     args = parser.parse_args()
     try:
         p = load(args.root / "protocol/protocol.yaml")
         h = load(args.root / "protocol/hypotheses.yaml")
         e = load(args.root / "protocol/evidence/index.yaml")
         errors = validate(p, h, e)
+        if args.state:
+            errors.extend(validate_state(load(args.state), args.acceptance_status))
     except Exception as exc:
         print(f"INVALID: {exc}", file=sys.stderr)
         return 2
     if errors:
-        print("\n".join(f"INVALID: {error}" for error in errors), file=sys.stderr)
+        print("\\n".join(f"INVALID: {error}" for error in errors), file=sys.stderr)
         return 2
-    print("VALID: source structure and evidence references")
+    print("VALID: source structure, evidence references" + (", and STATE.md" if args.state else ""))
     return 0
 if __name__ == "__main__":
     raise SystemExit(main())

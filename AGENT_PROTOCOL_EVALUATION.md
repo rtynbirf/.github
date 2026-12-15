@@ -103,8 +103,8 @@ Each run records repository, branch, exact HEAD, dirty state, protocol version/h
 
 - The canonical account protocol is published, but it is **not** an experimentally proven winner.
 - The minimum smoke design is now specified here; specification is not execution.
-- Exact v4 / v4-lite / v4.1 candidate bytes and provenance have not yet been recovered in the inspected GitHub scope. Candidate freeze is **BLOCKED**.
+- Exact candidate bytes have now been recovered from the uploaded archive and Library: v4 and v4-lite are the later 2026-12-15 10:44:36 members of `files (1).zip`; the earlier top-level tar members are preserved as superseded hashes. The v4.1 slot is mapped provisionally to the 314-line Library upload titled `AGENTS.md — единый протокол работы (эмерджентная версия)`; the file itself does **not** self-label v4.1. All three SHA-256 values and source notes are recorded in `experiments/agent-protocol-smoke/candidate-freeze.json`. The exact files are packaged in the companion candidate bundle artifact.
 - The earlier `fix-bug-test.sh` prototype is not a valid isolated evaluator: it creates a sibling hidden directory, has no demonstrated sandbox boundary, does not separate named PASS_TO_PASS / FAIL_TO_PASS result sets, does not pin fixture hashes, does not anonymize conditions, and has no deterministic init contract. Do not use it for scored trials until independently hardened.
-- **AGENTS smoke: NOT RUN.**
+- **AGENTS smoke: NOT RUN.** Candidate bytes are recovered and hashed; fixture assembly, isolation attestation, and all 24 scored runs remain outstanding.
 - **Organism acceptance: NOT RUN as a unified six-family campaign.** Existing subsystem PRs/tests remain scoped to their own HEAD and must be revalidated against current HEAD before acceptance.
 - A PASS is limited to the exact task, HEAD, model/configuration, and environment tested. Reachability of instructions is not proof of agent behavior.

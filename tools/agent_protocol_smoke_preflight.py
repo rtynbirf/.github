@@ -12,7 +12,6 @@ import hashlib
 import json
 import os
 import random
-import sys
 from datetime import datetime, timezone
 from pathlib import Path
 
@@ -67,10 +66,38 @@ def main() -> int:
         "v4.1": candidates_dir / "v4.1.md",
     }
     candidate_hashes: dict[str, str] = {}
+    candidate_sources: dict[str, dict[str, str]] = {}
+    candidate_manifest = candidates_dir / "manifest.json"
+    require_file(candidate_manifest, errors, "candidate provenance manifest")
+    manifest_data = {}
+    if candidate_manifest.is_file() and not candidate_manifest.is_symlink():
+        try:
+            manifest_data = json.loads(candidate_manifest.read_text(encoding="utf-8"))
+        except (OSError, json.JSONDecodeError) as exc:
+            errors.append(f"invalid candidate provenance manifest: {exc}")
+    manifest_entries = manifest_data.get("candidates", {}) if isinstance(manifest_data, dict) else {}
     for name, path in candidate_files.items():
         require_file(path, errors, f"candidate {name}")
+        entry = manifest_entries.get(name) if isinstance(manifest_entries, dict) else None
+        if not isinstance(entry, dict):
+            errors.append(f"missing provenance entry for candidate {name}")
         if path.is_file() and not path.is_symlink():
-            candidate_hashes[name] = sha256_file(path)
+            actual_hash = sha256_file(path)
+            candidate_hashes[name] = actual_hash
+            if isinstance(entry, dict):
+                source_ref = entry.get("source_ref")
+                license_name = entry.get("license")
+                declared_hash = entry.get("sha256")
+                if not isinstance(source_ref, str) or not source_ref.strip():
+                    errors.append(f"candidate {name} has no recoverable source_ref")
+                if not isinstance(license_name, str) or not license_name.strip():
+                    errors.append(f"candidate {name} has no license/provenance declaration")
+                if declared_hash != actual_hash:
+                    errors.append(f"candidate {name} SHA-256 does not match manifest")
+                candidate_sources[name] = {
+                    "source_ref": str(source_ref or ""),
+                    "license": str(license_name or ""),
+                }
 
     task_records = {}
     for task in TASKS:
@@ -153,6 +180,8 @@ def main() -> int:
         "created_at": datetime.now(timezone.utc).isoformat(),
         "seed": args.seed,
         "candidate_sha256": candidate_hashes,
+        "candidate_sources": candidate_sources,
+        "candidate_manifest_sha256": sha256_file(candidate_manifest),
         "task_fixtures": task_records,
         "matrix_runs": len(matrix),
         "status": "PREFLIGHT_ONLY_ISOLATION_NOT_PROVEN",

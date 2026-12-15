@@ -36,4 +36,13 @@ class GateTests(unittest.TestCase):
   e={"evidence":[{"id":"Q1","url":"https://example.test","accessed":"2026-12-15","quote":"","context":"paragraph","claim_type":"direct"}]}
   h=copy.deepcopy(self.h); h["hypotheses"][0]["source_kind"]="direct"; h["hypotheses"][0]["evidence_ids"]=["Q1"]
   self.assertTrue(any("quote is required" in x for x in validator.validate(self.p,h,e)))
+ def test_state_schema_and_done_gate(self):
+  valid={"status":"DONE","stop_reason":"COMPLETED","done":["implemented"],"not_done":[],"verified":["tests pass"],"not_verified":[],"files_changed":["a.py"]}
+  self.assertTrue(any("cannot be DONE" in x for x in validator.validate_state(valid,"unknown")))
+  self.assertEqual([],validator.validate_state(valid,"pass"))
+ def test_state_invalid_enum_and_list_type(self):
+  invalid={"status":"FINISHED","stop_reason":"COMPLETED","done":"not-a-list","not_done":[],"verified":[],"not_verified":[],"files_changed":[]}
+  errors=validator.validate_state(invalid,"pass")
+  self.assertTrue(any("status" in x for x in errors))
+  self.assertTrue(any("done must be a list" in x for x in errors))
 if __name__=="__main__": unittest.main()

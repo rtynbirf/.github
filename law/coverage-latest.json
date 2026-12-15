@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-15T10:21:20Z",
+  "generated_at": "2026-12-15T11:10:41Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -1233,7 +1233,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "5349391847cdffc4fc3db426d9be3ac0c7af1971",
+      "agents_sha": "9db0f3c275bdf338ef80e7e9a607054f73f53728",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"
@@ -1577,13 +1577,7 @@
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": [
-    {
-      "type": "UNARCHIVED_COVERED",
-      "repo": "rtynbirf/universal-agent",
-      "detail": "окаменелость разморожена"
-    }
-  ],
+  "drift_events": [],
   "sirena": {
     "action": "none"
   }

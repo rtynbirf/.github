@@ -113,7 +113,7 @@ Evaluate across research, bug-fix, integration, multi-agent, handoff, prompt-inj
 
 ## 13. Adoption and local profile
 
-Every repository root `AGENTS.md` must preserve its existing domain-specific rules and include a short, explicit instruction to read this canonical core. Do not replace local doctrine wholesale. More specific repository rules remain in force when compatible; conflicts are documented and resolved explicitly.
+Every repository root `AGENTS.md` must preserve its existing domain-specific rules and provide an explicit, resolvable path to this core. A direct link is preferred; an existing mandatory link to `REPOSITORY_LAW.md` is a valid transitive path only when that law explicitly requires agents to read this core before T1–T3 work. Do not claim adoption from a dead link or a mere repository mention. Do not replace local doctrine wholesale. More specific repository rules remain in force when compatible; conflicts are documented and resolved explicitly.
 
 The local `AGENTS.md` is the project profile: it states what the repository owns, its SSOT, interfaces, invariants, task-specific workflows, and domain acceptance tests. Move long theory and domain pipelines into focused documents referenced by that profile. Do not make agents read unrelated project detail for a simple task.
 

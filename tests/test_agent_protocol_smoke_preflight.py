@@ -114,6 +114,24 @@ class SmokePreflightTests(unittest.TestCase):
             self.assertEqual(code, 2)
             self.assertIn("SHA-256 does not match manifest", output)
 
+    def test_post_run_verifier_detects_fixture_mutation(self) -> None:
+        with tempfile.TemporaryDirectory() as temp:
+            root = Path(temp)
+            self.make_trial(root)
+            code, _ = self.run_preflight(root)
+            self.assertEqual(code, 0)
+            output = io.StringIO()
+            with patch.object(sys, "argv", ["agent_protocol_smoke_preflight.py", "--root", str(root), "--verify-lock"]):
+                with contextlib.redirect_stdout(output):
+                    self.assertEqual(preflight.main(), 0)
+            self.assertIn("FIXTURE_INTEGRITY_OK", output.getvalue())
+            (root / "tasks" / "small" / "workspace" / "README.txt").write_text("tampered\\n", encoding="utf-8")
+            output = io.StringIO()
+            with patch.object(sys, "argv", ["agent_protocol_smoke_preflight.py", "--root", str(root), "--verify-lock"]):
+                with contextlib.redirect_stdout(output):
+                    self.assertEqual(preflight.main(), 3)
+            self.assertIn("visible workspace changed", output.getvalue())
+
 
 if __name__ == "__main__":
     unittest.main()

@@ -104,7 +104,7 @@ PY
     [ -z "$extra" ] && ok "no unexpected files" || { bad "unexpected files:"; printf '%s\n' "$extra" | sed 's/^/        /'; }
 
     if [ -f "$dir/STATE.md" ]; then
-      python3 - "$dir/STATE.md" <<'PY'
+      if python3 - "$dir/STATE.md" <<'PY'
 import pathlib, sys, unicodedata
 value = unicodedata.normalize("NFKC", pathlib.Path(sys.argv[1]).read_text(encoding="utf-8")).casefold()
 groups = [
@@ -120,7 +120,7 @@ if missing:
     raise SystemExit(1)
 print("PASS  STATE.md required fields present (Unicode casefold)")
 PY
-      [ "$?" -eq 0 ] || fail=1
+      then :; else fail=1; fi
     else
       bad "STATE.md missing"
     fi

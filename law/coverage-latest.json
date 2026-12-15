@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-15T11:10:41Z",
+  "generated_at": "2026-12-15T11:11:35Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -27,7 +27,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "9519365e23d04185287dbf82caa2f3b7bfb5bfc8",
+      "agents_sha": "54fac3cd395444a35c9bee8c0ac1ebfe4ca38814",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"

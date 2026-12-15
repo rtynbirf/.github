@@ -29,7 +29,7 @@ trial/
     integration/
 ```
 
-The `no-agents` condition omits agent instructions; it is not an empty fabricated candidate. The recovered byte-exact candidates are packaged in the companion `agent-protocol-candidates.zip` artifact; extract it into the trial root so that `candidates/v4.md`, `candidates/v4-lite.md`, `candidates/v4.1.md`, and `candidates/manifest.json` exist. The canonical hash/provenance record is `candidate-freeze.json`. The v4.1 assignment is explicitly provisional because the source file itself is titled only `AGENTS.md — единый протокол работы (эмерджентная версия)`. The preflight rejects missing provenance or byte mismatches. Each test manifest contains stable test IDs, one per line; comments begin with `#`. Both manifests must be non-empty and disjoint.
+The `no-agents` condition omits agent instructions; it is not an empty fabricated candidate. The recovered byte-exact candidates are packaged in the companion `agent-protocol-candidates.zip` artifact; extract it into the trial root so that `candidates/v4.md`, `candidates/v4-lite.md`, `candidates/v4.1.md`, and `candidates/manifest.json` exist. The canonical hash/provenance record is `candidate-freeze.json`. The companion bundle SHA-256 is recorded in `candidate-bundle.sha256` (current artifact digest: `e4c2196800b5f355eeb937e12a8944081a99a6cf61df37f35cf22ef3c7e00219`). The v4.1 assignment is explicitly provisional because the source file itself is titled only `AGENTS.md — единый протокол работы (эмерджентная версия)`. The preflight rejects missing provenance or byte mismatches. Each test manifest contains stable test IDs, one per line; comments begin with `#`. Both manifests must be non-empty and disjoint.
 
 ## Run
 

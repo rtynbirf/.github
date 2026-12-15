@@ -37,7 +37,7 @@ The `no-agents` condition omits agent instructions; it is not an empty fabricate
 python3 tools/agent_protocol_smoke_preflight.py --root /absolute/path/to/trial --seed 7173
 ```
 
-The preflight freezes candidate, workspace, prompt, setup, test-manifest, and evaluator hashes; emits a randomized 24-run plan; and writes a mode-0600 blind key. Keep `blind-key.json` out of agent and judge workspaces until scoring is complete.
+The preflight freezes candidate, workspace, prompt, setup, test-manifest, and evaluator hashes; emits a randomized 24-run plan; and writes a mode-0600 blind key. Keep `blind-key.json` out of agent and judge workspaces until scoring is complete. After each trial, run `python3 tools/agent_protocol_smoke_preflight.py --root /absolute/path/to/trial --verify-lock`; any changed candidate, visible fixture, manifest, or trusted evaluator returns `INVALID`.
 
 ## Critical limitation
 

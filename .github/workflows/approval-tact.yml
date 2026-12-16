@@ -1,0 +1,41 @@
+name: approval-tact
+# ТАКТ-ОДОБРЕНИЯ · дом-автомат против новых зависаний CI.
+# Лечит три хронические болезни флота:
+#   1) зависшие прогоны action_required (первый PR от бота ждёт одобрения) — одобряются;
+#   2) зелёные dependabot-PR ждут человека — одобряются и сливаются (squash);
+#   3) конфликтные dependabot-PR после ребейза — развязываются локально
+#      (новейшая сторона конфликта), пуш в ветку PR, approve + auto-merge.
+# Красные PR не трогает: собирает свидетельства в отчёт для живого разбора.
+# Каждый прогон обновляет единый трекинг-issue «[ТАКТ-ОДОБРЕНИЯ]» в этом репо.
+# Режимы: с ACCOUNT_TOKEN (классический PAT) — полный такт; с голым GITHUB_TOKEN —
+# DRY (только отчёт: платформа запрещает github-actions[bot] одобрять PR).
+on:
+  schedule:
+    - cron: "17 */6 * * *" # каждые 6 часов на 17-й минуте; шаг против зависаний
+  workflow_dispatch:
+    inputs:
+      dry:
+        description: "только отчёт без действий (true/false)"
+        required: false
+        default: "false"
+permissions:
+  contents: read
+concurrency:
+  group: approval-tact
+  cancel-in-progress: false
+jobs:
+  tact:
+    name: ТАКТ-ОДОБРЕНИЯ · осмотр флота и добивка dependabot
+    runs-on: ubuntu-latest
+    timeout-minutes: 55
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 — канон М-28
+        with:
+          persist-credentials: false
+      - name: такт (approve зависших + merge зелёных + развязка конфликтных)
+        env:
+          # dry=true → голый GITHUB_TOKEN → скрипт сам уходит в DRY (только отчёт)
+          TACT_TOKEN: ${{ inputs.dry == 'true' && github.token || (secrets.ACCOUNT_TOKEN || github.token) }}
+          GITHUB_REPOSITORY: ${{ github.repository }}
+          GITHUB_RUN_ID: ${{ github.run_id }}
+        run: python3 tools/approval_tact.py

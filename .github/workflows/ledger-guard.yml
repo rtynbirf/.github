@@ -9,4 +9,4 @@ permissions:
 
 jobs:
   strazh:
-    uses: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml@main
+    uses: rtynbirf/assembly-protocol/.github/workflows/ledger-guard.yml@c8c6bba1d3cf6c98588c3943da8d5d646034e350 # main · SHA резолвнут живым GET (T4, пиннинг, 2026-12-14)

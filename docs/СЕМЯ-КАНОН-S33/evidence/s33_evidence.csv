@@ -1,0 +1,4 @@
+probe,exit_code,selftest_ok,selftest_total,claims_count,ghosts_caught,prilady_ok,prilady_failed,nakaz_untouched,nemoy_nodes
+seed_v03_selftest,0,17,17,,,,,,
+seed_v03_through,0,,,114,1,12,0,,130
+nakaz_seal_check,0,,,,,,,1,

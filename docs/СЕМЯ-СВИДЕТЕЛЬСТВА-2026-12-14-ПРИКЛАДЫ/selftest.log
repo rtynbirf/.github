@@ -1,0 +1,19 @@
+[OK ] В1 честный клейм с прикладом · status=OBSERVED, verdict=ACCEPT_FACT
+[OK ] В2 призрак пойман · status=UNKNOWN, verdict=ACCEPT_INFERRED сохранён в узле
+[OK ] В3 приклад снимает призрака
+[OK ] В4 подмена ломает цепь · узел 1: пломба не сходится
+[OK ] В5 score 0.99 не меняет статус · INFERRED -> INFERRED
+[OK ] В6 противоречие сохранено · UNKNOWN / OBSERVED
+[OK ] В7 инструкция со спекой · PROPOSED
+[OK ] В8 исполнение U прикладает exit+sha · exit=0, sha=7de1555d…
+[OK ] В9 цепь Немоя целы · цепь цела
+[OK ] В10 приклад в полях JSON снимает призрака · призрак='тесты прошли 11/11' -> снят: True · 
+[OK ] В11 цепь Немоя верифицируется офлайн с диска · узлов: 7 · цепь цела
+[OK ] В12 ложный приклад cmd -> UNKNOWN · status=UNKNOWN, reason=приклад не сошёлся: исполнение не сошлось: e
+[OK ] В13 честный приклад cmd -> OBSERVED · status=OBSERVED
+[OK ] В14 честный file_sha256 -> OBSERVED · status=OBSERVED
+[OK ] В15 ложный file_sha256 -> UNKNOWN · status=UNKNOWN, reason=приклад не сошёлся: sha256 не сошёлс
+[OK ] В16 страж пути fail-closed · ../: путь вне корня клона (страж); /: путь вне корня клона (страж)
+[OK ] В17 sidecar-якорь прикреплён · ref=n1
+
+selftest: 17/17

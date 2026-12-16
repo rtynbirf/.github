@@ -1,0 +1,4 @@
+STRUCTURE: PASS (5 nodes)
+CLAIMS: PASS=4, FAIL=0, PARTIAL=0, UNKNOWN=1
+LOCK: written BUILD_GRAPH.lock.json
+NOTE: структурный PASS не означает истину; PASS у claim только с evidence.

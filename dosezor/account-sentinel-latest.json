@@ -1,32 +1,21 @@
 {
- "generated": "2026-12-07T20:07:25.867670+00:00",
- "run_id": "47907629775",
- "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 47",
- "public_repos": 59,
- "public_hole_repos": 47,
+ "generated": "2026-12-16T12:30:23.963799+00:00",
+ "run_id": "49796684799",
+ "verdict": "МЕСТА К ВЫЛИЗЫВАНИЮ: публичных 56",
+ "public_repos": 77,
+ "public_hole_repos": 56,
  "active_wave_repos": 14,
  "private_billing_frozen": 0,
  "private_hole_flags": 0,
  "private_open_pr_repos": 0,
  "public": [
   {
-   "repo": "rtynbirf/.github",
-   "holes": [
-    "topics=4 (канон 5–15)"
-   ],
-   "notes": [
-    "PR открытых: 1: #31 Установить закон завершённого результата",
-    "T24: 4/35 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
    "repo": "rtynbirf/agryp",
    "holes": [
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 1: #15 Внедрить закон завершённого результата",
+    "PR открытых: 4: #20 Bump rtynbirf/cell-swarm/.github/workflows/cell-ca; #19 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #18 Bump actions/checkout from 4.4.0 to 7.0.1; #17 Bump github/codeql-action/upload-sarif from 4.39.3",
     "T24: 3/30 uses без SHA-пина"
    ],
    "info": {}
@@ -41,7 +30,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #2 Внедрить закон завершённого результата",
+    "PR открытых: 2: #5 Bump actions/checkout from 4 to 7; #4 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
     "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
@@ -50,8 +39,27 @@
    "repo": "rtynbirf/cell-rs",
    "holes": [],
    "notes": [
-    "PR открытых: 2: #13 Внедрить закон завершённого результата; #12 Внедрить закон завершённого результата",
+    "PR открытых: 4: #18 Bump github/codeql-action/init from 4.39.5 to 4.39; #17 Bump github/codeql-action/autobuild from 4.39.5 to; #16 Bump github/codeql-action/upload-sarif from 4.39.5; #15 Bump github/codeql-action/analyze from 4.39.5 to 4",
     "T24: 3/19 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/cell-swarm",
+   "holes": [],
+   "notes": [
+    "PR открытых: 8: #50 test: account organism acceptance pilot; #49 Bump github/codeql-action/upload-sarif from 4.39.3; #48 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #47 Bump actions/checkout from 4.4.0 to 7.0.1; #41 memory: пересверить TTL записей и сохранить прежню",
+    "T24: 4/33 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/cell65-host",
+   "holes": [],
+   "notes": [
+    "PR открытых: 2: #20 Внедрить закон завершённого результата; #17 build(deps): bump actions/checkout from 4 to 7",
+    "T24: 4/29 uses без SHA-пина",
+    "T25: 1 пустых файлов: .nojekyll"
    ],
    "info": {}
   },
@@ -64,7 +72,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #10 Внедрить закон завершённого результата; #9 Внедрить закон завершённого результата",
+    "PR открытых: 5: #15 Bump github/codeql-action/upload-sarif from 4.39.4; #14 Bump github/codeql-action/init from 4.39.5 to 4.39; #13 Bump github/codeql-action/autobuild from 4.39.5 to; #12 Bump github/codeql-action/analyze from 4.39.5 to 4; #10 Внедрить закон завершённого результата",
     "T24: 4/19 uses без SHA-пина"
    ],
    "info": {}
@@ -76,7 +84,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #28 Внедрить закон завершённого результата; #27 Внедрить закон завершённого результата",
+    "PR открытых: 6: #34 chore(deps): bump github/codeql-action/autobuild f; #33 chore(deps): bump actions/checkout from 4.4.0 to 7; #32 chore(deps): bump github/codeql-action/analyze fro; #31 chore(deps): bump github/codeql-action/upload-sari; #30 chore(deps): bump zizmorcore/zizmor-action from 0.",
     "T24: 3/34 uses без SHA-пина"
    ],
    "info": {}
@@ -85,7 +93,7 @@
    "repo": "rtynbirf/commons",
    "holes": [],
    "notes": [
-    "PR открытых: 2: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата",
+    "PR открытых: 3: #20 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #19 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #17 Внедрить закон завершённого результата",
     "T24: 1/31 uses без SHA-пина",
     "T25: 1 пустых файлов: records.jsonl"
    ],
@@ -109,24 +117,26 @@
    }
   },
   {
-   "repo": "rtynbirf/domovenok",
-   "holes": [],
+   "repo": "rtynbirf/dogovor",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
    "notes": [
-    "PR открытых: 3: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата; #15 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
-    "T24: 1/9 uses без SHA-пина"
+    "PR открытых: 2: #4 Bump actions/checkout from 4 to 7; #3 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "T24: 2/10 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/domovoy",
-   "holes": [
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "topics=4 (канон 5–15)"
-   ],
+   "repo": "rtynbirf/domovenok",
+   "holes": [],
    "notes": [
-    "PR открытых: 4: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 Bump github/codeql-action/upload-sarif from 4.38.3; #9 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2",
-    "T24: 3/19 uses без SHA-пина"
+    "PR открытых: 2: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата",
+    "T24: 1/9 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -138,7 +148,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #2 Внедрить закон завершённого результата; #1 Внедрить закон завершённого результата",
+    "PR открытых: 3: #6 Bump actions/checkout from 4 to 7; #5 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #2 Внедрить закон завершённого результата",
     "T24: 2/10 uses без SHA-пина"
    ],
    "info": {}
@@ -151,7 +161,7 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 5: #13 Внедрить закон завершённого результата; #12 Внедрить закон завершённого результата; #11 build(deps): bump ossf/scorecard-action from 2.5.0; #10 build(deps): bump actions/checkout from 4.4.0 to 7; #9 build(deps): bump zizmorcore/zizmor-action from 0.",
+    "PR открытых: 7: #19 build(deps): bump github/codeql-action/analyze fro; #18 build(deps): bump github/codeql-action/upload-sari; #17 build(deps): bump github/codeql-action/autobuild f; #13 Внедрить закон завершённого результата; #12 Внедрить закон завершённого результата",
     "T24: 3/20 uses без SHA-пина",
     "T25: 1 пустых файлов: void.txt"
    ],
@@ -161,7 +171,6 @@
    "repo": "rtynbirf/edinyy-svod",
    "holes": [],
    "notes": [
-    "PR открытых: 5: #19 Внедрить закон завершённого результата; #18 Внедрить закон завершённого результата; #17 chore(deps): bump ossf/scorecard-action from 2.5.0; #16 chore(deps): bump actions/checkout from 4.4.0 to 7; #15 chore(deps): bump zizmorcore/zizmor-action from 0.",
     "T24: 3/20 uses без SHA-пина"
    ],
    "info": {}
@@ -174,7 +183,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 7: #15 Внедрить закон завершённого результата; #14 Внедрить закон завершённого результата; #13 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #12 Bump actions/checkout from 4 to 7; #11 Bump zizmorcore/zizmor-action from 0.9.1 to 0.9.2",
+    "PR открытых: 6: #15 Внедрить закон завершённого результата; #14 Внедрить закон завершённого результата; #13 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #12 Bump actions/checkout from 4 to 7; #11 Bump zizmorcore/zizmor-action from 0.9.1 to 0.9.2",
     "T24: 4/20 uses без SHA-пина"
    ],
    "info": {}
@@ -187,7 +196,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 2: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата",
+    "PR открытых: 5: #18 Bump github/codeql-action/autobuild from 4.39.5 to; #17 Bump github/codeql-action/upload-sarif from 4.39.4; #16 Bump github/codeql-action/init from 4.39.5 to 4.39; #15 Bump github/codeql-action/analyze from 4.39.5 to 4; #12 Внедрить закон завершённого результата",
     "T24: 3/19 uses без SHA-пина",
     "T25: 1 пустых файлов: .nojekyll"
    ],
@@ -202,7 +211,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 3: #9 Внедрить закон завершённого результата; #8 Внедрить закон завершённого результата; #7 Bump actions/checkout from 4 to 7",
+    "PR открытых: 6: #15 Bump github/codeql-action/analyze from 4.39.5 to 4; #14 Bump github/codeql-action/upload-sarif from 4.39.5; #13 Bump github/codeql-action/autobuild from 4.39.5 to; #12 Bump github/codeql-action/init from 4.39.5 to 4.39; #9 Внедрить закон завершённого результата",
     "T24: 4/22 uses без SHA-пина"
    ],
    "info": {}
@@ -215,26 +224,10 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 chore(deps): bump github/codeql-action/upload-sari; #11 chore(deps): bump actions/checkout from 4 to 7; #10 chore(deps): bump ossf/scorecard-action from 2.5.0",
+    "PR открытых: 4: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 chore(deps): bump github/codeql-action/upload-sari; #11 chore(deps): bump actions/checkout from 4 to 7",
     "T24: 4/21 uses без SHA-пина"
    ],
    "info": {}
-  },
-  {
-   "repo": "rtynbirf/genesis-v05",
-   "holes": [
-    "флаг allow_rebase_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "main не защищён"
-   ],
-   "notes": [
-    "PR открытых: 3: #6 Внедрить закон завершённого результата; #5 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #4 Bump actions/checkout from 4.4.0 to 7.0.1"
-   ],
-   "info": {
-    "pins_ok": true
-   }
   },
   {
    "repo": "rtynbirf/github-doctrine",
@@ -243,7 +236,7 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 2: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата",
+    "PR открытых: 5: #16 Bump github/codeql-action/analyze from 4.39.5 to 4; #15 Bump github/codeql-action/upload-sarif from 4.38.3; #14 Bump github/codeql-action/autobuild from 4.39.5 to; #13 Bump github/codeql-action/init from 4.39.5 to 4.39; #11 Внедрить закон завершённого результата",
     "T24: 3/19 uses без SHA-пина"
    ],
    "info": {}
@@ -254,7 +247,6 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #25 Внедрить закон завершённого результата; #24 Внедрить закон завершённого результата",
     "T24: 2/32 uses без SHA-пина"
    ],
    "info": {}
@@ -269,7 +261,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "PR открытых: 2: #4 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #3 Bump actions/checkout from 4 to 7",
     "T24: 2/12 uses без SHA-пина"
    ],
    "info": {}
@@ -278,7 +270,7 @@
    "repo": "rtynbirf/global-video-platforms-registry",
    "holes": [],
    "notes": [
-    "PR открытых: 6: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump actions/checkout from 4 to 7; #11 Bump github/codeql-action/upload-sarif from 4.38.3; #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "PR открытых: 6: #16 Добавить краснение и CI-защиту публичных evidence; #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump actions/checkout from 4 to 7; #11 Bump github/codeql-action/upload-sarif from 4.38.3",
     "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
@@ -286,40 +278,24 @@
   {
    "repo": "rtynbirf/H-PE11-PHOENIX",
    "holes": [
-    "main не защищён",
-    "красный прогон: страж пломб (раз/сутки)"
+    "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #15 Внедрить закон завершённого результата",
+    "PR открытых: 1: #17 Bump github/codeql-action/upload-sarif from 4.39.3",
     "T24: 3/24 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/index",
+   "repo": "rtynbirf/hologram",
    "holes": [
     "флаг allow_rebase_merge≠канон",
     "флаг allow_update_branch≠канон",
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 3: #16 Внедрить закон завершённого результата; #15 Внедрить закон завершённого результата; #14 docs(index): correct AGENTS.md discovery and inher",
-    "T24: 6/28 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/inv-automat",
-   "holes": [
-    "флаг allow_rebase_merge≠канон",
-    "флаг allow_auto_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "main не защищён"
-   ],
-   "notes": [
-    "PR открытых: 1: #1 Внедрить закон завершённого результата",
-    "T24: 1/10 uses без SHA-пина"
+    "PR открытых: 4: #14 test: account organism acceptance pilot; #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 chore(deps): bump actions/checkout from 4.4.0 to 7",
+    "T24: 3/21 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -332,7 +308,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата",
+    "PR открытых: 3: #11 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #10 Bump github/codeql-action/upload-sarif from 4.39.4; #8 Внедрить закон завершённого результата",
     "T24: 3/21 uses без SHA-пина"
    ],
    "info": {}
@@ -341,22 +317,8 @@
    "repo": "rtynbirf/karaoke-dream",
    "holes": [],
    "notes": [
-    "PR открытых: 3: #20 Внедрить закон завершённого результата; #19 Внедрить закон завершённого результата; #18 Bump github/codeql-action/init from 4.39.3 to 4.39",
+    "PR открытых: 5: #25 Bump github/codeql-action/upload-sarif from 4.39.4; #24 Bump github/codeql-action/analyze from 4.39.3 to 4; #23 Bump github/codeql-action/autobuild from 4.39.3 to; #22 Bump actions/setup-node from 7.1.0 to 7.2.0; #18 Bump github/codeql-action/init from 4.39.3 to 4.39",
     "T24: 3/23 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/karta",
-   "holes": [
-    "флаг allow_rebase_merge≠канон",
-    "флаг allow_update_branch≠канон",
-    "флаг use_squash_pr_title_as_default≠канон",
-    "main не защищён"
-   ],
-   "notes": [
-    "PR открытых: 4: #30 Внедрить закон завершённого результата; #29 Внедрить закон завершённого результата; #28 Audit Singulyar doors against the 91-repository fl; #25 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
-    "T24: 4/25 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -369,7 +331,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 4: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #8 Bump github/codeql-action/upload-sarif from 4.39.4; #7 Bump actions/checkout from 4 to 7",
+    "PR открытых: 3: #11 Внедрить закон завершённого результата; #8 Bump github/codeql-action/upload-sarif from 4.39.4; #7 Bump actions/checkout from 4 to 7",
     "T24: 4/19 uses без SHA-пина"
    ],
    "info": {}
@@ -382,7 +344,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #10 Внедрить закон завершённого результата; #9 Внедрить закон завершённого результата",
+    "PR открытых: 4: #14 Bump github/codeql-action/upload-sarif from 4.39.3; #13 Implement repository-count-independent capability ; #12 Record SSOT provenance and fail closed on REVO obh; #10 Внедрить закон завершённого результата",
     "T24: 3/28 uses без SHA-пина"
    ],
    "info": {}
@@ -393,7 +355,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 4: #9 Внедрить закон завершённого результата; #8 Внедрить закон завершённого результата; #7 Bump actions/checkout from 4.4.0 to 7.0.1; #6 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "PR открытых: 2: #9 Внедрить закон завершённого результата; #8 Внедрить закон завершённого результата",
     "T24: 1/9 uses без SHA-пина"
    ],
    "info": {}
@@ -405,7 +367,7 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 6: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #11 Bump actions/checkout from 4 to 7; #10 Bump github/codeql-action/upload-sarif from 4.39.4",
+    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #11 Bump actions/checkout from 4 to 7; #10 Bump github/codeql-action/upload-sarif from 4.39.4",
     "T24: 4/20 uses без SHA-пина"
    ],
    "info": {}
@@ -420,7 +382,6 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 4: #4 Внедрить закон завершённого результата; #3 Bump actions/setup-python from 5.6.0 to 7.1.0; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
     "T24: 1/6 uses без SHA-пина"
    ],
    "info": {}
@@ -433,7 +394,7 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 6: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Bump actions/checkout from 4.4.0 to 7.0.1; #7 Bump ossf/scorecard-action from 2.5.0 to 2.6.0",
+    "PR открытых: 6: #13 Bump github/codeql-action/upload-sarif from 4.39.3; #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Bump actions/checkout from 4.4.0 to 7.0.1",
     "T24: 3/20 uses без SHA-пина"
    ],
    "info": {}
@@ -447,7 +408,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 4: #4 Внедрить закон завершённого результата; #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "PR открытых: 3: #4 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
     "T24: 2/8 uses без SHA-пина"
    ],
    "info": {}
@@ -456,9 +417,20 @@
    "repo": "rtynbirf/markitdown",
    "holes": [],
    "notes": [
-    "PR открытых: 2: #4 Внедрить закон завершённого результата; #3 Внедрить закон завершённого результата",
     "T24: 6/29 uses без SHA-пина",
     "T25: 8 пустых файлов: py.typed, __init__.py, py.typed, __init__.py, __init__.py"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/meta",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 3: #4 Внедрить закон завершённого результата; #3 build(deps): bump actions/checkout from 4 to 7; #2 build(deps): bump actions/upload-artifact from 4.6",
+    "T24: 1/8 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -469,7 +441,7 @@
     "флаг use_squash_pr_title_as_default≠канон"
    ],
    "notes": [
-    "PR открытых: 3: #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7; #1 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "PR открытых: 2: #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7",
     "T24: 1/6 uses без SHA-пина"
    ],
    "info": {}
@@ -484,8 +456,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 3: #4 Внедрить закон завершённого результата; #3 Bump actions/checkout from 4 to 7; #2 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
-    "T24: 1/4 uses без SHA-пина"
+    "T24: 8/13 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -499,12 +470,23 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 6: #6 Внедрить закон завершённого результата; #5 witness: prevent self-confirmation and estimate in; #4 feat(nemoy): preserve SINGULAR EIR integration evi; #3 Bump actions/checkout from 4.4.0 to 7.0.1; #2 Bump actions/setup-python from 5.6.0 to 7.1.0",
+    "PR открытых: 7: #12 test: account organism acceptance pilot; #6 Внедрить закон завершённого результата; #5 witness: prevent self-confirmation and estimate in; #4 feat(nemoy): preserve SINGULAR EIR integration evi; #3 Bump actions/checkout from 4.4.0 to 7.0.1",
     "T25: 1 пустых файлов: __init__.py"
    ],
    "info": {
     "pins_ok": true
    }
+  },
+  {
+   "repo": "rtynbirf/neutral-browser",
+   "holes": [
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 5: #17 Внедрить закон завершённого результата; #16 Внедрить закон завершённого результата; #15 build(deps): bump github/codeql-action/init from 4; #14 build(deps): bump github/codeql-action/autobuild f; #13 build(deps): bump actions/checkout from 4.4.0 to 7",
+    "T24: 3/25 uses без SHA-пина"
+   ],
+   "info": {}
   },
   {
    "repo": "rtynbirf/noosetka",
@@ -516,7 +498,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 4: #15 Исправить гонку публикации снимка пульта; #3 Внедрить закон завершённого результата; #2 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #1 Bump actions/checkout from 4.4.0 to 7.0.1"
+    "PR открытых: 3: #3 Внедрить закон завершённого результата; #2 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #1 Bump actions/checkout from 4.4.0 to 7.0.1"
    ],
    "info": {
     "pins_ok": true
@@ -538,7 +520,7 @@
    "repo": "rtynbirf/os-forge",
    "holes": [],
    "notes": [
-    "PR открытых: 2: #5 Внедрить закон завершённого результата; #4 Внедрить закон завершённого результата",
+    "PR открытых: 5: #10 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Bump github/codeql-action/upload-sarif from 4.38.3; #7 Bump actions/checkout from 4 to 7; #5 Внедрить закон завершённого результата",
     "T24: 2/13 uses без SHA-пина"
    ],
    "info": {}
@@ -553,7 +535,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "PR открытых: 2: #4 build(deps): bump actions/setup-python from 5 to 7; #3 build(deps): bump actions/checkout from 4 to 7",
     "T24: 3/3 uses без SHA-пина"
    ],
    "info": {}
@@ -564,9 +546,21 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 3: #116 Внедрить закон завершённого результата; #115 Внедрить закон завершённого результата; #110 AUDIT: site ↔ repository crosswalk (2026-12-06)",
-    "T24: 9/30 uses без SHA-пина",
+    "PR открытых: 9: #147 LAW-03 · ЗАКОН-СТРАЖ DONE — coverage-числа и drift; #143 docs(genesis-lfs): preserve living-knowledge synth; #142 build(deps): bump actions/setup-python from 5 to 7; #141 build(deps): bump actions/checkout from 4 to 7; #140 build(deps): bump actions/upload-artifact from 4 t",
+    "T24: 10/31 uses без SHA-пина",
     "T25: 1 пустых файлов: __init__.py"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/polimat-task174",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #7 Внедрить закон завершённого результата",
+    "T24: 1/14 uses без SHA-пина",
+    "T25: 4 пустых файлов: receipt_for_file.py, p1.md, p4.md, p6.md"
    ],
    "info": {}
   },
@@ -574,7 +568,7 @@
    "repo": "rtynbirf/polymat-hive",
    "holes": [],
    "notes": [
-    "PR открытых: 3: #25 Внедрить закон завершённого результата; #24 Внедрить закон завершённого результата; #21 Fix mixed-language auditor gate and actionable fin",
+    "PR открытых: 1: #21 Fix mixed-language auditor gate and actionable fin",
     "T24: 3/32 uses без SHA-пина"
    ],
    "info": {}
@@ -583,7 +577,7 @@
    "repo": "rtynbirf/polymath-atlas",
    "holes": [],
    "notes": [
-    "PR открытых: 3: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2",
+    "PR открытых: 3: #15 Bump github/codeql-action/upload-sarif from 4.39.5; #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата",
     "T24: 2/17 uses без SHA-пина"
    ],
    "info": {}
@@ -597,7 +591,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 2: #5 Внедрить закон завершённого результата; #4 Внедрить закон завершённого результата",
+    "PR открытых: 2: #8 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #7 Bump actions/checkout from 4 to 7",
     "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
@@ -608,7 +602,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 2: #6 Внедрить закон завершённого результата; #5 Внедрить закон завершённого результата",
+    "PR открытых: 5: #11 Bump actions/checkout from 4 to 7; #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #9 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #8 Bump github/codeql-action/upload-sarif from 4.38.3; #6 Внедрить закон завершённого результата",
     "T24: 2/14 uses без SHA-пина"
    ],
    "info": {}
@@ -621,7 +615,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 5: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 chore(deps): bump actions/checkout from 4 to 7; #9 chore(deps): bump github/codeql-action/upload-sari; #8 chore(deps): bump zizmorcore/zizmor-action from 0.",
+    "PR открытых: 4: #12 Внедрить закон завершённого результата; #11 Внедрить закон завершённого результата; #10 chore(deps): bump actions/checkout from 4 to 7; #9 chore(deps): bump github/codeql-action/upload-sari",
     "T24: 4/20 uses без SHA-пина"
    ],
    "info": {}
@@ -630,7 +624,7 @@
    "repo": "rtynbirf/polymath-gen",
    "holes": [],
    "notes": [
-    "PR открытых: 1: #7 Внедрить закон завершённого результата",
+    "PR открытых: 3: #11 build(deps): bump actions/upload-artifact from 4.6; #10 build(deps): bump actions/checkout from 4.4.0 to 7; #9 build(deps): bump github/codeql-action/upload-sari",
     "T24: 1/12 uses без SHA-пина",
     "T25: 1 пустых файлов: __init__.py"
    ],
@@ -646,7 +640,7 @@
     "discussions включён"
    ],
    "notes": [
-    "PR открытых: 3: #74 Добавить диспетчерскую ведомость и протокол интегр; #71 Внедрить закон завершённого результата; #70 Внедрить закон завершённого результата",
+    "PR открытых: 9: #82 build(deps): bump actions/upload-artifact from 4 t; #81 build(deps): bump actions/setup-python from 5 to 7; #80 build(deps): bump actions/setup-node from 7.1.0 to; #79 build(deps): bump actions/checkout from 4 to 7; #78 test(USE-056): add pinned track64 peer-backed harn",
     "T24: 8/17 uses без SHA-пина"
    ],
    "info": {}
@@ -657,20 +651,8 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 3: #59 Внедрить закон завершённого результата; #58 Внедрить закон завершённого результата; #57 Bump @changesets/cli from 2.31.1 to 3.1.0",
+    "PR открытых: 10: #69 Bump @biomejs/biome from 2.6.9 to 2.6.10; #68 Bump prettier from 3.10.1 to 3.10.2; #67 Bump turbo from 2.11.13 to 2.11.14; #66 Bump github/codeql-action/upload-sarif from 4.39.3; #65 Bump softprops/action-gh-release from 3.0.4 to 3.0",
     "T24: 3/67 uses без SHA-пина"
-   ],
-   "info": {}
-  },
-  {
-   "repo": "rtynbirf/polymath-stckg-core",
-   "holes": [
-    "флаг allow_rebase_merge≠канон",
-    "main не защищён"
-   ],
-   "notes": [
-    "PR открытых: 3: #15 Внедрить закон завершённого результата; #14 Внедрить закон завершённого результата; #13 ci: bump actions/upload-artifact from 4.6.2 to 7.0",
-    "T24: 2/23 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -680,7 +662,7 @@
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 2: #6 Внедрить закон завершённого результата; #5 Внедрить закон завершённого результата",
+    "PR открытых: 4: #11 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #10 Bump github/codeql-action/upload-sarif from 4.38.3; #9 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #8 Bump actions/checkout from 4 to 7",
     "T24: 2/15 uses без SHA-пина"
    ],
    "info": {}
@@ -691,8 +673,17 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 2: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата",
+    "PR открытых: 2: #10 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Внедрить закон завершённого результата",
     "T24: 2/13 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/release-vault",
+   "holes": [],
+   "notes": [
+    "PR открытых: 6: #19 Bump github/codeql-action/init from 4.39.5 to 4.39; #18 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2; #17 Bump github/codeql-action/upload-sarif from 4.39.3; #16 Bump github/codeql-action/autobuild from 4.39.5 to; #15 Bump github/codeql-action/analyze from 4.39.5 to 4",
+    "T24: 4/23 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -706,8 +697,19 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #1 Внедрить закон завершённого результата",
+    "PR открытых: 2: #4 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #3 Bump actions/checkout from 4.4.0 to 7.0.1",
     "T24: 1/9 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/rent-mechanism-q43",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 3: #9 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #8 Bump actions/checkout from 4 to 7; #6 Внедрить закон завершённого результата",
+    "T24: 2/13 uses без SHA-пина"
    ],
    "info": {}
   },
@@ -721,7 +723,7 @@
     "main не защищён"
    ],
    "notes": [
-    "PR открытых: 1: #2 Внедрить закон завершённого результата",
+    "PR открытых: 5: #8 Bump github/codeql-action/autobuild from 4.39.3 to; #7 Bump github/codeql-action/upload-sarif from 4.39.3; #6 Bump github/codeql-action/init from 4.39.3 to 4.39; #5 Bump actions/checkout from 4.2.2 to 7.0.1; #4 Bump github/codeql-action/analyze from 4.39.3 to 4",
     "T24: 3/18 uses без SHA-пина"
    ],
    "info": {}
@@ -730,22 +732,199 @@
    "repo": "rtynbirf/revo",
    "holes": [],
    "notes": [
-    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump github/codeql-action/init from 4.39.3 to 4.39; #11 Bump github/codeql-action/analyze from 4.39.3 to 4; #10 Bump github/codeql-action/autobuild from 4.39.3 to",
+    "PR открытых: 6: #18 Bump github/codeql-action/upload-sarif from 4.38.3; #17 Bump github/codeql-action/autobuild from 4.39.3 to; #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump github/codeql-action/init from 4.39.3 to 4.39",
     "T24: 3/23 uses без SHA-пина"
    ],
    "info": {}
   },
   {
-   "repo": "rtynbirf/rtynbirf.github.io",
+   "repo": "rtynbirf/rtynbirf",
+   "holes": [],
+   "notes": [
+    "PR открытых: 2: #19 docs(initiatives): register GENESIS · LFS living-k; #16 docs(account): make Semantic Core the single P0 ob",
+    "T24: 6/52 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/rumu",
    "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_auto_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 3: #4 Внедрить закон завершённого результата; #3 Внедрить закон завершённого результата; #2 Bump actions/checkout from 4 to 7",
+    "T24: 2/9 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/runtime-protocol",
+   "holes": [],
+   "notes": [
+    "PR открытых: 1: #12 Внедрить закон завершённого результата",
+    "T24: 3/21 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/ruvson",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
     "topics=4 (канон 5–15)"
    ],
    "notes": [
-    "PR открытых: 2: #16 Внедрить закон завершённого результата; #15 Внедрить закон завершённого результата"
+    "PR открытых: 3: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 Bump zizmorcore/zizmor-action from 0.8.1 to 0.9.2",
+    "T24: 3/19 uses без SHA-пина"
    ],
-   "info": {
-    "sweep_truncated": true
-   }
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/ruvson-lyrics",
+   "holes": [],
+   "notes": [
+    "PR открытых: 4: #22 Внедрить закон завершённого результата; #21 Внедрить закон завершённого результата; #20 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #18 Bump github/codeql-action/upload-sarif from 4.39.4",
+    "T24: 3/26 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/ruvson-rse2",
+   "holes": [],
+   "notes": [
+    "PR открытых: 5: #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата; #12 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #11 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #10 Bump github/codeql-action/upload-sarif from 4.38.3",
+    "T24: 2/15 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/singulyar-a0-audit",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 7: #19 build(deps): bump github/codeql-action/analyze fro; #18 build(deps): bump github/codeql-action/init from 4; #17 build(deps): bump github/codeql-action/autobuild f; #14 Внедрить закон завершённого результата; #13 Внедрить закон завершённого результата",
+    "T24: 3/20 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/singulyar-llm",
+   "holes": [],
+   "notes": [
+    "PR открытых: 4: #25 test: account organism acceptance pilot; #22 Внедрить закон завершённого результата; #20 build(deps): bump github/codeql-action/upload-sari; #18 build(deps): bump actions/upload-artifact from 4.6",
+    "T24: 2/13 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/task-graph-propagator",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 5: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата; #6 Bump actions/checkout from 4.4.0 to 7.0.1; #5 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #4 Bump actions/setup-python from 5.6.0 to 7.1.0",
+    "T24: 1/12 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/uace",
+   "holes": [
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон",
+    "topics=4 (канон 5–15)"
+   ],
+   "notes": [
+    "PR открытых: 6: #19 Bump github/codeql-action/init from 4.39.5 to 4.39; #18 Bump github/codeql-action/autobuild from 4.39.5 to; #17 Bump github/codeql-action/analyze from 4.39.5 to 4; #16 Bump github/codeql-action/upload-sarif from 4.38.3; #14 Внедрить закон завершённого результата",
+    "T24: 3/19 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/uace-pml",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 3: #13 Bump actions/upload-artifact from 4.6.2 to 7.0.2; #12 Bump actions/checkout from 4.4.0 to 7.0.1; #9 Внедрить закон завершённого результата",
+    "T24: 1/13 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/uace-polymat",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 5: #13 chore(deps): bump actions/setup-node from 7.1.0 to; #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 chore(deps): bump github/codeql-action/upload-sari; #8 chore(deps): bump ossf/scorecard-action from 2.5.0",
+    "T24: 2/17 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/universal-agent",
+   "holes": [],
+   "notes": [
+    "T24: 2/11 uses без SHA-пина",
+    "T25: 1 пустых файлов: __init__.py"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/voice-atlas-llm",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 6: #29 Внедрить закон завершённого результата; #26 Bump ossf/scorecard-action from 2.5.0 to 2.6.0; #25 Bump github/codeql-action/init from 4.39.3 to 4.39; #24 Bump github/codeql-action/upload-sarif from 4.38.3; #23 Bump github/codeql-action/autobuild from 4.39.3 to",
+    "T24: 3/21 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/web-evolution-1991-2026",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 2: #8 Внедрить закон завершённого результата; #7 Внедрить закон завершённого результата",
+    "T24: 3/12 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/windows-chronicle",
+   "holes": [
+    "main не защищён"
+   ],
+   "notes": [
+    "PR открытых: 3: #11 Внедрить закон завершённого результата; #10 Внедрить закон завершённого результата; #9 Bump actions/checkout from 4.4.0 to 7.0.1",
+    "T24: 1/10 uses без SHA-пина"
+   ],
+   "info": {}
+  },
+  {
+   "repo": "rtynbirf/yazyk-skvoz-epohi",
+   "holes": [
+    "флаг allow_rebase_merge≠канон",
+    "флаг allow_update_branch≠канон",
+    "флаг use_squash_pr_title_as_default≠канон"
+   ],
+   "notes": [
+    "PR открытых: 3: #5 Внедрить закон завершённого результата; #4 Внедрить закон завершённого результата; #3 Bump actions/checkout from 4 to 7",
+    "T24: 2/10 uses без SHA-пина",
+    "T25: 1 пустых файлов: .nojekyll"
+   ],
+   "info": {}
   }
  ]
 }

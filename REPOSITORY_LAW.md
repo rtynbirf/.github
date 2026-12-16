@@ -42,3 +42,34 @@ GitHub распространяет default community health files (наприм
 
 Нельзя описывать публикацию канонического файла как автоматическое внедрение во все репозитории. Для каждого репозитория фиксировать: локальный путь инструкции, commit SHA, наличие ссылки на канон, статус CI/проверки и исключения.
 
+## Статус внедрения · аудит 2026-12-15
+
+**ПОДТВЕРЖДЁН (1 архивное исключение).** Аудит охвата выполнен 2026-12-15 по всем 91 репозиторию владельца (GitHub API: дерево HEAD + содержимое каждого `AGENTS.md`, blob SHA зафиксированы):
+
+- 91/91 репозиториев имеют локальный `AGENTS.md` в корне; 91/91 — README, LICENSE, description и topics.
+- 90/91 содержат ссылку на канон (`rtynbirf/.github`) и на настоящий закон; в 8 репозиториях недостающая ссылка добавлена патч-коммитами 2026-12-15 (SHA в реестре).
+- Исключение: `universal-agent` — архивный (read-only); патч отклонён платформой (403). Охват станет 91/91 после решения владельца.
+- Полный реестр (репозиторий · путь · blob SHA · канон · закон · CI · исключения) и метод перепроверки: [АУДИТ-ОХВАТА-AGENTS-2026-12-15.md](АУДИТ-ОХВАТА-AGENTS-2026-12-15.md).
+
+**Коррекция 2026-12-15 (вечер, та же дата аудита):** владелец решил распаковать `universal-agent` (дубль опровергнут: `agent-card.json` в `polymath-multiagent/universal` фиксирует «слияние universal-agent» с 0.6.0; архивное тело — уникальный носитель происхождения ЦУА). Исполнено: PATCH archived=false → 200; канон-блок в AGENTS.md (`8072e2bd`, blob `234dc7c6a4d9`); Actions включены; флотовые фиксы (`ec0df6a`: ruff + пересборка манифеста T17 — прежний красный 30.11, не видимый из архива, устранён); CI 4/4 SUCCESS; запись возвращена в index/projects.json (`61af7e6`). Итоговый охват: **91/91, исключений нет**. Статус выше (90/91 + 1 архив) — исторический срез первой половины дня, сохраняется append-only.
+
+Следующий обязательный цикл аудита — при существенном изменении состава репозиториев или канона; охват подтверждается только свежим прогоном метода, а не этой записью.
+
+
+
+## Account-wide agent execution algorithm · 2026-12-15
+
+The shared operational algorithm is defined in [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). It is mandatory guidance for all repositories in this account and is additive to this law: this law governs completion and production readiness; the protocol governs task framing, evidence-driven execution, multi-agent coordination, SSOT/provenance, safe change control, REAP, and reproducible handoff. Repository-specific AGENTS.md files must retain their domain rules and reference the canonical account law/protocol. Do not overwrite local doctrine or claim rollout solely because this file exists; verify the live repository inventory, local references, and commit SHAs using the fleet adoption audit.
+
+
+## Принцип участия: «наши = свои + пока не задействованные»
+
+«Чужой» не означает врага или угрозу. В рамках общей системы «наши» включают уже участвующих и пока не задействованных. Принадлежность, состояние участия, роль/полномочия и проверка доверия — четыре разные оси. Незадействованный участник не считается враждебным по умолчанию; ему нужен понятный путь приглашения, наблюдения, запроса доступа или вклада. Ограничения применяются к конкретным действиям и ресурсам на основании полномочий и доказательств, а не к предполагаемой лояльности человека или агента. См. обязательное уточнение в [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md).
+
+## Account-wide agent execution protocol · 2026-12-15
+
+The canonical operational core is [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_PROTOCOL.md). Every agent working in any account repository MUST read it after the local AGENTS.md and before T1–T3 work. This requirement applies transitively to every repository whose root AGENTS.md already links to this mandatory law. The core is additive to this law and to each repository's local doctrine. It introduces task-scaled contracts (T0–T3), evidence labels for material claims, a five-attempt reassessment threshold, proportional STATE.md handoffs, and an evidence-led protocol evolution cycle.
+
+The universal core deliberately excludes repository-specific architecture. Each root `AGENTS.md` remains the local project profile and must explicitly direct agents to read the canonical core. A link is adoption evidence only when the target resolves and the local instruction tells the agent when/how to use it.
+
+Effectiveness is not presumed: evaluate exact versions against identical tasks, including a no-instructions control where safe. Three runs per condition are a pilot only. Keep hidden acceptance tests outside the agent-visible workspace and execute evaluation in a separate trusted context.

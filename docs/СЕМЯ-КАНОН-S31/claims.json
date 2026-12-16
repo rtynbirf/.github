@@ -1,0 +1,230 @@
+[
+ {
+  "claim_id": "S31-SEED-SELFTEST-EXIT0",
+  "statement": "Самотест семени семантического ядра v0.2 завершился с exit code 0.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.seed.v02.selftest",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "exit code самопрогона прибора семени",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 2, колонка exit_code = 0",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "1",
+    "measurement_value": 0,
+    "quantity": "ratio",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 2,
+    "csv_column": "exit_code",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-SEED-SELFTEST-11OF11",
+  "statement": "Самотест семени v0.2 зелёный: 11 векторов OK из 11 (В1-В11, включая новые В10-В11 структурированных прикладов).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.seed.v02.selftest",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число векторов OK",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 2, колонка selftest_ok = 11",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 11,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 2,
+    "csv_column": "selftest_ok",
+    "tolerance": 0.0
+   },
+   {
+    "description": "число векторов всего",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 2, колонка selftest_total = 11",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 11,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 2,
+    "csv_column": "selftest_total",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-SEED-THROUGH-114",
+  "statement": "Сквозной прогон семени v0.2 на живом источнике НАКАЗ-ПОТОМКАМ произвёл 114 утверждений с целой хеш-цепью Немоя.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.seed.v02.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число утверждений сквозного прогона",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 3, колонка claims_count = 114",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 114,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 3,
+    "csv_column": "claims_count",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-SEED-GHOSTS-9",
+  "statement": "Гейт привидений-прогонов поймал 9 привидений из 114 утверждений НАКАЗА — ядро честно даже против своего автора.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.seed.v02.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число пойманных привидений-прогонов",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 3, колонка ghosts_caught = 9",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 9,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 3,
+    "csv_column": "ghosts_caught",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-PIN-GATE-ZERO",
+  "statement": "Гейт пиннинга штаба: 0 не-SHA refs при 38 проверенных uses: (T4-срез штаба закрыт до нуля).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.pin.gate",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число не-SHA refs",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 4, колонка nonsha_refs = 0",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 0,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 4,
+    "csv_column": "nonsha_refs",
+    "tolerance": 0.0
+   },
+   {
+    "description": "число проверенных uses",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 4, колонка uses_total = 38",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 38,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 4,
+    "csv_column": "uses_total",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-STEP0-GATE-THREE",
+  "statement": "Вылеченный Step 0 gate --check выводит последние 3 косяка (Е44, Е45, Е46) из летописи и ATP.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.step0.gate",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число свежих косяков в выводе --check",
+    "method": "measurement",
+    "result": "CSV s31_evidence.csv, строка 5, колонка top_mistakes_shown = 3",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s31, stdout записан в evidence/, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.2 / pin_ref_check.py / step0_gate.py)",
+    "unit": "count",
+    "measurement_value": 3,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s31_evidence.csv",
+    "raw_data_sha256": "505116226c27374d6941599bb4b841dd463da7a1edd69a196eee6389a9d1bab0",
+    "csv_row": 5,
+    "csv_column": "top_mistakes_shown",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-LOG-SELFTEST-TAIL",
+  "statement": "Лог самотеста v0.2 дословно завершается вердиктом прибора «selftest: 11/11».",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.evidence.logs",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "хвост лога самотеста",
+    "method": "log_analysis",
+    "result": "дословный хвост evidence/selftest-v0.2.log",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "stdout живого прогона сохранён в evidence/ целиком; выдержка verbatim, пломба sha256 файла",
+    "raw_data_ref": "evidence/selftest-v0.2.log",
+    "raw_data_sha256": "b6972605dbebffaf736fdb21a789111934e5e423eecd58dae385f4d14e709913",
+    "excerpt": "[OK ] В11 цепь Немоя верифицируется офлайн с диска · узлов: 7 · цепь цела\nselftest: 11/11"
+   }
+  ]
+ },
+ {
+  "claim_id": "S31-LOG-PIN-PASS",
+  "statement": "Лог гейта пиннинга дословно завершается PASS-вердиктом о ноле не-SHA refs.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s31",
+  "scope_id": "s31.evidence.logs",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "хвост лога pin_ref_check",
+    "method": "log_analysis",
+    "result": "дословный хвост evidence/pin-ref-check-s31.log",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "stdout живого прогона сохранён в evidence/ целиком; выдержка verbatim, пломба sha256 файла",
+    "raw_data_ref": "evidence/pin-ref-check-s31.log",
+    "raw_data_sha256": "4955c4385775a5c738770f6a5d437c976af726f5228718e4d629c18ad3329f5c",
+    "excerpt": "pin_ref_check: house-hq · uses: 38 · не-SHA: 0\nPASS: все uses: локальны, docker:// или SHA-пломбы."
+   }
+  ]
+ }
+]

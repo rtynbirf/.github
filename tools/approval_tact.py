@@ -200,12 +200,23 @@ def main():
         "merged": [], "automerge_set": [], "resolved_pushed": [], "superseded_closed": [],
         "reds": [], "no_runs": [], "errors": [],
     }
+    # Режим: явный TACT_MODE, иначе по типу токена: ghs_* = GITHUB_TOKEN -> DRY.
+    login = "?"
     st, me = api("/user")
-    if st != 200:
-        print("TOKEN_FAIL", st)
+    if st == 200 and isinstance(me, dict):
+        login = me.get("login", "?")
+    mode_env = os.environ.get("TACT_MODE", "").strip().lower()
+    if mode_env in ("dry", "act"):
+        report["mode"] = mode_env.upper()
+    elif TOKEN.startswith("ghs_"):
+        report["mode"] = "DRY"
+    else:
+        report["mode"] = "ACT"
+    if TOKEN and report["mode"] == "DRY" and login == "?":
+        login = "github-actions[bot] (предположительно)"
+    if not TOKEN:
+        print("NO_TOKEN — работа невозможна")
         raise SystemExit(1)
-    login = (me or {}).get("login", "?")
-    report["mode"] = "DRY" if login == "github-actions[bot]" else "ACT"
     print(f"identity={login} mode={report['mode']}")
 
     repos = paged(f"/users/{OWNER}/repos?per_page=100&sort=pushed")

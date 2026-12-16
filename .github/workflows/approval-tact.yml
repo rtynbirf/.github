@@ -20,6 +20,7 @@ on:
         default: "false"
 permissions:
   contents: read
+  issues: write      # отчёт-пульс в трекинг-issue (в DRY тоже нужен)
 concurrency:
   group: approval-tact
   cancel-in-progress: false
@@ -36,6 +37,7 @@ jobs:
         env:
           # dry=true → голый GITHUB_TOKEN → скрипт сам уходит в DRY (только отчёт)
           TACT_TOKEN: ${{ inputs.dry == 'true' && github.token || (secrets.ACCOUNT_TOKEN || github.token) }}
+          TACT_MODE: ${{ inputs.dry == 'true' && 'dry' || 'auto' }}
           GITHUB_REPOSITORY: ${{ github.repository }}
           GITHUB_RUN_ID: ${{ github.run_id }}
         run: python3 tools/approval_tact.py

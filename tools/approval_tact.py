@@ -223,9 +223,11 @@ def main():
     report["repos_scanned"] = len(repos)
     defaults = {r["full_name"]: r["default_branch"] for r in repos if isinstance(r, dict)}
 
-    prs = paged(f"/search/issues?q=is:pr+is:open+author:app/dependabot+user:{OWNER}"
+    # GITHUB_TOKEN (DRY) ищет только внутри своего репо — честно ограничиваем срез.
+    scope = f"repo:{REPO_SLUG}" if report["mode"] == "DRY" else f"user:{OWNER}"
+    prs = paged(f"/search/issues?q=is:pr+is:open+author:app/dependabot+{scope}"
                 f"&per_page=100&sort=updated", limit=8)
-    print(f"open_dependabot_prs={len(prs)}")
+    print(f"open_dependabot_prs={len(prs)} scope={scope}")
 
     with tempfile.TemporaryDirectory() as tmp:
         for it in prs:
@@ -319,7 +321,9 @@ def render_report(rep, login):
     return (
         f"# ТАКТ-ОДОБРЕНИЯ · прогон {RUN_ID}\n\n"
         f"Режим: **{rep['mode']}** (identity `{login}`) · репозиториев осмотрено: {rep['repos_scanned']}\n\n"
-        f"## Зависшие прогоны разблокированы ({len(rep['action_required_approved'])})\n{li(rep['action_required_approved'])}\n\n"
+        + (f"Ограничение DRY: GITHUB_TOKEN ищет PR только в `{REPO_SLUG}`; полный срез аккаунта даёт ACT-прогон.\n\n"
+           if rep["mode"] == "DRY" else "")
+        + f"## Зависшие прогоны разблокированы ({len(rep['action_required_approved'])})\n{li(rep['action_required_approved'])}\n\n"
         f"## Слито squash ({len(rep['merged'])})\n{li(rep['merged'])}\n\n"
         f"## auto-merge включён ({len(rep['automerge_set'])})\n{li(rep['automerge_set'])}\n\n"
         f"## Конфликт развязан, пуш выполнен ({len(rep['resolved_pushed'])})\n{li(rep['resolved_pushed'])}\n\n"

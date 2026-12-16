@@ -1,0 +1,172 @@
+{
+  "schema_version": "0.3.0",
+  "project": "СЕМЯ-КАНОН-S33 · семя семантического ядра (P0, такт s33 дома rtynbirf)",
+  "status": "experimental",
+  "analogy_notice": "HUMAN-LFS применяется как структурный канон дома rtynbirf (docs/КАНОН-ПРОВЕРКИ-CLAIMS.md); аналогия PID0/PID1 не переносится буквально.",
+  "lifecycle": {
+    "host_environment": "Песочница такта s33 (клон rtynbirf/.github) и валидаторы по указателям: rtynbirf/lex-naturae (содержание), singulyar-a0-audit/human-lfs/HUMAN_LFS_v0_4.zip (структура).",
+    "chroot_transition": "Пакет воспроизводится двумя командами run_check.sh из чистого клона штаба без доступа к сети: валидаторы подключаются путями, улики — в evidence/.",
+    "exit_criteria": [
+      "Все runtime-зависимости клеймов объявлены в depends_on.",
+      "Леса (скрипты-сборщики) identified и заменяемы независимым перепрогоном свидетеля.",
+      "Пакет пересобирается из recorded sources: build_claims.py строит claims.json и CSV из логов, не из памяти.",
+      "UNKNOWN и непроверяемые клеймы остаются видимыми (узел s33_ghost_boundary_body1 — честная граница)."
+    ]
+  },
+  "nodes": [
+    {
+      "id": "s33_seed_selftest",
+      "role": "instrument_run",
+      "name": "Самотест семени v0.3 (17 векторов, exit 0)",
+      "source": [
+        {
+          "type": "artifact",
+          "uri": "docs/СЕМЯ-КАНОН-S33/evidence/selftest-v0.3.log",
+          "claim": "stdout самопрогона tools/semantic_core_seed.py --selftest, итоговая строка 'selftest: 17/17', exit-код записан в логе"
+        },
+        {
+          "type": "repo",
+          "uri": "https://github.com/rtynbirf/.github",
+          "claim": "прибор: tools/semantic_core_seed.py v0.3 в клоне штаба дома rtynbirf"
+        }
+      ],
+      "version": "v0.3-s33",
+      "verified_by": ["reproduction_by_any_witness_two_commands"],
+      "scaffold": false,
+      "replaceable_by": ["независимый перепрогон самотеста любым свидетелем из чистого клона"],
+      "falsification_or_revision_condition": "Чистый перепрогон в клоне штаба даёт exit≠0, строку FAIL в логе или счётчик 'selftest: N/17' с N<17.",
+      "depends_on": { "build": [], "runtime": [] },
+      "status": "PASS",
+      "evidence": [
+        {
+          "check": "чтение итоговых строк stdout самопрогона в evidence/selftest-v0.3.log",
+          "result": "17 векторов OK из 17 (В1-В9 общие, В10/В11 от s31, В12-В17 приклад-верификатора), строка 'selftest: 17/17', 'exit=0' записан в логе",
+          "date": "2026-12-15",
+          "source_ref": "docs/СЕМЯ-КАНОН-S33/evidence/selftest-v0.3.log"
+        }
+      ]
+    },
+    {
+      "id": "s33_seed_through_run",
+      "role": "instrument_run",
+      "name": "Сквозной прогон v0.3 с расширенным sidecar на НАКАЗ-ПОТОМКАМ",
+      "source": [
+        {
+          "type": "artifact",
+          "uri": "docs/СЕМЯ-КАНОН-S33/evidence/through-run-s33.log",
+          "claim": "stdout сквозного прогона: S-отчёт (114 утверждений, призрак 1, приклады 12/12, 130 узлов, цепь цела), exit-код в логе"
+        },
+        {
+          "type": "repo",
+          "uri": "https://github.com/rtynbirf/.github",
+          "claim": "артефакты прогона: docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-15/ (S-отчёт.md, nemoy.jsonl, claims.json, verdicts.csv)"
+        }
+      ],
+      "version": "v0.3-s33",
+      "verified_by": ["reproduction_by_any_witness_two_commands"],
+      "scaffold": false,
+      "replaceable_by": ["независимый перепрогон сквозного такта с sidecar из чистого клона"],
+      "falsification_or_revision_condition": "Перепрогон даёт иной счёт утверждений/прикладов без смены sidecar, либо сверка цепи Немоя выдала разрыв.",
+      "depends_on": { "build": ["s33_seed_selftest"], "runtime": [] },
+      "status": "PASS",
+      "evidence": [
+        {
+          "check": "чтение итоговых строк stdout сквозного прогона в evidence/through-run-s33.log",
+          "result": "'Привидения-прогоны пойманы: 1 из 114 утверждений'; 'Приклады воспроизведены ядром: 12 · не сошлись (fail-closed): 0'; 'Генеалогия: 130 узлов; сверка цепи: цепь цела'; 'exit=0'",
+          "date": "2026-12-15",
+          "source_ref": "docs/СЕМЯ-КАНОН-S33/evidence/through-run-s33.log"
+        }
+      ]
+    },
+    {
+      "id": "s33_seed_sidecar_extension",
+      "role": "transport_update",
+      "name": "Sidecar prilady.v1 расширен 6→12 прикладов, НАКАЗ не переписан",
+      "source": [
+        {
+          "type": "artifact",
+          "uri": "НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json",
+          "claim": "sidecar prilady.v1: 6 прикладов такта s32 дословно + 6 доприкладов s33 на строки такта 5/§4/§5/завета 3; doc_sha256 = пломба НАКАЗа"
+        },
+        {
+          "type": "artifact",
+          "uri": "docs/СЕМЯ-КАНОН-S33/evidence/nakaz-seal-s33.log",
+          "claim": "sha256sum НАКАЗ-ПОТОМКАМ-2026-12-14.md и sidecar, снятый тем же тактом"
+        }
+      ],
+      "version": "prilady.v1-s33",
+      "verified_by": ["sha256sum_same_tact", "core_reproduction_of_every_prilad"],
+      "scaffold": false,
+      "replaceable_by": ["пересборка sidecar из diff-журнала; любой приклад перепроверяется ядром по якорю"],
+      "falsification_or_revision_condition": "sha256 НАКАЗа перестал совпадать с doc_sha256 sidecar (текст переписан) — транспорт вскрыт; либо какой-то якорь перестал быть дословной подстрокой строки.",
+      "depends_on": { "build": ["s33_seed_selftest"], "runtime": [] },
+      "status": "PASS",
+      "evidence": [
+        {
+          "check": "сверка sha256 текста НАКАЗа с полем doc_sha256 sidecar (сборщик пакета, fail-closed)",
+          "result": "a35b2cd2750533f2… совпадает с обеих сторон; текст запечатанного НАКАЗа не переписан — MEANING ≠ TRANSPORT",
+          "date": "2026-12-15",
+          "source_ref": "docs/СЕМЯ-КАНОН-S33/evidence/nakaz-seal-s33.log"
+        },
+        {
+          "check": "воспроизведение каждого приклада ядром при сквозном прогоне (merge_sidecar + verify_artifact)",
+          "result": "12 прикладов прикреплены по дословным якорям, 12/12 воспроизведены ядром, 0 несошедшихся",
+          "date": "2026-12-15",
+          "source_ref": "НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json"
+        }
+      ]
+    },
+    {
+      "id": "s33_ghost_boundary_body1",
+      "role": "honest_boundary",
+      "name": "Честная граница: тело 1 (СНХ) вне дома — оставшееся привидение",
+      "source": [
+        {
+          "type": "repo",
+          "uri": "https://github.com/rtynbirf/.github",
+          "claim": "строка 'Тело 1 — ПАНКОДЕКС HUMANITATIS (СНХ)' в НАКАЗ-ПОТОМКАМ-2026-12-14.md остаётся ghost_run: артефактов тела 1 в клоне штаба нет (rg '0.13'/'ПАНКОДЕКС' — только НАКАЗ)"
+        }
+      ],
+      "version": "boundary-s33",
+      "verified_by": ["rg_scope_check_by_core_gate"],
+      "scaffold": false,
+      "replaceable_by": ["перенос артефактов тела 1 в дом (отдельная волна) даёт приклад — узел пересматривается"],
+      "falsification_or_revision_condition": "Артефакты тела 1 переносятся в дом (репо/пакет штаба с пломбами) — тогда призрак снимается прикладом, узел получает PASS.",
+      "depends_on": { "build": [], "runtime": [] },
+      "status": "UNKNOWN",
+      "evidence": []
+    },
+    {
+      "id": "s33_canon_content_run",
+      "role": "canon_content_layer",
+      "name": "Содержательный слой канона: lex-naturae valid=true на claims.json пакета",
+      "source": [
+        {
+          "type": "artifact",
+          "uri": "docs/СЕМЯ-КАНОН-S33/evidence/lexnaturae-s33.log",
+          "claim": "stdout lex_naturae.py (клон rtynbirf/lex-naturae, связь указателем) на claims.json пакета: valid=true, 7 клеймов"
+        },
+        {
+          "type": "artifact",
+          "uri": "docs/СЕМЯ-КАНОН-S33/claims.json",
+          "claim": "7 клеймов такта s33, построенных сборщиком из логов (не руками)"
+        }
+      ],
+      "version": "lex-naturae-s33",
+      "verified_by": ["reproduction_by_any_witness_two_commands"],
+      "scaffold": false,
+      "replaceable_by": ["независимый перепрогон валидатора lex-naturae любым свидетелем"],
+      "falsification_or_revision_condition": "Перепрогон валидатора на claims.json даёт valid=false или graph_errors без изменений улик.",
+      "depends_on": { "build": ["s33_seed_through_run", "s33_seed_sidecar_extension"], "runtime": [] },
+      "status": "PASS",
+      "evidence": [
+        {
+          "check": "валидатор rtynbirf/lex-naturae прогнан на claims.json пакета (проверки csv_cell_value + text_excerpt + digest)",
+          "result": "'\"valid\": true'; 7 клеймов SUPPORTED; graph_errors пуст; 10 предупреждений single-evidence (класс A-149, не блокирующие)",
+          "date": "2026-12-15",
+          "source_ref": "docs/СЕМЯ-КАНОН-S33/evidence/lexnaturae-s33.log"
+        }
+      ]
+    }
+  ]
+}

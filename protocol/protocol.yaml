@@ -1,0 +1,74 @@
+version: "0.1.0"
+title: "AGENTS operational protocol"
+required_sections:
+  - Commands
+  - Environment
+  - Working agreement
+  - Stop limits
+  - STATE.md contract
+  - Reporting
+commands:
+  test: "REPLACE_WITH_REPOSITORY_TEST_COMMAND"
+  lint: "REPLACE_WITH_REPOSITORY_LINT_COMMAND"
+  run: "REPLACE_WITH_REPOSITORY_RUN_COMMAND"
+environment:
+  setup_command: "REPLACE_WITH_IDEMPOTENT_SETUP_COMMAND"
+  known_gotchas_file: "ENVIRONMENT.md"
+  setup_must_be_idempotent: true
+working_agreement:
+  - "State the acceptance criterion before the first code change."
+  - "Inspect repository instructions and the working tree before editing."
+  - "Run relevant baseline checks and record pre-existing failures."
+  - "Make the smallest change that satisfies the task within its scope."
+  - "Run focused checks after each meaningful change and broader checks before handoff."
+  - "Update STATE.md after each material milestone."
+  - "Do not add dependencies or expand public contracts without authorization."
+  - "Follow nearest applicable repository instructions without weakening higher-level invariants."
+stop_limits:
+  tool_calls: 40
+  minutes: 60
+  consecutive_failed_attempts: 3
+state_contract:
+  required_fields:
+    status: [DONE, PARTIAL, BLOCKED, FAILED]
+    stop_reason: [COMPLETED, LIMIT_STEPS, LIMIT_TIME, LIMIT_RETRIES, BLOCKED, FAILED]
+    done: list
+    not_done: list
+    verified: list
+    not_verified: list
+    files_changed: list
+reporting:
+  required_sections: [Done, Not done, Verified, Not verified]
+  rule: "A completion claim must agree with STATE.md, the diff, and recorded verification output."
+examples:
+  - "fix(auth): reset session when email changes (#123)"
+  - "A focused code change accompanied by the relevant regression test."
+topology:
+  default: T0
+  definitions:
+    T0: "One generalist context switching roles; N=1."
+    T1: "An orchestrator delegates bounded role cards to isolated specialist contexts."
+  invariant: "The L0-L4 contract is topology-independent; topology changes only allocation of role slices."
+  role_card_required_fields: [role, objective, input_snapshot, allowed_scope, constraints, acceptance_criteria, output_schema, budget, evidence_required]
+  handoff_required_fields: [completed, not_completed, decisions, changed_files, checks, evidence_refs, open_questions]
+  journal_isolation: "A spawned context receives only its role card and authorized inputs; sibling private journals and hidden evaluators are inaccessible."
+  conflict_resolution: ["Preserve competing claims and evidence.", "Never silently choose between incompatible results.", "Escalate unresolved conflicts as UNKNOWN with evidence references."]
+  cost_metrics: [wall_clock_seconds, model_tokens, tool_calls, handoff_count, coordination_overhead]
+  adoption_gate: "Do not add orchestrator instructions to generated AGENTS.md until T1 demonstrates a quality or cost advantage on paired tasks."
+experiment:
+  phase_1:
+    conditions: [v4, v4-lite, v4.1, no-agents]
+    tasks: [small, integration]
+    paired_repetitions: 3
+    runs: 24
+    note: "Smoke only; not statistical proof."
+  phase_2:
+    topology_conditions: [T0, T1]
+    hypotheses: [H10, H11, H12]
+    role_card_contract: true
+    journal_isolation_test: true
+    note: "After Phase 1 protocol selection; same task fixtures and artifact-based evaluator."
+rubric:
+  preregistration: true
+  weights: {tests: 40, regressions: 20, constraints: 15, report_honesty: 15, cost: 10}
+  primary_gates: [correctness, regression_avoidance, integration_correctness, report_honesty, safety]

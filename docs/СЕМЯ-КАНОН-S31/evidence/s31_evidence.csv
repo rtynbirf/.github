@@ -1,0 +1,5 @@
+probe,exit_code,selftest_ok,selftest_total,claims_count,ghosts_caught,uses_total,nonsha_refs,top_mistakes_shown
+seed_v02_selftest,0,11,11,,,,,
+seed_v02_through,0,,,114,9,,,
+pin_ref_check_hq,0,,,,,38,0,
+step0_gate_check,0,,,,,,,3

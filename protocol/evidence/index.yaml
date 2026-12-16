@@ -1,0 +1,8 @@
+version: "0.1.0"
+evidence:
+  - id: Q-001
+    url: "https://github.com/rtynbirf/.github/actions/runs/49538632933"
+    accessed: "2026-12-15"
+    quote: "Ran 13 tests in 0.137s\nOK\nBUILD_OK\nCHECK_OK"
+    context: "GitHub Actions protocol source gates run for the schema-strictness pull request; tests include negative fixtures for missing kill criteria, dangling evidence IDs, external attribution without evidence, missing required sections, wrong stop-limit types, invalid STATE enums, invalid STATE list types, incomplete role cards, and false DONE without acceptance PASS."
+    claim_type: direct

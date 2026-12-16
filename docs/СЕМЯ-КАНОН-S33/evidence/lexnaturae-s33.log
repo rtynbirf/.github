@@ -1,0 +1,140 @@
+{
+  "valid": true,
+  "claim_count": 7,
+  "claims": [
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-SELFTEST-EXIT0",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 0
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-SELFTEST-17OF17",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 1
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-THROUGH-114",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 2
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-GHOSTS-1",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 3
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-PRILADY-12OF12",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 4
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-NAKAZ-UNTOUCHED",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 2,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "csv_cell_value",
+        "text_excerpt"
+      ],
+      "strongest_check": "csv_cell_value",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 5
+    },
+    {
+      "valid": true,
+      "claim_id": "S33-SEED-NEMOY-CHAIN",
+      "kind": "observation",
+      "status": "SUPPORTED",
+      "evidence_count": 1,
+      "evidence_verification": "CHECKED_AGAINST_LOCAL_ARTIFACTS",
+      "evidence_checks": [
+        "text_excerpt"
+      ],
+      "strongest_check": "text_excerpt",
+      "document_source_attribution": "NOT_APPLICABLE",
+      "link_count": 0,
+      "meaning": "The submitter marked this supported; evidence is not independently authenticated.",
+      "scope": "rtynbirf/.github такт s33",
+      "claim_index": 6
+    }
+  ],
+  "graph_errors": [],
+  "graph_warnings": [
+    "SUPPORTED claim 'S33-SEED-SELFTEST-EXIT0' relies on one unique evidence file only",
+    "SUPPORTED claim 'S33-SEED-SELFTEST-17OF17' relies on one unique evidence file only",
+    "claim 'S33-SEED-SELFTEST-17OF17' reuses the same evidence file; duplicates are not independent",
+    "SUPPORTED claim 'S33-SEED-THROUGH-114' relies on one unique evidence file only",
+    "claim 'S33-SEED-THROUGH-114' reuses the same evidence file; duplicates are not independent",
+    "SUPPORTED claim 'S33-SEED-GHOSTS-1' relies on one unique evidence file only",
+    "SUPPORTED claim 'S33-SEED-PRILADY-12OF12' relies on one unique evidence file only",
+    "claim 'S33-SEED-PRILADY-12OF12' reuses the same evidence file; duplicates are not independent",
+    "SUPPORTED claim 'S33-SEED-NEMOY-CHAIN' relies on one unique evidence file only",
+    "SUPPORTED claim 'S33-SEED-NEMOY-CHAIN' has no numerically checked measurement; only quoted text excerpts were verified"
+  ],
+  "exit_code": 1
+}

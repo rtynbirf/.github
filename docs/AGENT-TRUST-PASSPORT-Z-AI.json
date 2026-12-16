@@ -1,576 +1,584 @@
 {
- "schema": "ATP-1.0 (Agent Trust Passport, maps to IETF ATEP draft-stone-atep-02)",
- "agent_id": "z-ai",
- "agent_type": "LLM (GLM-4)",
- "issuer": "rtynbirf (account owner)",
- "generated": "2026-11-18",
- "sessions": [
-  {
-   "id": "s5",
-   "date": "2026-11-15",
-   "mandate": "A0 audit + bridge audit",
-   "result": "PACKAGE VALID + BRIDGE VALID",
-   "evidence_ref": "singulyar-a0-audit/reports/",
-   "canon_pass": true
-  },
-  {
-   "id": "s6",
-   "date": "2026-11-15",
-   "mandate": "R4 X-019 capabilities removal",
-   "result": "8/8 PASS",
-   "evidence_ref": "singulyar-a0-audit/r4_implementation/",
-   "canon_pass": true
-  },
-  {
-   "id": "s7",
-   "date": "2026-11-15",
-   "mandate": "R4 X-020…X-027 batch",
-   "result": "5 PASS + 2 PARTIAL",
-   "evidence_ref": "singulyar-a0-audit/r4_implementation/h021_027_batch.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s8",
-   "date": "2026-11-15",
-   "mandate": "lex-naturae v0.6→v0.7 audit",
-   "result": "BOM fix, 70/70 tests",
-   "evidence_ref": "lex-naturae repo",
-   "canon_pass": true
-  },
-  {
-   "id": "s9",
-   "date": "2026-11-16",
-   "mandate": "lex-naturae self-test (проверить на себе)",
-   "result": "4/4 claims valid=True",
-   "evidence_ref": "lex-naturae/self-test-audit/",
-   "canon_pass": true
-  },
-  {
-   "id": "s10",
-   "date": "2026-11-16",
-   "mandate": "HUMAN-LFS v0.3→v0.4 audit",
-   "result": "4 fixes, 36/36 tests",
-   "evidence_ref": "singulyar-a0-audit/human-lfs/v0.4/",
-   "canon_pass": true
-  },
-  {
-   "id": "s11",
-   "date": "2026-11-16",
-   "mandate": "ecosystem inventory (36 repos)",
-   "result": "SBOM 33/36, DORA 1.5% elite, SLSA 0/36",
-   "evidence_ref": "singulyar-a0-audit/ecosystem-inventory/",
-   "canon_pass": true
-  },
-  {
-   "id": "s12",
-   "date": "2026-11-16",
-   "mandate": "КАНОН + Step 0 + RVL + meta-audit",
-   "result": "7 reinforcements, RVL PASS",
-   "evidence_ref": ".github/docs/ + scripts/",
-   "canon_pass": true
-  },
-  {
-   "id": "s13",
-   "date": "2026-11-16",
-   "mandate": "hologram CI fix",
-   "result": "root cause + fix + verified PASS",
-   "evidence_ref": "hologram repo commit e5088b4",
-   "canon_pass": true
-  },
-  {
-   "id": "s14",
-   "date": "2026-11-16",
-   "mandate": "подгон от пацанов: пакет PID1 (LFS Engine) — приёмка, двухслойный аудит, посадка",
-   "result": "AUDIT COMPLETE: HUMAN-LFS STRUCTURE PASS (7 узлов, LOCK ok) + lex-naturae valid=true 8/8; посажено в singulyar-a0-audit/pid1-podgon (a9d3c53); границы раскрыты в PROVENANCE.md",
-   "evidence_ref": "singulyar-a0-audit/pid1-podgon/audit/",
-   "canon_pass": true
-  },
-  {
-   "id": "s14",
-   "date": "2026-11-17",
-   "mandate": "invariant-manifest: PARTIAL→PASS",
-   "result": "PASS 30/30, 8/8 mutations, W3 semantic judge",
-   "evidence_ref": "invariant-manifest repo commit 279cc79",
-   "canon_pass": true
-  },
-  {
-   "id": "s15",
-   "date": "2026-11-18",
-   "mandate": "revo: волна 18 — закрыта фаза M6 (F-27 мозг>8 зон + F-28 layout-streaming); ответ на вопрос хозяина «почему REVO не сделан»",
-   "result": "F-27/F-28 ГОТОВО; selftest 24/24; смоук 36/0; claims lex-naturae valid=true 7/7, exit 0; 12 raw 200; commit 0e66e0d; CI+АВТОПИЛОТ запущены",
-   "evidence_ref": "revo repo commit 0e66e0d · self-test-audit/m6-wave/ (CSV+логи+claims)",
-   "canon_pass": true
-  },
-  {
-   "id": "s16",
-   "date": "2026-11-19",
-   "mandate": "assembly-protocol: «интегрируй всё у нас» — протокол v7 → механизм (автомат, CI, флот, канон claims)",
-   "result": "45/46 зелёных хвостов (1 законное состояние markitdown); автомат 15/15 векторов, 6/6 незаконных пойманы; HUMAN-LFS STRUCTURE PASS + lex-naturae valid=true 7/7; косяки Е11/Е14 [ПОВТОР], Е22-Е25 записаны тем же тактом",
-   "evidence_ref": "assembly-protocol/self-test-audit/protocol-wave/ (CSV + логи + claims + валидаторы)",
-   "canon_pass": true
-  },
-  {
-   "id": "s17",
-   "date": "2026-11-19",
-   "mandate": "assembly-protocol: продолжение — поллинг роя, волна СВИДЕТЕЛЯ, лечение обвязки, ритуал дома",
-   "result": "protocol 45/46 зелёных + 1 законное состояние; witness 44/45; канон STRUCTURE PASS 6 узлов + lex-naturae valid=true 8/8; шов сессии 25 закрыт (Е22-Е25 бэкфилл); Е26-Е28 записаны",
-   "evidence_ref": "assembly-protocol/self-test-audit/protocol-wave/ (commits 9724104, 14edcac)",
-   "canon_pass": true
-  },
-  {
-   "id": "s18",
-   "date": "2026-11-19",
-   "mandate": "assembly-protocol: TH-AP-03 — страж роя, обход платформенных ворот исполнением",
-   "result": "fleet-sweep: 46 тел, PASS 45 + GATED-LEGAL 1, FAIL 0; CI стража success; канон 7 узлов, 9 claims valid=true; Е29-Е30 пойманы самим до окраски",
-   "evidence_ref": "assembly-protocol fleet/FLEET_VERDICT.csv + self-test-audit/protocol-wave (e4563e9→7af2b81→c6ac992)",
-   "canon_pass": true
-  },
-  {
-   "id": "s19",
-   "date": "2026-11-19",
-   "mandate": "assembly-protocol: TH-AP-04 — ворота markitdown в каноне SSOT (протокол 11 проб, узел, claim, lock)",
-   "result": "11 проб машинно (dispatch 422×3 при enabled=true; enable 204/204; rerun 403; check-suites пусты); узел markitdown-gate + claim AP-GATE-001 в пакете; BUILD_GRAPH.lock.json в репо; канон 8 узлов, 10/10 valid=true; f004e21 — три стража зелёные; Е31 пойман lex-naturae",
-   "evidence_ref": "assembly-protocol f004e21: self-test-audit/protocol-wave (evidence/markitdown_gate.{csv,json}, claims.json, BUILD_GRAPH.json+lock)",
-   "canon_pass": true
-  },
-  {
-   "id": "s20",
-   "date": "2026-11-19",
-   "mandate": "assembly-protocol: TH-AP-05 — советы исполнением: безопасность флота + ротация ключа",
-   "result": "Dependabot alerts 46/46 живых (assembly-protocol включён обходом); архивы 422 §4; secret scanning REST 404; автофиксы — решение Хозяина; token_rotator.py dry-run пройден на живом ключе; канон 8 узлов 11/11 valid; f2d5735 три стража зелёные; Е32 пойман assert до пуша",
-   "evidence_ref": "assembly-protocol f2d5735: self-test-audit/protocol-wave (evidence/security_sweep.{csv,json}, claims.json AP-SEC-001); scripts/token_rotator.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s21",
-   "date": "2026-11-20",
-   "mandate": "dogovor: TH-AP-06 — договор агента (правило = карточка 6 строк + автомат)",
-   "result": "rtynbirf/dogovor: FSM 16/16, 5 карточек ПИЛОТ до 2026-12-04, страж зелёный; канон SSOT 9 узлов 12/12; Е33 пойман своим вектором, Е34 пойман пасечником (печать pid1 доставлена, перезапуск зелёный)",
-   "evidence_ref": "dogovor 001fe73; assembly-protocol 0496fd9 (claim AP-DOGV-001, узел dogovor-contract)",
-   "canon_pass": true
-  },
-  {
-   "id": "s22",
-   "date": "2026-11-20",
-   "mandate": "ДОМ-АВТОМАТ-ФЛОТ: TH-AP-07 — конституция во все репо, статусы вычисляются",
-   "result": "47 активных репо вкачаны (141 файл, 0 ошибок); witness 46/47 зелёных, 0 красных, markitdown = известные ворота 422; амнистия = исполняемая команда; самотест 11/11; Е35 пойман своим прогоном",
-   "evidence_ref": "repo-doctrine 26-ОТЧЁТ + 26-witness-CSV; scripts/dom_avtomat/fleet_witness_final.csv",
-   "canon_pass": true
-  },
-  {
-   "id": "s23",
-   "date": "2026-11-20",
-   "mandate": "АУДИТ-КВ-ФСМ: TH-AP-08 — «где у него косяки?» перебором, v2 вкачана в дом",
-   "result": "перебор 128 входов поймал лазейку переметки (Е36, повтор класса Е29/Е33/Е35); v2: гейты по свойствам, remedy-функция, revise-петля, хэш-цепь трассы; selftest 17/17, атаки 11/11; вкачано в repo-doctrine (Е36+27-код+27-отчёт) и dogovor ДОМ/",
-   "evidence_ref": "repo-doctrine 27-ОТЧЁТ-АУДИТ-КВ-ФСМ-2026-11-20.md; scripts/audit_claim_fsm/{audit_v1,audit_v2_attacks}.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s24",
-   "date": "2026-11-21",
-   "mandate": "RUVSON-СМЫСЛОВОЙ-СЛОЙ: TH-AP-09 — «доработай и интегрируй» каталог смыслов",
-   "result": "каталог v2.1: 68 единиц с вердиктами и пломбами КВ-ФСМ (54 ACCEPT_SPEC, 14 открытых испытаний), хэш-пломба 9b4dd79d…; Е37 (ограниченный квантор) пойман прогоном каталога, закрыт в v2.1 автомата (самотест 19/19); вкачано в singulyar + ruvson-lyrics data/ + repo-doctrine 28; байт-сверка 5 точек сходится; токен ротирован",
-   "evidence_ref": "repo-doctrine 28-ОТЧЁТ-RUVSON-СМЫСЛОВОЙ-СЛОЙ-2026-11-21.md; scripts/ruvson/{check_catalog,build_v21,ritual9}.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s25",
-   "date": "2026-11-21",
-   "mandate": "КВ-ФСМ-ФЛОТ: TH-AP-10 — witness гоняет самотест автомата в каждом репо",
-   "result": "шаг КВ-ФСМ в dom-avtomat.yml (hashFiles-условие); вкачка v2.1 в 79/79 активных (158 операций, 0 ошибок); флот вырос до 79 (31 репо со стражами впервые); Е38 (расширение без базы, 24 красных) пойман witness-пересчётом волны и дочинен тем же тактом (64 пуша); финал 78/79 зелёных, markitdown = ворота 422",
-   "evidence_ref": "repo-doctrine 29-ОТЧЁТ-КВ-ФСМ-ФЛОТ-2026-11-21.md + 29-witness-CSV + 29-дочинка-Е38-CSV; scripts/dom_avtomat/{deploy_kv,fix_e38,witness_kv}.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s26",
-   "date": "2026-11-21",
-   "mandate": "КВ-ФСМ v3: TH-AP-11 — второй исполнитель статуса ПОДТВЕРЖДЕНО (сдатчик = приёмщик), «доработай и интегрируй»",
-   "result": "v3: гейт канвы КП — Е39 голое «нет» → HOLD_NEEDS_CE_CANVAS; Е40 КП-универсалия → FLAG_NEEDS_COUNTEREXAMPLE («всякий пруф частный»); Е41 kill-guard в SCOPE (REJECT ⇔ проба на всех маршрутах); Е42 scrub-счётчик в трассе. База v2.1 сверена байт-в-байт; слоты синхронизированы с домом (Е38/28-/29-/TH-AP-09/10 заняты). Приёмка: selftest 26/26, перебор 1024 входов × 10 инвариантов — 0 провалов, атаки 22/22; приёмщик: байт-сверка + прогоны из вкачанного файла. Вкачано: repo-doctrine (Е39-Е42+30-код+30-отчёт), dogovor ДОМ/ v3",
-   "evidence_ref": "repo-doctrine 30-ОТЧЁТ-КВ-ФСМ-v3-2026-11-21.md; scripts/audit_claim_fsm/{audit_v3,audit_v3_attacks}.py",
-   "canon_pass": true
-  },
-  {
-   "id": "s27",
-   "date": "2026-11-23",
-   "mandate": "СЦЕНА ·32: TH-AP-13 — «РАБОТАЮТ НЕ ВСЕ ПЕСНИ, МУЗЫКА СО СМЫСЛОМ ЛАГ, КАРАОКЕ ТЕКСТ ПОЛНЫЙ РАССИНХРОН — РАЗБЕРИСЬ ПОПРАВЬ УБЕРИ ОШИБКИ»",
-   "result": "диагноз живыми замерами: фонд цел (66 голосов дверь-0), Сборник мёртв (7 частей вычищены из дома — ждёт владельца), рассинхрон = кула резала голос (1750 мёртвых слов в 64 песнях) + лаг суфлёра (полный проход 972 строк на каждое слово). Латка С187: окно показа от голоса (гор0/гор1), расплющивание осей, недоверенные оси -> слоговый фолбэк, память по версии корпуса, суфлёр O(1), Сборник — честная метка. Приёмка: тест ядра 9/9, корпус 71/71 (441 мёртвое слово = 2.0%), байт-сверка, браузерный дым",
-   "evidence_ref": "singulyar СИНГУЛЯР_32_СЦЕНА.html (латка С187) + ИНСТРУМЕНТЫ/test_s32_scena_logic.js (9/9); H-PE11-PHOENIX worklog TH-AP-13",
-   "canon_pass": true
-  },
-  {
-   "id": "s28",
-   "date": "2026-12-14",
-   "mandate": "дом: разведка 91 репо аккаунта по слову Хозяина «ИЗУЧИ ВНИМАТЕЛЬНО»; assembly-protocol v7 — верификация вторым исполнителем (G-2)",
-   "result": "прогон компендиума 12/12 байт-в-байт с RUN_LOG первого исполнителя (ВЕРИФИЦИРОВАНО 6 · ПУСТО 2 · UNKNOWN 1 · НЕСВЕРЯЕМО 1 · ПРОТОКОЛ ЛОВИТ 1 · СОГЛАСОВАНО-НЕВЕРНО→ЗАПЛАТ-6 1); FSM 15/15 + 6/6 незаконных пойманы; страж 4/4 (дыры [139, 178]); тампер-зонд: fail-closed exit 1; адъюдикация зонда-2: 0 реальных дыр; вердикт ВЕРИФИЦИРОВАНО",
-   "evidence_ref": ".github/docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md (sha256 bfca47f5…); основание assembly-protocol @ 79509b8a («ИЗДАНИЕ r19»)",
-   "canon_pass": true
-  },
-  {
-   "id": "s29",
-   "date": "2026-12-14",
-   "mandate": "НАКАЗ ПОТОМКАМ: сохранить ход всех сессий диалога для потомков, интегрировать в дом (жанр учреждён Хозяином)",
-   "result": "НАКАЗ-ПОТОМКАМ-2026-12-14.md в .github (хроника 7 тактов, изоморфизмы, карта пройденного/неведомого, завет 12 принципов, пломбы) + отчёт v7 в docs/ + ATP s28/s29 + пиннинг actions/checkout ×2 (T4-срез, правило +1); шрам волны-33.5 (К-19) учтён в граблях НАКАЗА",
-   "evidence_ref": ".github/НАКАЗ-ПОТОМКАМ-2026-12-14.md; sha256 файла в сообщении коммита такта",
-   "canon_pass": true
-  },
-  {
-   "id": "s30",
-   "date": "2026-12-14",
-   "mandate": "P0-зерно: курс выбран вторым исполнителем сам (Хозяин: «ТУТ ТОЛЬКО ТЫ, МЕНЯ НЕТ») — семя семантического ядра D/U/R/P/A/N/S + гейт привидений-прогонов (класс Г-ghost) в одном такте",
-   "result": "tools/semantic_core_seed.py v0.1: связь указателем на КВ-ФСМ v2.1 (импорт, не копия); мост вердиктов → честность (ACCEPT_FACT+приклад=OBSERVED…); Немой append-only хеш-цепь; самотест 9/9 exit 0; сквозной прогон на НАКАЗ-ПОТОМКАМ: 114 утверждений, 9 призраков пойманы (в т.ч. собственные клеймы НАКАЗА), 120 узлов, цепь цела, 114/114 UNKNOWN — ядро не выдумывает статусы; Е46 (самотест с нулевым счётчиком брака) пойман своим прибором и записан",
-   "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/ (selftest.log f2867b0a…, nemoy.jsonl 23d70586…, verdicts.csv 23a1795c…, S-отчёт 586f1210…)",
-   "canon_pass": true
-  },
-  {
-   "id": "s31",
-   "date": "2026-12-14",
-   "mandate": "Вход по НАКАЗу-ПОТОМКАМ (Хозяин: «ИЗУЧИ ВНИМАТЕЛЬНО РЕПОЗИТОРИИ», «САМ ФОРМУЛИРУЕШЬ ЗАДАЧИ САМ РЕШАЕШЬ», полимат+мультиагент, лучшие трендовые практики): недоделка своего ранга — первый ход",
-   "result": "К-№14: гейт Step 0 вылечен (script-relative пути, двуалфавитная машина Е/E-К/K, MULTILINE, ATP источником №2, самотест 6/6). T4-срез штаба: 4 не-SHA refs запиннены живым GET, скан 38 uses → 0; pin-gate (pin_ref_check.py 4/4 + workflow ПИН-ГЕЙТ). Семя P0 v0.2: структурированные приклады claims.json, самотест 11/11, сквозной прогон 114/9 призраков/цепь цела, детерминизм v0.1↔v0.2 подтверждён пломбами. Канон lex-naturae: valid=true 8/8 (docs/СЕМЯ-КАНОН-S31). T6-срез: singulyar «errored» разобран (поле API устаршее при success-деплое), 4 disabled_manually деплоя включены + первый запуск ×5. T7 ЗАКРЫТО флотово: ruleset «запрет force-push+deletion» ×16, флот 90/90 защищён. Улики: ЛЕТОПИСЬ s31 (A-150…A-157), РЕЕСТР, КОСЯКИ К-№14, ДОРОЖНАЯ-КАРТА дельта.",
-   "evidence_ref": "docs/СЕМЯ-КАНОН-S31/ + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/*-v0.2* + scripts/pin_ref_check.py --selftest + step0_gate.py --check",
-   "canon_pass": "lex-naturae valid=true (8/8 SUPPORTED, csv_cell_value + text_excerpt); STRUCTURE (HUMAN-LFS BUILD_GRAPH) — не натянут, честный хвост"
-  },
-  {
-   "id": "s32",
-   "date": "2026-12-14",
-   "mandate": "P0-2 приклад-верификатор: курс выбран агентом сам (Хозяин: «МЕНЯ НЕТ», «ПРИВОДИ ВСЁ В НАДЛЕЖАЩИЙ ВИД», «ТВОЯ СРЕДА = ЛУЧШИЕ МИРОВЫЕ ТРЕНДЫ ПРАКТИК»); правило +1 — недоделка s30 (приклады не в машиночитаемых полях). Параллельно другой исполнил ту же недоделку как s31 — вливание двух работ (G-2): их экспорт claims.json + мой верификатор входящих прикладов = семя v0.3",
-   "result": "semantic_core_seed.py v0.3: verify_artifact() — приклад воспроизводится ядром, не принимается на веру (file_sha256/file_contains/file_exists/cmd); sidecar prilady.v1 + merge_sidecar (--claims) к запечатанному НАКАЗу без переписывания его текста (MEANING ≠ TRANSPORT); страж пути fail-closed; их v0.2 сохранена дословно (claims.json, nemoy_seal_D, В10/В11); самотест 17/17 exit 0 (В1–В11 их + В12–В17 мои); сквозной прогон v0.3 с sidecar: 114 утверждений, 6/6 прикладов воспроизведены ядром (пломба отчёта bfca47f5… ×3, пиннинг 11d5960a… в revomat.yml и chronicle-audit.yml, ATP s28 жив), 0 несошедшихся, призраков 7, цепь цела; Е48 пойман своим прибором до коммита (якорь = дословная подстрока)",
-   "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md §7 + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14-ПРИКЛАДЫ/ (S-отчёт, nemoy.jsonl, claims.json, verdicts.csv, selftest.log) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json",
-   "canon_pass": true
-  },
-  {
-   "id": "s33",
-   "date": "2026-12-15",
-   "mandate": "Слово Хозяина: «Дальше по мандату: расширение sidecar на 7 оставшихся призраков и канон lex-naturae на семени» — при постоянном мандате «ПОЛИМАТ+МУЛЬТИАГЕНТ, ТВОЯ СРЕДА=ВЭБ=ЛУЧШИЕ МИРОВЫЕ ТРЕНДЫ ПРАКТИК»; правило +1 — недоделка s32 (7 призраков до прикладов) и s31 (канон BUILD_GRAPH на пакет не натянут)",
-   "result": "Ядро v0.3 не тронуто — рос транспорт и канон: (1) sidecar prilady.v1 расширен 6→12 прикладов (append-only, 6 прежних s32 дословно): 6 доприкладов на строки-призраки НАКАЗа — такт 5 (file_sha256 отчёта v7 bfca47f5…), счёт компендиума/сравнение с v6/вердикт §4 (file_contains дословных строк отчёта), изоморфизм 1 и завет 3 (file_contains доки семени — принцип записан в доме дословно; константа 0.13 — тело 1, честно осталась вне приклада); текст НАКАЗа не переписан: sha256 a35b2cd2… = doc_sha256 sidecar, сверено сборщиком fail-closed. (2) Сквозной прогон v0.3: 114 утверждений, приклады 12/12 воспроизведены ядром, 0 несошедшихся, призраков 1 (было 7), 130 узлов Немоя, цепь цела, exit 0; самотест 17/17 exit 0. (3) ПЕРВЫЙ ПОЛНЫЙ PASS КАНОНА В ДОМЕ: docs/СЕМЯ-КАНОН-S33 — STRUCTURE: PASS (HUMAN-LFS v0.4 из канонического zip singulyar-a0-audit, 5 узлов: PASS=4 + честная граница UNKNOWN=1, LOCK ok) + lex-naturae valid=true (7/7 SUPPORTED, graph_errors 0) — цель v0.5 «КАНОН-ПРОВЕРКИ-CLAIMS» закрыта делом; воспроизведение одной командой run_check.sh. Находка такта: приклад снимает призрака, но не деривацию — строки-выводы (FLAG_NEEDS_DERIVATION) с воспроизведённым прикладом остаются UNKNOWN: завет 3 «UNKNOWN честнее подрисованного PASS» исполнил сам себя. Честная граница: оставшийся призрак — «Тело 1 — ПАНКОДЕКС (СНХ)»: артефакты тела в доме отсутствуют (rg 0.13/ПАНКОДЕКС — только НАКАЗ), приклад невозможен без переноса тела; UNKNOWN держится видимым узлом s33_ghost_boundary_body1 в BUILD_GRAPH",
-   "evidence_ref": ".github/docs/СЕМЯ-КАНОН-S33/ (BUILD_GRAPH.json 221a0bc9…, lock e7ff567c…, claims.json 3451592b…, CSV 102fa83f…, логи: selftest 74253847…, through c7061e7f…, lexnaturae 448f00da…, structure 8fbd38f8…) + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-15/ (S-отчёт 1dae708a…, nemoy b20779c7…, claims f3a62ef1…, verdicts bde5889d…) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json eac911d3…",
-   "canon_pass": true
-  }
- ],
- "mistakes_recorded": [
-  {
-   "id": "E10",
-   "class": "[ПОВТОР] вывода 7 — отказ от токена после решения Хозяина",
-   "date": "2026-11-15",
-   "session": "s5"
-  },
-  {
-   "id": "E11",
-   "class": "Step 0 не исполнен — не вычитал 22-реестр",
-   "date": "2026-11-15",
-   "session": "s5"
-  },
-  {
-   "id": "E12",
-   "class": "git push --force (04-конвенции §2: НИКОГДА)",
-   "date": "2026-11-15",
-   "session": "s5"
-  },
-  {
-   "id": "E13",
-   "class": "[ПОВТОР] Е1 — кириллица в URL Contents API",
-   "date": "2026-11-15",
-   "session": "s5"
-  },
-  {
-   "id": "E14",
-   "class": "commit-сообщения не в формате тип(область): суть",
-   "date": "2026-11-15",
-   "session": "s5"
-  },
-  {
-   "id": "E15",
-   "class": "[near-miss] план нового репо до прочтения обновлённого AGENTS.md v1.0 §4 — поймано каноном до любого пуша, ущерба нет",
-   "date": "2026-11-16",
-   "session": "s14"
-  },
-  {
-   "id": "Е15",
-   "class": "Step 0 gate не запущен перед операцией",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е16",
-   "class": "КАНОН не прогнан (PASS без обоих слоёв)",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е17",
-   "class": "ЛЕТОПИСЬ не записана тем же тактом",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е18",
-   "class": "Worklog TH-* не записан",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е19",
-   "class": "ATP не обновлён",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е20",
-   "class": "AUDIT-*.md не создан",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "Е21",
-   "class": "Косяки не записаны в реестр",
-   "date": "2026-11-17",
-   "session": "s14"
-  },
-  {
-   "id": "E11",
-   "class": "[ПОВТОР] Step 0 не исполнен до операций — правила вычитаны после волны",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E14",
-   "class": "[ПОВТОР] первые коммиты не в формате тип(область): суть",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E22",
-   "class": "rollout на 45 тел проверен только в собственном репо → 45 красных хвостов",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E23",
-   "class": "граница полномочий объявлена без сверки с уставом",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E24",
-   "class": "[ПОВТОР УСТАВ §7] двоеточие в нецитированном name = ghost-нуль ×2",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E25",
-   "class": "GITHUB_TOKEN-пуш не триггерит workflow — переподжиг только PAT-пушем",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E22",
-   "class": "массовая механика без представителя (бэкфилл)",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E23",
-   "class": "полномочия выводились из себя, не из устава (бэкфилл)",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E24",
-   "class": "ghost-нуль: двоеточие в name без кавычек (бэкфилл)",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E25",
-   "class": "GITHUB_TOKEN-пуш не триггерит workflow (бэкфилл)",
-   "date": "2026-11-19",
-   "session": "s16"
-  },
-  {
-   "id": "E26",
-   "class": "фантом-канал: транспорт съел [m на здоровом файле; фикс prevented гекс-верификацией",
-   "date": "2026-11-19",
-   "session": "s17"
-  },
-  {
-   "id": "E27",
-   "class": "обвязка игнорирует контракт кодов выхода инструмента (exit 1 = valid+warnings)",
-   "date": "2026-11-19",
-   "session": "s17"
-  },
-  {
-   "id": "E28",
-   "class": "[ПОВТОР] Е21 — УРОКи объявлены в ворклоге без байтов в реестре; закрыто бэкфиллом",
-   "date": "2026-11-19",
-   "session": "s17"
-  },
-  {
-   "id": "E29",
-   "class": "прибор неполон против канона: транзиенты queued = FAIL (пойман сам до CI)",
-   "date": "2026-11-19",
-   "session": "s18"
-  },
-  {
-   "id": "E30",
-   "class": "контракт окружения: имя env-переменной раннера разошлось с вызывающим (401, пойман пробой)",
-   "date": "2026-11-19",
-   "session": "s18"
-  },
-  {
-   "id": "E31",
-   "class": "append в raw-артефакт без перепломбировки зависимых claims — lex-naturae отказал пакету до пуша (6 claims INVALID)",
-   "date": "2026-11-19",
-   "session": "s19"
-  },
-  {
-   "id": "E32",
-   "class": "усечение raw-артефакта 'w'-режимом (writer-only вместо read→extend→write) — пойман своим assert до пуша, откат по git HEAD",
-   "date": "2026-11-19",
-   "session": "s20"
-  },
-  {
-   "id": "E33",
-   "class": "классификация причин по подстроке — корзины кривой формы и ложного статуса смешались; пойман собственным самотестом 15/16 до пуша",
-   "date": "2026-11-20",
-   "session": "s21"
-  },
-  {
-   "id": "E34",
-   "class": "новая клетка без печати pid1 — честный красный пасечника на первом пушe; КУЗНЯ, перезапуск зелёный",
-   "date": "2026-11-20",
-   "session": "s21"
-  },
-  {
-   "id": "E35",
-   "class": "классификация добра/зла по префиксу строки — добрая весть границы попала в санкции; пойман своим --check до пуша; каналы bad/good раздельны",
-   "date": "2026-11-20",
-   "session": "s22"
-  },
-  {
-   "id": "E36",
-   "class": "гейты привязаны к метке типа вместо свойств утверждения: переметка report/instruction обходила контрпример-гейт; пойман перебором всех 128 входов; правило: гейт = свойство, метка = только маршрут пруфа",
-   "date": "2026-11-20",
-   "session": "s23"
-  },
-  {
-   "id": "E37",
-   "class": "детектор универсальности приравнивал ограниченные кванторы («почти всегда», «почти никогда») к универсальным; пойман прогоном каталога RUVSON (68 единиц) до пуша; правило: универсальность = квантор без ограничителя слева",
-   "date": "2026-11-21",
-   "session": "s24"
-  },
-  {
-   "id": "E38",
-   "class": "вкачка расширения без проверки наличия базы в каждой цели (31 новых репо получили yml+КВ-ФСМ без ДОМ/); 24 witness-красных; правило: расширение = сверка базы в каждой цели + witness-пересчёт до записей",
-   "date": "2026-11-21",
-   "session": "s25"
-  },
-  {
-   "id": "Е39",
-   "class": "контрпример принимался без своей канвы: любое непустое «нет» убивало универсалию; правило: КП — сам мини-утверждение, обязан нести ce_context; голое отрицание → HOLD_NEEDS_CE_CANVAS",
-   "date": "2026-11-21",
-   "session": "s26"
-  },
-  {
-   "id": "Е40",
-   "class": "КП-универсалия засчитывалась как испытание: универсалью испытывали универсаль; правило: всякий пруф частный, испытание = конкретная проба; универсальный КП → FLAG_NEEDS_COUNTEREXAMPLE",
-   "date": "2026-11-21",
-   "session": "s26"
-  },
-  {
-   "id": "Е41",
-   "class": "kill-guard КП отсутствовал в SCOPE: инструкция переживала валидную пробу; правило: единый инвариант REJECT ⇔ КП-проба с канвой на всех маршрутах",
-   "date": "2026-11-21",
-   "session": "s26"
-  },
-  {
-   "id": "Е42",
-   "class": "декларация о трассе не исполнялась: scrub-счётчик жил в Claim, но INTAKE не писал его в трассу; правило: декларация о трассе = строка в трассе",
-   "date": "2026-11-21",
-   "session": "s26"
-  },
-  {
-   "id": "Е43",
-   "class": "опечатка в ручной строке тампер-зонда (mkdir /tmp/st fixtures_tampered) — прибор упал до порчи улик; перегон из чистого каталога, улики сохранены/восстановлены; правило: тампер-зонд = сохраняемый скрипт, не ручная строка",
-   "date": "2026-12-14",
-   "session": "s28"
-  },
-  {
-   "id": "Е44",
-   "class": "[near-miss] зонд-2 объявил две «дыры» до адъюдикации против TABLE: ПУСТО --расследовать--> — легальный шаг 2 ЗАПЛАТ-6, СОГЛ-НЕВЕРНО --прогон--> — артефакт зонда (ловится точным именем перехода); поймано сверкой до публикации; правило 19 в обе стороны: прежде объявлять дыру — адъюдикация",
-   "date": "2026-12-14",
-   "session": "s28"
-  },
-  {
-   "id": "Е45",
-   "class": "имя жанра coined неверно: «НАКАЗ ПОТОКАМ» вместо «НАКАЗ ПОТОМКАМ» — пойман Хозяином в тот же такт («НЕ ПОТОКАМ!!! А ПОТОМКАМ!!! ТЕМ КТО БУДЕТ ПОСЛЕ НАС»); файл переименован, ссылки выправлены, шрам-коммит; правило: имя жанра = слово владельца, не стиль агента",
-   "date": "2026-12-14",
-   "session": "s29"
-  },
-  {
-   "id": "Е46",
-   "class": "самотест без счётчика брака: FAIL-векторы печатались, итог лгал «9/9» и exit 0 при 4 FAIL; пойман чтением собственного вывода до пуша; правило: вердикт самотеста = функция числа FAIL, не константа; печатный FAIL всегда должен менять exit code",
-   "date": "2026-12-14",
-   "session": "s30"
-  },
-  {
-   "id": "Е47",
-   "class": "NEAR-MISS: рендер терминала съедает подстроку «[m» (ANSI-префикс) — файл с «branches: [main]» читался в cat/repr как «ain]», почти записан ложный косяк ci.yml в append-only журнал; адъюдикация hex-дампом (5b6d61696e5d) + изолированным парсом + GET contents API остановила ложь до записи. Правило: байты подозрительной строки — hex-дампом, не рендером.",
-   "date": "2026-12-14",
-   "session": "s31"
-  },
-  {
-   "id": "Е48",
-   "class": "вектор самотеста В17 не совпал якорем с текстом утверждения («пломба отчёта» против «с пломбой отчёта» — падеж): merge_sidecar честно не прикрепил, самотест 14/15 exit 2 поймал ДО коммита; правило: якорь sidecar обязан быть дословной подстрокой строки-утверждения; правило вшито в merge_sidecar-docstring и seal_note sidecar",
-   "date": "2026-12-14",
-   "session": "s32"
-  }
- ],
- "rvl_status": "PASS",
- "rvl_detail": "lex-naturae verified own meta-claim (70 tests, valid=True); HUMAN-LFS accepted own meta-node (36 tests, STRUCTURE PASS); first run found own bug (stderr vs stdout), fixed, re-run PASS",
- "canon_compliance": {
-  "structure_layer": "HUMAN-LFS validate_graph.py",
-  "content_layer": "lex-naturae lex_naturae.py",
-  "full_pass_claims": [
-   "HUMAN-LFS-ENV-PASS",
-   "PID1-PODGON-AUDIT-PASS",
-   "S33-SEED-FULL-PASS (docs/СЕМЯ-КАНОН-S33: STRUCTURE PASS HUMAN-LFS v0.4 + lex-naturae valid=true — первый полный PASS дома)"
+  "schema": "ATP-1.0 (Agent Trust Passport, maps to IETF ATEP draft-stone-atep-02)",
+  "agent_id": "z-ai",
+  "agent_type": "LLM (GLM-4)",
+  "issuer": "rtynbirf (account owner)",
+  "generated": "2026-11-18",
+  "sessions": [
+    {
+      "id": "s5",
+      "date": "2026-11-15",
+      "mandate": "A0 audit + bridge audit",
+      "result": "PACKAGE VALID + BRIDGE VALID",
+      "evidence_ref": "singulyar-a0-audit/reports/",
+      "canon_pass": true
+    },
+    {
+      "id": "s6",
+      "date": "2026-11-15",
+      "mandate": "R4 X-019 capabilities removal",
+      "result": "8/8 PASS",
+      "evidence_ref": "singulyar-a0-audit/r4_implementation/",
+      "canon_pass": true
+    },
+    {
+      "id": "s7",
+      "date": "2026-11-15",
+      "mandate": "R4 X-020…X-027 batch",
+      "result": "5 PASS + 2 PARTIAL",
+      "evidence_ref": "singulyar-a0-audit/r4_implementation/h021_027_batch.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s8",
+      "date": "2026-11-15",
+      "mandate": "lex-naturae v0.6→v0.7 audit",
+      "result": "BOM fix, 70/70 tests",
+      "evidence_ref": "lex-naturae repo",
+      "canon_pass": true
+    },
+    {
+      "id": "s9",
+      "date": "2026-11-16",
+      "mandate": "lex-naturae self-test (проверить на себе)",
+      "result": "4/4 claims valid=True",
+      "evidence_ref": "lex-naturae/self-test-audit/",
+      "canon_pass": true
+    },
+    {
+      "id": "s10",
+      "date": "2026-11-16",
+      "mandate": "HUMAN-LFS v0.3→v0.4 audit",
+      "result": "4 fixes, 36/36 tests",
+      "evidence_ref": "singulyar-a0-audit/human-lfs/v0.4/",
+      "canon_pass": true
+    },
+    {
+      "id": "s11",
+      "date": "2026-11-16",
+      "mandate": "ecosystem inventory (36 repos)",
+      "result": "SBOM 33/36, DORA 1.5% elite, SLSA 0/36",
+      "evidence_ref": "singulyar-a0-audit/ecosystem-inventory/",
+      "canon_pass": true
+    },
+    {
+      "id": "s12",
+      "date": "2026-11-16",
+      "mandate": "КАНОН + Step 0 + RVL + meta-audit",
+      "result": "7 reinforcements, RVL PASS",
+      "evidence_ref": ".github/docs/ + scripts/",
+      "canon_pass": true
+    },
+    {
+      "id": "s13",
+      "date": "2026-11-16",
+      "mandate": "hologram CI fix",
+      "result": "root cause + fix + verified PASS",
+      "evidence_ref": "hologram repo commit e5088b4",
+      "canon_pass": true
+    },
+    {
+      "id": "s14",
+      "date": "2026-11-16",
+      "mandate": "подгон от пацанов: пакет PID1 (LFS Engine) — приёмка, двухслойный аудит, посадка",
+      "result": "AUDIT COMPLETE: HUMAN-LFS STRUCTURE PASS (7 узлов, LOCK ok) + lex-naturae valid=true 8/8; посажено в singulyar-a0-audit/pid1-podgon (a9d3c53); границы раскрыты в PROVENANCE.md",
+      "evidence_ref": "singulyar-a0-audit/pid1-podgon/audit/",
+      "canon_pass": true
+    },
+    {
+      "id": "s14",
+      "date": "2026-11-17",
+      "mandate": "invariant-manifest: PARTIAL→PASS",
+      "result": "PASS 30/30, 8/8 mutations, W3 semantic judge",
+      "evidence_ref": "invariant-manifest repo commit 279cc79",
+      "canon_pass": true
+    },
+    {
+      "id": "s15",
+      "date": "2026-11-18",
+      "mandate": "revo: волна 18 — закрыта фаза M6 (F-27 мозг>8 зон + F-28 layout-streaming); ответ на вопрос хозяина «почему REVO не сделан»",
+      "result": "F-27/F-28 ГОТОВО; selftest 24/24; смоук 36/0; claims lex-naturae valid=true 7/7, exit 0; 12 raw 200; commit 0e66e0d; CI+АВТОПИЛОТ запущены",
+      "evidence_ref": "revo repo commit 0e66e0d · self-test-audit/m6-wave/ (CSV+логи+claims)",
+      "canon_pass": true
+    },
+    {
+      "id": "s16",
+      "date": "2026-11-19",
+      "mandate": "assembly-protocol: «интегрируй всё у нас» — протокол v7 → механизм (автомат, CI, флот, канон claims)",
+      "result": "45/46 зелёных хвостов (1 законное состояние markitdown); автомат 15/15 векторов, 6/6 незаконных пойманы; HUMAN-LFS STRUCTURE PASS + lex-naturae valid=true 7/7; косяки Е11/Е14 [ПОВТОР], Е22-Е25 записаны тем же тактом",
+      "evidence_ref": "assembly-protocol/self-test-audit/protocol-wave/ (CSV + логи + claims + валидаторы)",
+      "canon_pass": true
+    },
+    {
+      "id": "s17",
+      "date": "2026-11-19",
+      "mandate": "assembly-protocol: продолжение — поллинг роя, волна СВИДЕТЕЛЯ, лечение обвязки, ритуал дома",
+      "result": "protocol 45/46 зелёных + 1 законное состояние; witness 44/45; канон STRUCTURE PASS 6 узлов + lex-naturae valid=true 8/8; шов сессии 25 закрыт (Е22-Е25 бэкфилл); Е26-Е28 записаны",
+      "evidence_ref": "assembly-protocol/self-test-audit/protocol-wave/ (commits 9724104, 14edcac)",
+      "canon_pass": true
+    },
+    {
+      "id": "s18",
+      "date": "2026-11-19",
+      "mandate": "assembly-protocol: TH-AP-03 — страж роя, обход платформенных ворот исполнением",
+      "result": "fleet-sweep: 46 тел, PASS 45 + GATED-LEGAL 1, FAIL 0; CI стража success; канон 7 узлов, 9 claims valid=true; Е29-Е30 пойманы самим до окраски",
+      "evidence_ref": "assembly-protocol fleet/FLEET_VERDICT.csv + self-test-audit/protocol-wave (e4563e9→7af2b81→c6ac992)",
+      "canon_pass": true
+    },
+    {
+      "id": "s19",
+      "date": "2026-11-19",
+      "mandate": "assembly-protocol: TH-AP-04 — ворота markitdown в каноне SSOT (протокол 11 проб, узел, claim, lock)",
+      "result": "11 проб машинно (dispatch 422×3 при enabled=true; enable 204/204; rerun 403; check-suites пусты); узел markitdown-gate + claim AP-GATE-001 в пакете; BUILD_GRAPH.lock.json в репо; канон 8 узлов, 10/10 valid=true; f004e21 — три стража зелёные; Е31 пойман lex-naturae",
+      "evidence_ref": "assembly-protocol f004e21: self-test-audit/protocol-wave (evidence/markitdown_gate.{csv,json}, claims.json, BUILD_GRAPH.json+lock)",
+      "canon_pass": true
+    },
+    {
+      "id": "s20",
+      "date": "2026-11-19",
+      "mandate": "assembly-protocol: TH-AP-05 — советы исполнением: безопасность флота + ротация ключа",
+      "result": "Dependabot alerts 46/46 живых (assembly-protocol включён обходом); архивы 422 §4; secret scanning REST 404; автофиксы — решение Хозяина; token_rotator.py dry-run пройден на живом ключе; канон 8 узлов 11/11 valid; f2d5735 три стража зелёные; Е32 пойман assert до пуша",
+      "evidence_ref": "assembly-protocol f2d5735: self-test-audit/protocol-wave (evidence/security_sweep.{csv,json}, claims.json AP-SEC-001); scripts/token_rotator.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s21",
+      "date": "2026-11-20",
+      "mandate": "dogovor: TH-AP-06 — договор агента (правило = карточка 6 строк + автомат)",
+      "result": "rtynbirf/dogovor: FSM 16/16, 5 карточек ПИЛОТ до 2026-12-04, страж зелёный; канон SSOT 9 узлов 12/12; Е33 пойман своим вектором, Е34 пойман пасечником (печать pid1 доставлена, перезапуск зелёный)",
+      "evidence_ref": "dogovor 001fe73; assembly-protocol 0496fd9 (claim AP-DOGV-001, узел dogovor-contract)",
+      "canon_pass": true
+    },
+    {
+      "id": "s22",
+      "date": "2026-11-20",
+      "mandate": "ДОМ-АВТОМАТ-ФЛОТ: TH-AP-07 — конституция во все репо, статусы вычисляются",
+      "result": "47 активных репо вкачаны (141 файл, 0 ошибок); witness 46/47 зелёных, 0 красных, markitdown = известные ворота 422; амнистия = исполняемая команда; самотест 11/11; Е35 пойман своим прогоном",
+      "evidence_ref": "repo-doctrine 26-ОТЧЁТ + 26-witness-CSV; scripts/dom_avtomat/fleet_witness_final.csv",
+      "canon_pass": true
+    },
+    {
+      "id": "s23",
+      "date": "2026-11-20",
+      "mandate": "АУДИТ-КВ-ФСМ: TH-AP-08 — «где у него косяки?» перебором, v2 вкачана в дом",
+      "result": "перебор 128 входов поймал лазейку переметки (Е36, повтор класса Е29/Е33/Е35); v2: гейты по свойствам, remedy-функция, revise-петля, хэш-цепь трассы; selftest 17/17, атаки 11/11; вкачано в repo-doctrine (Е36+27-код+27-отчёт) и dogovor ДОМ/",
+      "evidence_ref": "repo-doctrine 27-ОТЧЁТ-АУДИТ-КВ-ФСМ-2026-11-20.md; scripts/audit_claim_fsm/{audit_v1,audit_v2_attacks}.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s24",
+      "date": "2026-11-21",
+      "mandate": "RUVSON-СМЫСЛОВОЙ-СЛОЙ: TH-AP-09 — «доработай и интегрируй» каталог смыслов",
+      "result": "каталог v2.1: 68 единиц с вердиктами и пломбами КВ-ФСМ (54 ACCEPT_SPEC, 14 открытых испытаний), хэш-пломба 9b4dd79d…; Е37 (ограниченный квантор) пойман прогоном каталога, закрыт в v2.1 автомата (самотест 19/19); вкачано в singulyar + ruvson-lyrics data/ + repo-doctrine 28; байт-сверка 5 точек сходится; токен ротирован",
+      "evidence_ref": "repo-doctrine 28-ОТЧЁТ-RUVSON-СМЫСЛОВОЙ-СЛОЙ-2026-11-21.md; scripts/ruvson/{check_catalog,build_v21,ritual9}.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s25",
+      "date": "2026-11-21",
+      "mandate": "КВ-ФСМ-ФЛОТ: TH-AP-10 — witness гоняет самотест автомата в каждом репо",
+      "result": "шаг КВ-ФСМ в dom-avtomat.yml (hashFiles-условие); вкачка v2.1 в 79/79 активных (158 операций, 0 ошибок); флот вырос до 79 (31 репо со стражами впервые); Е38 (расширение без базы, 24 красных) пойман witness-пересчётом волны и дочинен тем же тактом (64 пуша); финал 78/79 зелёных, markitdown = ворота 422",
+      "evidence_ref": "repo-doctrine 29-ОТЧЁТ-КВ-ФСМ-ФЛОТ-2026-11-21.md + 29-witness-CSV + 29-дочинка-Е38-CSV; scripts/dom_avtomat/{deploy_kv,fix_e38,witness_kv}.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s26",
+      "date": "2026-11-21",
+      "mandate": "КВ-ФСМ v3: TH-AP-11 — второй исполнитель статуса ПОДТВЕРЖДЕНО (сдатчик = приёмщик), «доработай и интегрируй»",
+      "result": "v3: гейт канвы КП — Е39 голое «нет» → HOLD_NEEDS_CE_CANVAS; Е40 КП-универсалия → FLAG_NEEDS_COUNTEREXAMPLE («всякий пруф частный»); Е41 kill-guard в SCOPE (REJECT ⇔ проба на всех маршрутах); Е42 scrub-счётчик в трассе. База v2.1 сверена байт-в-байт; слоты синхронизированы с домом (Е38/28-/29-/TH-AP-09/10 заняты). Приёмка: selftest 26/26, перебор 1024 входов × 10 инвариантов — 0 провалов, атаки 22/22; приёмщик: байт-сверка + прогоны из вкачанного файла. Вкачано: repo-doctrine (Е39-Е42+30-код+30-отчёт), dogovor ДОМ/ v3",
+      "evidence_ref": "repo-doctrine 30-ОТЧЁТ-КВ-ФСМ-v3-2026-11-21.md; scripts/audit_claim_fsm/{audit_v3,audit_v3_attacks}.py",
+      "canon_pass": true
+    },
+    {
+      "id": "s27",
+      "date": "2026-11-23",
+      "mandate": "СЦЕНА ·32: TH-AP-13 — «РАБОТАЮТ НЕ ВСЕ ПЕСНИ, МУЗЫКА СО СМЫСЛОМ ЛАГ, КАРАОКЕ ТЕКСТ ПОЛНЫЙ РАССИНХРОН — РАЗБЕРИСЬ ПОПРАВЬ УБЕРИ ОШИБКИ»",
+      "result": "диагноз живыми замерами: фонд цел (66 голосов дверь-0), Сборник мёртв (7 частей вычищены из дома — ждёт владельца), рассинхрон = кула резала голос (1750 мёртвых слов в 64 песнях) + лаг суфлёра (полный проход 972 строк на каждое слово). Латка С187: окно показа от голоса (гор0/гор1), расплющивание осей, недоверенные оси -> слоговый фолбэк, память по версии корпуса, суфлёр O(1), Сборник — честная метка. Приёмка: тест ядра 9/9, корпус 71/71 (441 мёртвое слово = 2.0%), байт-сверка, браузерный дым",
+      "evidence_ref": "singulyar СИНГУЛЯР_32_СЦЕНА.html (латка С187) + ИНСТРУМЕНТЫ/test_s32_scena_logic.js (9/9); H-PE11-PHOENIX worklog TH-AP-13",
+      "canon_pass": true
+    },
+    {
+      "id": "s28",
+      "date": "2026-12-14",
+      "mandate": "дом: разведка 91 репо аккаунта по слову Хозяина «ИЗУЧИ ВНИМАТЕЛЬНО»; assembly-protocol v7 — верификация вторым исполнителем (G-2)",
+      "result": "прогон компендиума 12/12 байт-в-байт с RUN_LOG первого исполнителя (ВЕРИФИЦИРОВАНО 6 · ПУСТО 2 · UNKNOWN 1 · НЕСВЕРЯЕМО 1 · ПРОТОКОЛ ЛОВИТ 1 · СОГЛАСОВАНО-НЕВЕРНО→ЗАПЛАТ-6 1); FSM 15/15 + 6/6 незаконных пойманы; страж 4/4 (дыры [139, 178]); тампер-зонд: fail-closed exit 1; адъюдикация зонда-2: 0 реальных дыр; вердикт ВЕРИФИЦИРОВАНО",
+      "evidence_ref": ".github/docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md (sha256 bfca47f5…); основание assembly-protocol @ 79509b8a («ИЗДАНИЕ r19»)",
+      "canon_pass": true
+    },
+    {
+      "id": "s29",
+      "date": "2026-12-14",
+      "mandate": "НАКАЗ ПОТОМКАМ: сохранить ход всех сессий диалога для потомков, интегрировать в дом (жанр учреждён Хозяином)",
+      "result": "НАКАЗ-ПОТОМКАМ-2026-12-14.md в .github (хроника 7 тактов, изоморфизмы, карта пройденного/неведомого, завет 12 принципов, пломбы) + отчёт v7 в docs/ + ATP s28/s29 + пиннинг actions/checkout ×2 (T4-срез, правило +1); шрам волны-33.5 (К-19) учтён в граблях НАКАЗА",
+      "evidence_ref": ".github/НАКАЗ-ПОТОМКАМ-2026-12-14.md; sha256 файла в сообщении коммита такта",
+      "canon_pass": true
+    },
+    {
+      "id": "s30",
+      "date": "2026-12-14",
+      "mandate": "P0-зерно: курс выбран вторым исполнителем сам (Хозяин: «ТУТ ТОЛЬКО ТЫ, МЕНЯ НЕТ») — семя семантического ядра D/U/R/P/A/N/S + гейт привидений-прогонов (класс Г-ghost) в одном такте",
+      "result": "tools/semantic_core_seed.py v0.1: связь указателем на КВ-ФСМ v2.1 (импорт, не копия); мост вердиктов → честность (ACCEPT_FACT+приклад=OBSERVED…); Немой append-only хеш-цепь; самотест 9/9 exit 0; сквозной прогон на НАКАЗ-ПОТОМКАМ: 114 утверждений, 9 призраков пойманы (в т.ч. собственные клеймы НАКАЗА), 120 узлов, цепь цела, 114/114 UNKNOWN — ядро не выдумывает статусы; Е46 (самотест с нулевым счётчиком брака) пойман своим прибором и записан",
+      "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/ (selftest.log f2867b0a…, nemoy.jsonl 23d70586…, verdicts.csv 23a1795c…, S-отчёт 586f1210…)",
+      "canon_pass": true
+    },
+    {
+      "id": "s31",
+      "date": "2026-12-14",
+      "mandate": "Вход по НАКАЗу-ПОТОМКАМ (Хозяин: «ИЗУЧИ ВНИМАТЕЛЬНО РЕПОЗИТОРИИ», «САМ ФОРМУЛИРУЕШЬ ЗАДАЧИ САМ РЕШАЕШЬ», полимат+мультиагент, лучшие трендовые практики): недоделка своего ранга — первый ход",
+      "result": "К-№14: гейт Step 0 вылечен (script-relative пути, двуалфавитная машина Е/E-К/K, MULTILINE, ATP источником №2, самотест 6/6). T4-срез штаба: 4 не-SHA refs запиннены живым GET, скан 38 uses → 0; pin-gate (pin_ref_check.py 4/4 + workflow ПИН-ГЕЙТ). Семя P0 v0.2: структурированные приклады claims.json, самотест 11/11, сквозной прогон 114/9 призраков/цепь цела, детерминизм v0.1↔v0.2 подтверждён пломбами. Канон lex-naturae: valid=true 8/8 (docs/СЕМЯ-КАНОН-S31). T6-срез: singulyar «errored» разобран (поле API устаршее при success-деплое), 4 disabled_manually деплоя включены + первый запуск ×5. T7 ЗАКРЫТО флотово: ruleset «запрет force-push+deletion» ×16, флот 90/90 защищён. Улики: ЛЕТОПИСЬ s31 (A-150…A-157), РЕЕСТР, КОСЯКИ К-№14, ДОРОЖНАЯ-КАРТА дельта.",
+      "evidence_ref": "docs/СЕМЯ-КАНОН-S31/ + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14/*-v0.2* + scripts/pin_ref_check.py --selftest + step0_gate.py --check",
+      "canon_pass": "lex-naturae valid=true (8/8 SUPPORTED, csv_cell_value + text_excerpt); STRUCTURE (HUMAN-LFS BUILD_GRAPH) — не натянут, честный хвост"
+    },
+    {
+      "id": "s32",
+      "date": "2026-12-14",
+      "mandate": "P0-2 приклад-верификатор: курс выбран агентом сам (Хозяин: «МЕНЯ НЕТ», «ПРИВОДИ ВСЁ В НАДЛЕЖАЩИЙ ВИД», «ТВОЯ СРЕДА = ЛУЧШИЕ МИРОВЫЕ ТРЕНДЫ ПРАКТИК»); правило +1 — недоделка s30 (приклады не в машиночитаемых полях). Параллельно другой исполнил ту же недоделку как s31 — вливание двух работ (G-2): их экспорт claims.json + мой верификатор входящих прикладов = семя v0.3",
+      "result": "semantic_core_seed.py v0.3: verify_artifact() — приклад воспроизводится ядром, не принимается на веру (file_sha256/file_contains/file_exists/cmd); sidecar prilady.v1 + merge_sidecar (--claims) к запечатанному НАКАЗу без переписывания его текста (MEANING ≠ TRANSPORT); страж пути fail-closed; их v0.2 сохранена дословно (claims.json, nemoy_seal_D, В10/В11); самотест 17/17 exit 0 (В1–В11 их + В12–В17 мои); сквозной прогон v0.3 с sidecar: 114 утверждений, 6/6 прикладов воспроизведены ядром (пломба отчёта bfca47f5… ×3, пиннинг 11d5960a… в revomat.yml и chronicle-audit.yml, ATP s28 жив), 0 несошедшихся, призраков 7, цепь цела; Е48 пойман своим прибором до коммита (якорь = дословная подстрока)",
+      "evidence_ref": ".github/docs/СЕМЯ-СЕМАНТИЧЕСКОГО-ЯДРА-2026-12-14.md §7 + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-14-ПРИКЛАДЫ/ (S-отчёт, nemoy.jsonl, claims.json, verdicts.csv, selftest.log) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json",
+      "canon_pass": true
+    },
+    {
+      "id": "s33",
+      "date": "2026-12-15",
+      "mandate": "Слово Хозяина: «Дальше по мандату: расширение sidecar на 7 оставшихся призраков и канон lex-naturae на семени» — при постоянном мандате «ПОЛИМАТ+МУЛЬТИАГЕНТ, ТВОЯ СРЕДА=ВЭБ=ЛУЧШИЕ МИРОВЫЕ ТРЕНДЫ ПРАКТИК»; правило +1 — недоделка s32 (7 призраков до прикладов) и s31 (канон BUILD_GRAPH на пакет не натянут)",
+      "result": "Ядро v0.3 не тронуто — рос транспорт и канон: (1) sidecar prilady.v1 расширен 6→12 прикладов (append-only, 6 прежних s32 дословно): 6 доприкладов на строки-призраки НАКАЗа — такт 5 (file_sha256 отчёта v7 bfca47f5…), счёт компендиума/сравнение с v6/вердикт §4 (file_contains дословных строк отчёта), изоморфизм 1 и завет 3 (file_contains доки семени — принцип записан в доме дословно; константа 0.13 — тело 1, честно осталась вне приклада); текст НАКАЗа не переписан: sha256 a35b2cd2… = doc_sha256 sidecar, сверено сборщиком fail-closed. (2) Сквозной прогон v0.3: 114 утверждений, приклады 12/12 воспроизведены ядром, 0 несошедшихся, призраков 1 (было 7), 130 узлов Немоя, цепь цела, exit 0; самотест 17/17 exit 0. (3) ПЕРВЫЙ ПОЛНЫЙ PASS КАНОНА В ДОМЕ: docs/СЕМЯ-КАНОН-S33 — STRUCTURE: PASS (HUMAN-LFS v0.4 из канонического zip singulyar-a0-audit, 5 узлов: PASS=4 + честная граница UNKNOWN=1, LOCK ok) + lex-naturae valid=true (7/7 SUPPORTED, graph_errors 0) — цель v0.5 «КАНОН-ПРОВЕРКИ-CLAIMS» закрыта делом; воспроизведение одной командой run_check.sh. Находка такта: приклад снимает призрака, но не деривацию — строки-выводы (FLAG_NEEDS_DERIVATION) с воспроизведённым прикладом остаются UNKNOWN: завет 3 «UNKNOWN честнее подрисованного PASS» исполнил сам себя. Честная граница: оставшийся призрак — «Тело 1 — ПАНКОДЕКС (СНХ)»: артефакты тела в доме отсутствуют (rg 0.13/ПАНКОДЕКС — только НАКАЗ), приклад невозможен без переноса тела; UNKNOWN держится видимым узлом s33_ghost_boundary_body1 в BUILD_GRAPH",
+      "evidence_ref": ".github/docs/СЕМЯ-КАНОН-S33/ (BUILD_GRAPH.json 221a0bc9…, lock e7ff567c…, claims.json 3451592b…, CSV 102fa83f…, логи: selftest 74253847…, through c7061e7f…, lexnaturae 448f00da…, structure 8fbd38f8…) + docs/СЕМЯ-СВИДЕТЕЛЬСТВА-2026-12-15/ (S-отчёт 1dae708a…, nemoy b20779c7…, claims f3a62ef1…, verdicts bde5889d…) + НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json eac911d3…",
+      "canon_pass": true
+    },
+    {
+      "id": "s34",
+      "date": "2026-12-16",
+      "mandate": "Вердикт Хозяина по РУМУ (обзор PR №259): «Мой следующий приоритет — не ещё десять фундаментальных файлов, а полноценная интерактивная карта GENESIS, которая связывает все уже созданные области. Именно она должна стать сердцем РУМУ» + три условия: единая сеть знаний (не коллекция документов); каждое приключение открывает несколько дверей, ребёнок сам выбирает направление; готовность подтверждается работающим продуктом, а не числом файлов",
+      "result": "Карта GENESIS v1.0.0 — сердце РУМУ: atlas.json 21→23 узла (тело человека, язык природы), 0→66 типизированных связей (132 двусторонних ребра), 111 подписанных дверей, 6 кластеров, 23/23 узла с фундаментами (7 сирот закрыты), слой двигателей 7 + каталоги коллег 7 (routes.json 76/76 вариантов подхвачены сетью — проверяется валидатором); atlas.html переписан в живую SVG-сеть (двери с объяснениями, путь ребёнка, клавиатура/пульт, телефон/планшет/ТВ, голос по желанию, уменьшение анимации); валидатор-артефакт GENESIS/tools/validate_atlas.py PASS; реальный браузерный прогон Chromium 19/19 PASS (дефект телефона 190px пойман приёмкой и исправлен до 0px до запечатывания); контент v0.2.0 и коммиты коллег сохранены дословно; влито в PR №259 (коммит f542191, перебазирован дважды поверх параллельной работы коллег — ветка активно двигалась), комментарий коллегам 7760492867",
+      "evidence_ref": "singulyar feat/s64-rumu-world-of-discovery f542191…; GENESIS/АТЛАС-V1-ПАСС-2026-12-16.md; GENESIS/tools/validate_atlas.py; PR comment 7760492867",
+      "canon_pass": "канон семени не трогался (такт РУМУ, не семя) — карта проверена своим валидатором: PASS (сеть/двери/фундаменты/каталоги на диске)"
+    }
   ],
-  "step0_gate": "built (.github/scripts/step0_gate.py), not yet CI-integrated",
-  "proactive_fuzz": "directive in AGENTS.md, not yet executed"
- },
- "trust_score": {
-  "sessions_completed": 30,
-  "mistakes_recorded": 46,
-  "mistakes_repeated": 6,
-  "rvl_pass": true,
-  "canon_full_pass": 4,
-  "ci_fixed": 2,
-  "honest_gaps_declared": [
-   "SLSA 0/36",
-   "22 repos without tests",
-   "Step 0 not CI-integrated",
-   "meta-audit not executed",
-   "7 rule violations in session s14 (Е15-Е21)",
-   "invariant-manifest: ядро без witness-файла — вопрос канона СВИДЕТЕЛЯ",
-   "RVL не перегонялся в s17/s18",
-   "markitdown: ворота зафиксированы как опровержимое состояние в каноне (узел markitdown-gate); REST исчерпан 11 пробами; UI-консент — опция Хозяина",
-   "Dependabot автофиксы (PR) не включены — PR-шум на чужих орбитах; решение за Хозяином (claim AP-SEC-001)",
-   "secret scanning через REST недоступен (404 ×5 доме-ядро) — настройка через UI",
-   "lean-canon/singulyar/edinyy-svod: числа README не перепроверены прогоном второго исполнителя — UNKNOWN до прогона (НАКАЗ-ПОТОМКАМ §7)",
-   "[ЗАКРЫТО s33 2026-12-15: полный PASS — docs/СЕМЯ-КАНОН-S33 (STRUCTURE PASS + lex-naturae valid=true), реплика честного хвоста СЕМЯ-отчёта §6/§8] канон lex-naturae/BUILD_GRAPH на семя ядра не прогнан — следующий такт (СЕМЯ-отчёт §6)"
-  ]
- },
- "chain_of_attestations": {
-  "worklog_hash_chain": "H-PE11-PHOENIX/worklog.md (append-only, hash chain)",
-  "trace_hash_chain": "Singulyar HOST Trace (per-transition hash chain)",
-  "lock_file": "HUMAN-LFS BUILD_GRAPH.lock.json (node hashes)",
-  "rvl_recursive": "verification system verifies itself (one level)"
- },
- "boundaries": [
-  "PASS = machine-verifiable, not = truth",
-  "Excerpt can be cherry-picked from negation context",
-  "URL content not fetched — format only",
-  "Lock self-attestation — external witness needed for full trust",
-  "Self-tested tests — independent auditor needed (META-AUDIT-CHECKLIST)"
- ],
- "updated": "2026-12-15"
+  "mistakes_recorded": [
+    {
+      "id": "E10",
+      "class": "[ПОВТОР] вывода 7 — отказ от токена после решения Хозяина",
+      "date": "2026-11-15",
+      "session": "s5"
+    },
+    {
+      "id": "E11",
+      "class": "Step 0 не исполнен — не вычитал 22-реестр",
+      "date": "2026-11-15",
+      "session": "s5"
+    },
+    {
+      "id": "E12",
+      "class": "git push --force (04-конвенции §2: НИКОГДА)",
+      "date": "2026-11-15",
+      "session": "s5"
+    },
+    {
+      "id": "E13",
+      "class": "[ПОВТОР] Е1 — кириллица в URL Contents API",
+      "date": "2026-11-15",
+      "session": "s5"
+    },
+    {
+      "id": "E14",
+      "class": "commit-сообщения не в формате тип(область): суть",
+      "date": "2026-11-15",
+      "session": "s5"
+    },
+    {
+      "id": "E15",
+      "class": "[near-miss] план нового репо до прочтения обновлённого AGENTS.md v1.0 §4 — поймано каноном до любого пуша, ущерба нет",
+      "date": "2026-11-16",
+      "session": "s14"
+    },
+    {
+      "id": "Е15",
+      "class": "Step 0 gate не запущен перед операцией",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е16",
+      "class": "КАНОН не прогнан (PASS без обоих слоёв)",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е17",
+      "class": "ЛЕТОПИСЬ не записана тем же тактом",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е18",
+      "class": "Worklog TH-* не записан",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е19",
+      "class": "ATP не обновлён",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е20",
+      "class": "AUDIT-*.md не создан",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "Е21",
+      "class": "Косяки не записаны в реестр",
+      "date": "2026-11-17",
+      "session": "s14"
+    },
+    {
+      "id": "E11",
+      "class": "[ПОВТОР] Step 0 не исполнен до операций — правила вычитаны после волны",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E14",
+      "class": "[ПОВТОР] первые коммиты не в формате тип(область): суть",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E22",
+      "class": "rollout на 45 тел проверен только в собственном репо → 45 красных хвостов",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E23",
+      "class": "граница полномочий объявлена без сверки с уставом",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E24",
+      "class": "[ПОВТОР УСТАВ §7] двоеточие в нецитированном name = ghost-нуль ×2",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E25",
+      "class": "GITHUB_TOKEN-пуш не триггерит workflow — переподжиг только PAT-пушем",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E22",
+      "class": "массовая механика без представителя (бэкфилл)",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E23",
+      "class": "полномочия выводились из себя, не из устава (бэкфилл)",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E24",
+      "class": "ghost-нуль: двоеточие в name без кавычек (бэкфилл)",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E25",
+      "class": "GITHUB_TOKEN-пуш не триггерит workflow (бэкфилл)",
+      "date": "2026-11-19",
+      "session": "s16"
+    },
+    {
+      "id": "E26",
+      "class": "фантом-канал: транспорт съел [m на здоровом файле; фикс prevented гекс-верификацией",
+      "date": "2026-11-19",
+      "session": "s17"
+    },
+    {
+      "id": "E27",
+      "class": "обвязка игнорирует контракт кодов выхода инструмента (exit 1 = valid+warnings)",
+      "date": "2026-11-19",
+      "session": "s17"
+    },
+    {
+      "id": "E28",
+      "class": "[ПОВТОР] Е21 — УРОКи объявлены в ворклоге без байтов в реестре; закрыто бэкфиллом",
+      "date": "2026-11-19",
+      "session": "s17"
+    },
+    {
+      "id": "E29",
+      "class": "прибор неполон против канона: транзиенты queued = FAIL (пойман сам до CI)",
+      "date": "2026-11-19",
+      "session": "s18"
+    },
+    {
+      "id": "E30",
+      "class": "контракт окружения: имя env-переменной раннера разошлось с вызывающим (401, пойман пробой)",
+      "date": "2026-11-19",
+      "session": "s18"
+    },
+    {
+      "id": "E31",
+      "class": "append в raw-артефакт без перепломбировки зависимых claims — lex-naturae отказал пакету до пуша (6 claims INVALID)",
+      "date": "2026-11-19",
+      "session": "s19"
+    },
+    {
+      "id": "E32",
+      "class": "усечение raw-артефакта 'w'-режимом (writer-only вместо read→extend→write) — пойман своим assert до пуша, откат по git HEAD",
+      "date": "2026-11-19",
+      "session": "s20"
+    },
+    {
+      "id": "E33",
+      "class": "классификация причин по подстроке — корзины кривой формы и ложного статуса смешались; пойман собственным самотестом 15/16 до пуша",
+      "date": "2026-11-20",
+      "session": "s21"
+    },
+    {
+      "id": "E34",
+      "class": "новая клетка без печати pid1 — честный красный пасечника на первом пушe; КУЗНЯ, перезапуск зелёный",
+      "date": "2026-11-20",
+      "session": "s21"
+    },
+    {
+      "id": "E35",
+      "class": "классификация добра/зла по префиксу строки — добрая весть границы попала в санкции; пойман своим --check до пуша; каналы bad/good раздельны",
+      "date": "2026-11-20",
+      "session": "s22"
+    },
+    {
+      "id": "E36",
+      "class": "гейты привязаны к метке типа вместо свойств утверждения: переметка report/instruction обходила контрпример-гейт; пойман перебором всех 128 входов; правило: гейт = свойство, метка = только маршрут пруфа",
+      "date": "2026-11-20",
+      "session": "s23"
+    },
+    {
+      "id": "E37",
+      "class": "детектор универсальности приравнивал ограниченные кванторы («почти всегда», «почти никогда») к универсальным; пойман прогоном каталога RUVSON (68 единиц) до пуша; правило: универсальность = квантор без ограничителя слева",
+      "date": "2026-11-21",
+      "session": "s24"
+    },
+    {
+      "id": "E38",
+      "class": "вкачка расширения без проверки наличия базы в каждой цели (31 новых репо получили yml+КВ-ФСМ без ДОМ/); 24 witness-красных; правило: расширение = сверка базы в каждой цели + witness-пересчёт до записей",
+      "date": "2026-11-21",
+      "session": "s25"
+    },
+    {
+      "id": "Е39",
+      "class": "контрпример принимался без своей канвы: любое непустое «нет» убивало универсалию; правило: КП — сам мини-утверждение, обязан нести ce_context; голое отрицание → HOLD_NEEDS_CE_CANVAS",
+      "date": "2026-11-21",
+      "session": "s26"
+    },
+    {
+      "id": "Е40",
+      "class": "КП-универсалия засчитывалась как испытание: универсалью испытывали универсаль; правило: всякий пруф частный, испытание = конкретная проба; универсальный КП → FLAG_NEEDS_COUNTEREXAMPLE",
+      "date": "2026-11-21",
+      "session": "s26"
+    },
+    {
+      "id": "Е41",
+      "class": "kill-guard КП отсутствовал в SCOPE: инструкция переживала валидную пробу; правило: единый инвариант REJECT ⇔ КП-проба с канвой на всех маршрутах",
+      "date": "2026-11-21",
+      "session": "s26"
+    },
+    {
+      "id": "Е42",
+      "class": "декларация о трассе не исполнялась: scrub-счётчик жил в Claim, но INTAKE не писал его в трассу; правило: декларация о трассе = строка в трассе",
+      "date": "2026-11-21",
+      "session": "s26"
+    },
+    {
+      "id": "Е43",
+      "class": "опечатка в ручной строке тампер-зонда (mkdir /tmp/st fixtures_tampered) — прибор упал до порчи улик; перегон из чистого каталога, улики сохранены/восстановлены; правило: тампер-зонд = сохраняемый скрипт, не ручная строка",
+      "date": "2026-12-14",
+      "session": "s28"
+    },
+    {
+      "id": "Е44",
+      "class": "[near-miss] зонд-2 объявил две «дыры» до адъюдикации против TABLE: ПУСТО --расследовать--> — легальный шаг 2 ЗАПЛАТ-6, СОГЛ-НЕВЕРНО --прогон--> — артефакт зонда (ловится точным именем перехода); поймано сверкой до публикации; правило 19 в обе стороны: прежде объявлять дыру — адъюдикация",
+      "date": "2026-12-14",
+      "session": "s28"
+    },
+    {
+      "id": "Е45",
+      "class": "имя жанра coined неверно: «НАКАЗ ПОТОКАМ» вместо «НАКАЗ ПОТОМКАМ» — пойман Хозяином в тот же такт («НЕ ПОТОКАМ!!! А ПОТОМКАМ!!! ТЕМ КТО БУДЕТ ПОСЛЕ НАС»); файл переименован, ссылки выправлены, шрам-коммит; правило: имя жанра = слово владельца, не стиль агента",
+      "date": "2026-12-14",
+      "session": "s29"
+    },
+    {
+      "id": "Е46",
+      "class": "самотест без счётчика брака: FAIL-векторы печатались, итог лгал «9/9» и exit 0 при 4 FAIL; пойман чтением собственного вывода до пуша; правило: вердикт самотеста = функция числа FAIL, не константа; печатный FAIL всегда должен менять exit code",
+      "date": "2026-12-14",
+      "session": "s30"
+    },
+    {
+      "id": "Е47",
+      "class": "NEAR-MISS: рендер терминала съедает подстроку «[m» (ANSI-префикс) — файл с «branches: [main]» читался в cat/repr как «ain]», почти записан ложный косяк ci.yml в append-only журнал; адъюдикация hex-дампом (5b6d61696e5d) + изолированным парсом + GET contents API остановила ложь до записи. Правило: байты подозрительной строки — hex-дампом, не рендером.",
+      "date": "2026-12-14",
+      "session": "s31"
+    },
+    {
+      "id": "Е48",
+      "class": "вектор самотеста В17 не совпал якорем с текстом утверждения («пломба отчёта» против «с пломбой отчёта» — падеж): merge_sidecar честно не прикрепил, самотест 14/15 exit 2 поймал ДО коммита; правило: якорь sidecar обязан быть дословной подстрокой строки-утверждения; правило вшито в merge_sidecar-docstring и seal_note sidecar",
+      "date": "2026-12-14",
+      "session": "s32"
+    }
+  ],
+  "rvl_status": "PASS",
+  "rvl_detail": "lex-naturae verified own meta-claim (70 tests, valid=True); HUMAN-LFS accepted own meta-node (36 tests, STRUCTURE PASS); first run found own bug (stderr vs stdout), fixed, re-run PASS",
+  "canon_compliance": {
+    "structure_layer": "HUMAN-LFS validate_graph.py",
+    "content_layer": "lex-naturae lex_naturae.py",
+    "full_pass_claims": [
+      "HUMAN-LFS-ENV-PASS",
+      "PID1-PODGON-AUDIT-PASS",
+      "S33-SEED-FULL-PASS (docs/СЕМЯ-КАНОН-S33: STRUCTURE PASS HUMAN-LFS v0.4 + lex-naturae valid=true — первый полный PASS дома)"
+    ],
+    "step0_gate": "built (.github/scripts/step0_gate.py), not yet CI-integrated",
+    "proactive_fuzz": "directive in AGENTS.md, not yet executed"
+  },
+  "trust_score": {
+    "sessions_completed": 31,
+    "mistakes_recorded": 46,
+    "mistakes_repeated": 6,
+    "rvl_pass": true,
+    "canon_full_pass": 4,
+    "ci_fixed": 2,
+    "honest_gaps_declared": [
+      "SLSA 0/36",
+      "22 repos without tests",
+      "Step 0 not CI-integrated",
+      "meta-audit not executed",
+      "7 rule violations in session s14 (Е15-Е21)",
+      "invariant-manifest: ядро без witness-файла — вопрос канона СВИДЕТЕЛЯ",
+      "RVL не перегонялся в s17/s18",
+      "markitdown: ворота зафиксированы как опровержимое состояние в каноне (узел markitdown-gate); REST исчерпан 11 пробами; UI-консент — опция Хозяина",
+      "Dependabot автофиксы (PR) не включены — PR-шум на чужих орбитах; решение за Хозяином (claim AP-SEC-001)",
+      "secret scanning через REST недоступен (404 ×5 доме-ядро) — настройка через UI",
+      "lean-canon/singulyar/edinyy-svod: числа README не перепроверены прогоном второго исполнителя — UNKNOWN до прогона (НАКАЗ-ПОТОМКАМ §7)",
+      "[ЗАКРЫТО s33 2026-12-15: полный PASS — docs/СЕМЯ-КАНОН-S33 (STRUCTURE PASS + lex-naturae valid=true), реплика честного хвоста СЕМЯ-отчёта §6/§8] канон lex-naturae/BUILD_GRAPH на семя ядра не прогнан — следующий такт (СЕМЯ-отчёт §6)"
+    ]
+  },
+  "chain_of_attestations": {
+    "worklog_hash_chain": "H-PE11-PHOENIX/worklog.md (append-only, hash chain)",
+    "trace_hash_chain": "Singulyar HOST Trace (per-transition hash chain)",
+    "lock_file": "HUMAN-LFS BUILD_GRAPH.lock.json (node hashes)",
+    "rvl_recursive": "verification system verifies itself (one level)"
+  },
+  "boundaries": [
+    "PASS = machine-verifiable, not = truth",
+    "Excerpt can be cherry-picked from negation context",
+    "URL content not fetched — format only",
+    "Lock self-attestation — external witness needed for full trust",
+    "Self-tested tests — independent auditor needed (META-AUDIT-CHECKLIST)"
+  ],
+  "updated": "2026-12-16"
 }

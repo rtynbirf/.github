@@ -1,8 +1,6 @@
 {
- "generated": "2026-12-13T22:53:30.584801+00:00",
- "sealed": [
-  "universal-agent"
- ],
+ "generated": "2026-12-16T02:57:45.193292+00:00",
+ "sealed": [],
  "live": [
   ".github",
   "H-PE11-PHOENIX",
@@ -89,6 +87,7 @@
   "uace",
   "uace-pml",
   "uace-polymat",
+  "universal-agent",
   "voice-atlas-llm",
   "web-evolution-1991-2026",
   "windows-chronicle",

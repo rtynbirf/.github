@@ -1,16 +1,21 @@
 {
- "generated": "2026-12-13T22:53:30.584801+00:00",
- "run_id": "49175236310",
- "run_url": "https://github.com/rtynbirf/.github/actions/runs/49175236310",
+ "generated": "2026-12-16T02:57:45.193292+00:00",
+ "run_id": "49705919591",
+ "run_url": "https://github.com/rtynbirf/.github/actions/runs/49705919591",
  "mode": "schedule",
- "verdict": "🟢 КАНОН, ПЕЧАТЬ И СНИМКИ ЗДОРОВЫ",
- "alarms": [],
+ "verdict": "🚨 ДИВЕРГЕНЦИЙ: 2",
+ "alarms": [
+  "ВСКРЫТА ПЕЧАТЬ (стало live): universal-agent",
+  "account-sentinel снимок устарел: 8.3 дн (порог 8)"
+ ],
  "seal": {
-  "sealed": 1,
-  "live": 89,
-  "note": "сверено с baseline от 2026-12-12",
+  "sealed": 0,
+  "live": 90,
+  "note": "сверено с baseline от 2026-12-13",
   "diff": {
-   "unsealed": [],
+   "unsealed": [
+    "universal-agent"
+   ],
    "newly_sealed": []
   }
  },
@@ -28,7 +33,7 @@
  "snapshots": {
   "account-sentinel-latest.json": {
    "generated": "2026-12-07T20:07:25.867670+00:00",
-   "age_days": 6.12
+   "age_days": 8.28
   }
  },
  "registry10_footprints": {
@@ -45,5 +50,5 @@
    "url": "https://github.com/rtynbirf/github-runbook/issues/10#issuecomment-6771112727"
   }
  },
- "fingerprint": "ba4788b226aa8dc2"
+ "fingerprint": "67ee740f5adcdb70"
 }

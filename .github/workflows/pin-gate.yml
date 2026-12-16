@@ -1,0 +1,25 @@
+name: ПИН-ГЕЙТ
+# T4 п.3 (ДОРОЖНАЯ-КАРТА): CI-гейт пиннинга — регресс ловится прогоном, не аудитом.
+# Реализуемый инструмент: scripts/pin_ref_check.py (самотест 4/4, прогон s31 2026-12-14).
+# Легальные реф-формы: SHA-пломба (40 hex), ./ — локальный reusable, docker:// — образ.
+# Reusable: workflow_call даёт флоту вызывать гейт из своих органов · REVE=РЕВО
+on:
+  push:
+  pull_request:
+  workflow_dispatch:
+  workflow_call:
+permissions:
+  contents: read
+concurrency:
+  group: "pin-gate-${{ github.ref }}"
+  cancel-in-progress: false
+jobs:
+  gate:
+    runs-on: ubuntu-latest
+    timeout-minutes: 5
+    steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4 · SHA резолвнут живым GET (T4, пиннинг, 2026-12-14)
+      - name: "Гейт пиннинга: ноль не-SHA uses:"
+        run: python3 scripts/pin_ref_check.py
+      - name: "Самотест прибора"
+        run: python3 scripts/pin_ref_check.py --selftest

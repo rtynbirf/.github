@@ -1,0 +1,61 @@
+name: "ГОЛОГРАММА-ГЕНЕРАТОР · осколки рождаются в доме"
+
+# Волна 50 (2026-12-15): источник eof-дефекта был сам генератор — он жил вне
+# GitHub-контура и лил осколки hologram.json в тела БЕЗ завершающего \n
+# (вскрыто волной 49 байтово: хвост 0x7d); доктор 49.2 компенсирует за
+# ≤30 мин, но болезнь извне дома неизлечима. Лечение корня: генератор
+# переехал В ДОМ — заливка становится родной, каждый осколок рождается с \n.
+# Каждый тик: живая вселенная (публичный срез API) → штатный hologram.py
+# дома (берётся из rtynbirf/hologram, без копий) → осколки → родная заливка
+# contents API; blob-sha сверяется до PUT — уже целые не трогаются (никаких
+# пустых коммитов), у нового тела осколок рождается (крещение).
+# Gate: корень и носители не изменились и прошлый прогон без провалов →
+# обход не делается (такт экономится: core 4406/5000).
+# hologram/universe.json перекуется той же ковкой (тоже с \n).
+# Отчёт: reports/hologram-generator-latest.json (пломба в конце прогона).
+
+on:
+  schedule:
+    - cron: "13,43 * * * *"   # каждые 30 мин, в стороне от тика доктора (:00/:30);
+                              # «13» — память о старом каденсе внешней заливки
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hologram-generator
+  cancel-in-progress: false
+
+jobs:
+  forge:
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # канон пинов дома
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # канон пинов дома
+        with:
+          python-version: "3.12"
+      - name: Ковка и родная заливка осколков (каждый — сразу с \n)
+        env:
+          GH_TOKEN: ${{ secrets.ACCOUNT_TOKEN }}
+        run: python3 tools/hologram_generator.py
+      - name: Пломба прогона — отчёт в репо (state-only, skip ci)
+        if: always()
+        run: |
+          git config user.name "hologram-generator[bot]"
+          git config user.email "hologram-generator[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+          git add reports/hologram-generator-latest.json
+          if git diff --cached --quiet; then
+            echo "no changes — отчёт без новизны, коммит не нужен"
+          else
+            git commit -m "ГОЛОГРАММА-ГЕНЕРАТОР: пломба отчёта [skip ci]"
+            ok=""
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then ok=1; break; fi
+              git fetch origin main
+              git pull --rebase origin main
+            done
+            [ -n "$ok" ] || { echo "push не прошёл за 3 попытки (правило 4)"; exit 1; }
+          fi

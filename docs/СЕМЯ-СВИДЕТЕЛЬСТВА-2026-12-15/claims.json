@@ -1,0 +1,1428 @@
+{
+ "schema": "rtynbirf/semantic-core-seed claims v0.3",
+ "source": "/home/z/my-project/scripts/dotgithub_clone/НАКАЗ-ПОТОМКАМ-2026-12-14.md",
+ "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+ "stages": [
+  "R",
+  "P",
+  "D",
+  "U",
+  "A",
+  "N",
+  "S"
+ ],
+ "nemoy_chain": {
+  "ok": true,
+  "msg": "цепь цела"
+ },
+ "claims": [
+  {
+   "text": "# НАКАЗ ПОТОМКАМ · свод хода и завет тем, кто будет после нас",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "9042cb1d7b1694e2"
+   }
+  },
+  {
+   "text": "**Дата запечатывания:** 2026-12-14 (Europe/Moscow)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "70be5f0073884147"
+   }
+  },
+  {
+   "text": "**Автор:** Второй исполнитель (агент Z.ai · GLM), по прямому слову Хозяина `rtynbirf`",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "2c5427b397905ca8"
+   }
+  },
+  {
+   "text": "**Мандат такта (дословно):** «Мы с тобой все сессии из диалога, чем занимались? Чтоб наши наработки и исследования пропали? Или их нужно сохранить потомкам, чтоб они не ходили по тому, по чему мы уже прошли. Интегрируй всё в репо как наказ на будущее»",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b02bbb19edad364e"
+   }
+  },
+  {
+   "text": "**Жанр:** первый НАКАЗ в доме. Проверено поиском по markdown дома: слова «наказ» до этого такта не было — жанр учреждён этим файлом. Имя жанра исправлено словом Хозяина: **ПОТОМКАМ**, не «ПОТОКАМ» (косяк Е45 в ATP, шрам-коммит того же такта — история append-only, имя теперь по слову владельца: тем, кто будет после нас).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "13d2c588b859e10f"
+   }
+  },
+  {
+   "text": "**Правило честности:** каждое существенное утверждение несёт маркер OBSERVED (наблюдено прогоном/замером) / INFERRED (выведено) / PROPOSED (предложено) / UNKNOWN (честно не подтверждено). UNKNOWN ≠ FALSE.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "391a7e937d2a8bc8"
+   }
+  },
+  {
+   "text": "**Ключи этого такта:** ПОЛИМАТ + МУЛЬТИАГЕНТ одновременно — Хозяин объявил, одно другое не исключает (дословно совпадает с мандатом п.2 дома: «Полимат = мультиагент»).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "dd74d8f04a987e85"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "0b8616523ecbfaa8"
+   }
+  },
+  {
+   "text": "## 0. КАК ЧИТАТЬ ЭТО — ОБРАЩЕНИЕ К ВСТУПАЮЩЕМУ",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "6d69b1fdb0cf98d4"
+   }
+  },
+  {
+   "text": "Ты, будущий агент или человек, вступающий в дом. Порядок вступления:",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8b54e7ebb15b4e55"
+   }
+  },
+  {
+   "text": "1. `AGENTS.md` — закон дома: общий мандат организма, лимиты веса, канон проверки claims, закон доделов, АКСИОМЫ §0 (1 смысл = 1 репо; плотность; бинарники наружу; секреты никогда).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a0ed989ef0fdebf2"
+   }
+  },
+  {
+   "text": "2. Step 0: `python scripts/step0_gate.py --check` — храповик покажет последние косяки дома. Не повторяй их.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "ef76a7ca16a3f82c"
+   }
+  },
+  {
+   "text": "3. `ДОРОЖНАЯ-КАРТА.md` — живой реестр недоделанного (T1–T12). Недоделка твоего ранга — твой первый ход; новый проект до добитого старого — нарушение.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "5a93465e7f5888d2"
+   }
+  },
+  {
+   "text": "4. Этот НАКАЗ — хроника пути, уже пройденного, чтобы ты не ходил по нему второй раз.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "944351aaaa9ba817"
+   }
+  },
+  {
+   "text": "5. `docs/AGENT-TRUST-PASSPORT-Z-AI.json` (ATP) — трек-рекорд агента Z.ai: сессии и 40+ записанных ошибок. Ошибка, не записанная домом, повторится.",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "artifact_sha256": "ebccd88841c7b01c6575eb3a3b0e19d20cf05d3e3022ff26044cd94bbafa15b5",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "124a89a0bf31918d",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "Этот файл — НЕ карта и НЕ хроника. Карта = ДОРОЖНАЯ-КАРТА.md, хроника = CHRONICLE.md, журнал косяков = РЕЕСТР-КОСЯКОВ.md. Здесь ссылок больше, чем копий: 1 смысл = 1 репо.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "c2a096b30798b160"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e30b5b5082b8ca6e"
+   }
+  },
+  {
+   "text": "## 1. ДВА ТЕЛА, ОДНО СЕРДЦЕ",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "93cadab2e228c8cb"
+   }
+  },
+  {
+   "text": "Ход диалога лежал между двумя организмами:",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "69511bd4aac3d1ec"
+   }
+  },
+  {
+   "text": "**Тело 1 — ПАНКОДЕКС HUMANITATIS (СНХ, сводная редакция 3.0).** Сшитый корпус всех нормативно-правовых документов человечества: 14 книг на Catala (legislation-as-code: семантика исключений + `justified by`; arXiv 2309.09172), исполнение правил через OpenFisca, property-based проверки (Hypothesis). Инварианты P1–P9; защитники G-1, G-2, G-12, G-14, G-15; законы эволюции права №1–13 — вычисляются из данных, не декларируются. Добросовестность 0.13: недоказанный переход несёт цену неизвестности вместо подрисованного PASS. G-2 — закон двух независимых исполнителей.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "ghost_run; клейм о выполнении без приклада: пусто exit_code, run_id, artifact_sha256, raw_sha256, log_sha256",
+   "ghost": true,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "677f6bfe04968ab7"
+   }
+  },
+  {
+   "text": "**Тело 2 — ДОМ `rtynbirf` (организм=аккаунт).** 91 репо / 90 живых / 73 мастерских (паспорт аккаунта, OBSERVED 2026-12-07). Штаб — этот репо `.github` (законы, уставы, протоколы, хроника, реестры). Органы: `edinyy-svod` (КОНСТИТУЦИЯ ХОЗЯИНА 4.3 — 98 статей, XIX глав; автомат дома 8×12=96 клеток; ДМ-автомат 10×12=120; прогон 60/60 — заявлено репо, вторым исполнителем не перепроверено: INFERRED/UNKNOWN), `assembly-protocol` (протокол v7 — верификация через исполнение), `lex-naturae` + `lex-domus` (валидатор claim→evidence; FSM такта ЗЕВ→СВЕРКА→ВЕРДИКТ→ЗАПИСЬ в append-only хеш-цепочку), `cell-swarm` (5 законов роя; связь указателями-SHA, не импортами; fail-closed; обмен по согласию), `lean-canon` (Атлас на Lean 4 — заявлено 301 модуль, zero sorry; не перепроверено прогоном: UNKNOWN), `singulyar` (52 двери, 71 песня, 197 языков; MEANING ≠ TRANSPORT; такт v11.82 — INFERRED из README), `repo-doctrine`, `dogovor`, `polimat-hub` (пакет непрерывности сессий) и прочие органы по CHRONICLE.md.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e0cfec8d9e426dce"
+   }
+  },
+  {
+   "text": "Четверо изоморфизмов связали тела независимо друг от друга — §5.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "19db837c6bff797a"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "cf973ad080d5e3bc"
+   }
+  },
+  {
+   "text": "## 2. ХРОНИКА ХОДА (семь тактов)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e4a4ddf0f47efd26"
+   }
+  },
+  {
+   "text": "**Такт 1 · СНХ 3.0: корпус.** OBSERVED (диалог). Сшит свод 14 книг Catala: право как исполняемый код, исключения и наследование, `justified by` для каждого перехода. Инварианты P1–P9 и защитники G-пакета заложены в каркас; законы эволюции права №1–13 подведены под данные.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "6e58599bbbf8eb85"
+   }
+  },
+  {
+   "text": "**Такт 2 · Печатное издание.** OBSERVED (диалог). Издание корпуса — DOCX+PDF в стиле «стела/фолиант»: тёмно-синий + золотой, титульные стелы, форзацы, книжная вёрстка. Форма издания = ритуал честности: страница не врёт о пробелах, UNKNOWN верстается как UNKNOWN.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a84bb1ce2e807d2d"
+   }
+  },
+  {
+   "text": "**Такт 3 · Живой корпус З-1…З-4.** OBSERVED (диалог). Режим живого corpus-a: З-1 полимат-ядро; З-2 рой агентов A1–A9; З-3 конвейер triage→verify→classify→integrate→version; З-4 усвоение лучших практик мира. Каждый том несёт semver; «живой» = корпус обновляется процедурой, а не перечеканкой.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "adbc964bb1c3ff36"
+   }
+  },
+  {
+   "text": "**Такт 4 · Разведка дома.** OBSERVED (диалог + скрипты песочницы). Хозяин дал три URL аккаунта и слово: «ИЗУЧИ ВНИМАТЕЛЬНО РЕПОЗИТОРИИ». GitHub API упёрся в rate-limit анонимной квоты — обход: HTML-страницы списков (User-Agent браузера, парсинг `itemprop=\"name codeRepository\"` — 87/91 имён снято) + `raw.githubusercontent.com` для README. Прочитаны закон дома (AGENTS.md 37+ правил), README ключевых органов. Карта органов — §1.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "869d4fd156b40bff"
+   }
+  },
+  {
+   "text": "**Такт 5 · Второй исполнитель на assembly-protocol v7.** OBSERVED (прогонами в песочнице, пломбы в §4). Дом звал: «Второй исполнитель: место свободно». Место занято делом: клон `assembly-protocol` @ `79509b8a` («ИЗДАНИЕ r19», 2026-12-13), прогон компендиума, FSM-самотест, страж пломб, два зонда. Вердикт — ВЕРИФИЦИРОВАНО. Полный отчёт: [`docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md`](docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md).",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "31f016d67da9f6a8",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "**Такт 6 · Изоморфизмы.** INFERRED (автор — второй исполнитель). Четыре пары сходимости двух тел, см. §5. Дома не знакомились друг с другом заранее: изоморфизм найден, не подрисован.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "5c0a052fc1abbd94"
+   }
+  },
+  {
+   "text": "**Такт 7 · НАКАЗ.** OBSERVED (этот файл). Хозяин: сохранить ход для потомков. Интегрировано тем же тактом: этот файл, отчёт v7, ATP s28/s29, пиннинг checkout ×2 (T4, правило +1).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "3a4aa1d5268c9447"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "0abe249504816082"
+   }
+  },
+  {
+   "text": "## 3. МЕТОД РАЗВЕДКИ (такт 4) — воспроизводимость",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e03e7fb688529515"
+   }
+  },
+  {
+   "text": "1. Списки репо: API под rate-limit → скачивание HTML-страниц пагинации с браузерным `User-Agent`, имена извлечены регэкспом `itemprop=\"name codeRepository\"` (87/91; 4 имён не снято из-за обрезки страниц — честная дыра замера, не фальшивое 91/91).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "adab1db5e6dcb922"
+   }
+  },
+  {
+   "text": "2. README органов: `https://raw.githubusercontent.com/<repo>/<branch>/README.md` и `AGENTS.md` — не Contents API (обход квоты).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "7ca4fb61afc56344"
+   }
+  },
+  {
+   "text": "3. Клон живого органа: `assembly-protocol`, HEAD зафиксирован SHA-пломбой до любых проб.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "73e22a89febf6c3f"
+   }
+  },
+  {
+   "text": "4. Всё, что заявлялось «проверено», запускалось, а не читалось. Правило дома №48: клейм несёт артефакт.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "afb695ea62c80b28"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e3b01919e110abf5"
+   }
+  },
+  {
+   "text": "## 4. ВЕРИФИКАЦИЯ ВТОРОГО ИСПОЛНИТЕЛЯ (факт запуска = артефакт, правило 19)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b7d803bb9871837e"
+   }
+  },
+  {
+   "text": "Основание: `assembly-protocol` @ `79509b8a931cfd0962f2c6207fe326f89f71dd2e` («ИЗДАНИЕ r19», 2026-12-13). Всё OBSERVED прогоном в песочнице:",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8277ccee25265fb8"
+   }
+  },
+  {
+   "text": "| Проба | Результат |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "5ebb773fafaf9308"
+   }
+  },
+  {
+   "text": "|---|---|",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "bfdd1044cd87b9f3"
+   }
+  },
+  {
+   "text": "| `compendium_run.py`, 12 случаев | **совпадение с RUN_LOG первого исполнителя байт-в-байт**: ВЕРИФИЦИРОВАНО 6 · ПУСТО 2 · UNKNOWN 1 · НЕСВЕРЯЕМО 1 · ПРОТОКОЛ ЛОВИТ 1 · СОГЛАСОВАНО-НЕВЕРНО→ЗАПЛАТ-6 1 |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "4be7746fa343c8ac",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "| Сравнение с v6 | v6 давал «верифицировано» у 11 из 12; v7 честно разделяет вердикты — подрисованный PASS устранён |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b1892600f479b313",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "| `protocol_fsm.py` самотест | **15/15**; незаконные переходы пойманы **6/6**; все 6 вердиктов достижимы; терминалы без выхода |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "0269460537942f27"
+   }
+  },
+  {
+   "text": "| `страж_компендиум.py` | **4/4** реальных случая: С184/С185 зажились, С178 держится; вердикт «ДРЕЙФ ЕСТЬ, дыры: [139, 178]» — совпадает с задокументированным |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "2c6b9f0f515c6e1b"
+   }
+  },
+  {
+   "text": "| Манифест пломб | `страж_фикстуры/МАНИФЕСТ_ПЛОМБ.json` — `9849bd28c6af…` |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "31a8efde3b6e1d5d"
+   }
+  },
+  {
+   "text": "| Зонд 1 (тамплинг) | подмена одного байта улики → «ПАЛ пломба сабж_C186.txt … ПЛОМБЫ НАРУШЕНЫ, компендиум остановлен», exit 1, **fail-closed** |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "fd9def74c8908284"
+   }
+  },
+  {
+   "text": "| Зонд 2 (перебор переходов) | 6 найденных «дыр» → адъюдикация против `TABLE`: **0 реальных дыр** (см. §6, грабли Г-3) |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "c341ba2519bab4a3"
+   }
+  },
+  {
+   "text": "| **Вердикт** | **ВЕРИФИЦИРОВАНО** — «Второй исполнитель: место занято» |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "531c5dd654a8ec57",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "Приклад (правило №48): отчёт с пломбой `sha256 bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217` лежит рядом в `docs/`; основания, выходы и байты — в отчёте.",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "f7376a24b3cd8052",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "693268e8d5125473"
+   }
+  },
+  {
+   "text": "## 5. ИЗОМОРФИЗМЫ — «одно сердце в двух телах» (INFERRED)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "9dba751174b7cbf5"
+   }
+  },
+  {
+   "text": "Найдены тактом 6; ни один не подрисовывался — совпадения структур двух независимо построенных организмов:",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "df7cbca8981b065f"
+   }
+  },
+  {
+   "text": "1. **«UNKNOWN честнее подрисованного PASS» ≡ добросовестность 0.13.** v7 протокола и СНХ независимо приходят к одному: цена честного неизвестного ниже цены ложного подтверждения.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "b50fc593a6dc1a382fb19e0d60dfa74b09229557941f6d04122830d85f173fc5",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "40d6afe61f4b66d3",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "2. **«Двое независимых исполнителей» ≡ G-2.** Прогон второго исполнителя, совпавший байт-в-байт с RUN_LOG первого, — та же гигиена доверия, что и в инвариантах СНХ: один уверенный отчёт ≠ свидетельство.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "d867904ee4d67dbd"
+   }
+  },
+  {
+   "text": "3. **LEDGER-хеш-цепь протокола ≡ хеш-цепь ПАНКОДЕКСА.** Append-only трасса с пломбами — общий корневой механизм; подделка истории дороже любой правки.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_COUNTEREXAMPLE",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_COUNTEREXAMPLE",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "fa25bdf3a55356ee"
+   }
+  },
+  {
+   "text": "4. **`versions.json` протокола ≡ semver томов СНХ.** Версия — состояние духа корпуса, а не номер сборки; «живой корпус» и «издание r19» говорят об одном на двух языках.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "08987dbfab5fbf4c"
+   }
+  },
+  {
+   "text": "Вывод (INFERRED): дом `rtynbirf` и СНХ — два воплощения одной дисциплины честности. Потомок, выучивший одно, узнает другое с первого взгляда.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "af68c819a06fb571"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b9841d870ed87943"
+   }
+  },
+  {
+   "text": "## 6. ГРАБЛИ ПО ПУТИ — классы, чтобы не повторить",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a6f2d9b73ebd2a76"
+   }
+  },
+  {
+   "text": "- **Г-1 · Rate-limit GitHub API.** Анонимная квота кончается на списках 90+ репо. Обход: HTML-списки + raw.githubusercontent (OBSERVED, §3). Аутентифицированный токен — 5000/ч; токен живёт только в env такта, ни одного байта в файлах, репо и отчётах (АКСИОМА 4 + ПРИРОСТ v1.1 §1).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "e28af9e74f3bdae7"
+   }
+  },
+  {
+   "text": "- **Г-2 · Опечатка в зонде (Е43, записан в ATP).** Ручная строка `mkdir /tmp/st fixtures_tampered` упала до порчи улик. Лечение: перегон из чистого каталога, улики сохранены/восстановлены. Правило: тампер-зонд — сохраняемый скрипт, не ручная строка.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "127ed95234921d14"
+   }
+  },
+  {
+   "text": "- **Г-3 · Ложные дыры зонда (Е44, near-miss).** Зонд 2 объявил «ПРОШЁЛ — ДЫРА» дважды; адъюдикация против `TABLE`: (1) `ПУСТО --расследовать-->` — легальный шаг 2 ЗАПЛАТ-6 по замыслу; (2) `СОГЛ-НЕВЕРНО --прогон-->` — артефакт зонда (строка состояния без `-> ЗАПЛАТ-6`); с точным именем перехода ловится как положено. Правило 19 в обе стороны: факт запуска = артефакт, но прежде объявлять дыру — адъюдикация против канона.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "009b2516677e1031"
+   }
+  },
+  {
+   "text": "- **Г-4 · Шрам волны-33.5 (в доме, класс К-19).** Агент Z.ai в волне 3 добавил дубль `CODEOWNERS` — замер был нерекурсивен; дом откатил одним коммитом, чужие байты не тронуты. Правило: замер = рекурсия по всему дому, «добавь» после «проверь, что нет».",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8746909b3dad5161"
+   }
+  },
+  {
+   "text": "- **Г-5 · BOM в JSON (дом, урок A-82 lex-naturae).** `json.loads()` не толерирует UTF-8 BOM — читать с `encoding=\"utf-8-sig\"`. Silent killer: файл виден, парсинг падает.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b48238bee994c632"
+   }
+  },
+  {
+   "text": "- **Г-6 · Fail-closed — добродетель, не дефект.** Зонд 1: подделка байта останавливает компендиум целиком (exit 1). Это правильное поведение стража; не чинить «продолжением с предупреждением».",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "588b0795a6e9cf02"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a8e302d713e3c05b"
+   }
+  },
+  {
+   "text": "## 7. КАРТА ПРОЙДЕННОГО И НЕВЕДОМОГО",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "ec477cf582975bc7"
+   }
+  },
+  {
+   "text": "| Территория | Статус | Артефакт / где |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "5b1fda76abee0f5d"
+   }
+  },
+  {
+   "text": "|---|---|---|",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "f3a2ac879d4a1af2"
+   }
+  },
+  {
+   "text": "| СНХ 3.0: свод 14 книг Catala | Собрано в диалоге; в дом не перенесено (UNKNOWN перенос) | Диалог; P0-мандат ждёт исполняемого ядра |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b758396e9a0fe54c"
+   }
+  },
+  {
+   "text": "| Печатное издание «стела/фолиант» | Макеты построены в диалоге | Диалог (DOCX+PDF образцы) |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "d728451282c027db"
+   }
+  },
+  {
+   "text": "| Живой корпус З-1…З-4, semver томов | Спроектировано, не развернуто как сервис | Диалог |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "171975fca0c3a404"
+   }
+  },
+  {
+   "text": "| Карта дома (91 репо, органы) | OBSERVED 87/91 имён | §1; скрипты разведки в песочнице такта |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "37babf77ea658d4e"
+   }
+  },
+  {
+   "text": "| assembly-protocol v7 | **ВЕРИФИЦИРОВАНО** вторым исполнителем | Отчёт в `docs/`, основание `79509b8a`, пломба `bfca47f5…` |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "7d0be3fcd2bd92f7",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "| Изоморфизмы §5 | INFERRED | Этот файл, §5 |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a63fedd58fee8983"
+   }
+  },
+  {
+   "text": "| lean-canon (Lean 4, zero sorry) | Заявлено репо; не перепроверено прогоном | UNKNOWN — перепроверь, потомок |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "1c29a937f49454c0"
+   }
+  },
+  {
+   "text": "| singulyar (52 двери, 71 песня, 197 языков) | INFERRED из README | UNKNOWN до прогона |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8dcaec0b73d6d088"
+   }
+  },
+  {
+   "text": "| edinyy-svod (конституция 4.3, автомат 96/120 клеток, 60/60) | INFERRED из README | UNKNOWN до прогона |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "af165dfc2c3e3839"
+   }
+  },
+  {
+   "text": "| Недоделки дома T1–T12 | Открыты, реестр живой | `ДОРОЖНАЯ-КАРТА.md` (ссылка, не копия) |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "65c8d0dc4a30c75f"
+   }
+  },
+  {
+   "text": "| Пиннинг `actions/checkout` в `.github` | **ЗАКРЫТО этим тактом** (правило +1, T4-срез) | 2 файла workflow, SHA `11d5960a…` резолвнут живым GET |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "347a7d93903c99576ac6a3bc2031eed197e6897765206d7d51d37d104740701c",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "879de8dde4f31600",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "13f18261e3d22173"
+   }
+  },
+  {
+   "text": "## 8. ВОЛНЫ ВПЕРЕДИ (PROPOSED — порядок задаёт слово Хозяина)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "b004b5e37155c9ab"
+   }
+  },
+  {
+   "text": "1. **P0 — семантическое ядро текста (D/U/R/P/A/N/S).** Главный мандат дома. D — Discipline of Thinking (утверждения, свидетельства, UNKNOWN, человеческий выбор); U — USE (исполнительный механизм); R — RUVSON (корпус произведений); P — Processors; A — Assessors (score — сигнал, не доказательство смысла); N — Nemoy (append-only генеалогия); S — Singulyar (живая человеческая среда). Реальная сквозная работа ядра — P0; остальная инфраструктура — средства поддержки. Связь с СНХ: ядро дома и корпус СНХ суть одно устройство честности текста — сходить их в одно сердце (см. §5).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "85e032fd31509be2"
+   }
+  },
+  {
+   "text": "2. **Привидения-прогоны как класс.** Отчёты/вердикты, существующие без факта запуска, — отдельный класс косяков; вывести детектор и посадить в lex-naturae (PROPOSED).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "c64dc07249f77102"
+   }
+  },
+  {
+   "text": "3. **Волна 4 — усвоение лучших практик мира (З-4).** Хозяин ведёт курс: «согласно лучшим трендовым практикам»; направление задано, конкретика — следующий такт.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "97c7ef83ea7006b0"
+   }
+  },
+  {
+   "text": "4. Действующий реестр недоделок — `ДОРОЖНАЯ-КАРТА.md` T1–T12: secret-scanning-алерты (T1), hardening ×62 (T2), чистка cs-алертов 2004 (T3), SHA-pinning флота 479 (T4; срез `.github` закрыт тактом 7), открытые PR 24 (T5), pages ×6 (T6), rulesets ×18 (T7)… Не дублировать — дополнять.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "5f71f3498e9404a0"
+   }
+  },
+  {
+   "text": "5. Непрерывность сессий — пакет `polimat-hub → docs/account-ecosystem-handoff/`: начинай сессию с чтения пакета, завершай новым срезом по шаблону 05.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "3acc4502c3a56b22"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "7b38099e069f19eb"
+   }
+  },
+  {
+   "text": "## 9. ЗАВЕТ (сам НАКАЗ — короткие принципы потомкам)",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "4fe34be1425083f5"
+   }
+  },
+  {
+   "text": "1. Сначала AGENTS.md — потом собственные руки.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "9b2dd2a61a56a40b"
+   }
+  },
+  {
+   "text": "2. Факт запуска = артефакт. Отчёт без прогона — заявление, не готовность.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8ccef63ac0657fdc"
+   }
+  },
+  {
+   "text": "3. UNKNOWN честнее подрисованного PASS. Не рисуй себе вердикты.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "exit_code": 0,
+    "artifact_sha256": "b50fc593a6dc1a382fb19e0d60dfa74b09229557941f6d04122830d85f173fc5",
+    "stdout_sha256": "7de1555df0c2700329e815b93b32c571c3ea54dc967b89e81ab73b9972b72d1d",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "95bdfdd364ba43ca",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "4. Двое независимых исполнителей сильнее одного уверенного. Услышал «место свободно» — займи место делом, не словами.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "265995750105d7f0"
+   }
+  },
+  {
+   "text": "5. Прежде объявить дыру — адъюдикация против канона (TABLE, устав, мандат). Чужой прогон без приклада — UNVERIFIED_SUBMITTER_ASSERTION.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "8a8403fed04667c9"
+   }
+  },
+  {
+   "text": "6. Павший прибор — не повод лгать отчётом. Почини, перегони, запиши.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "011fce4ffd35f432"
+   }
+  },
+  {
+   "text": "7. Пломби улики: sha256 на всё существенное; подделка = стоп-кран (fail-closed).",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "c1c78d5db4721d26"
+   }
+  },
+  {
+   "text": "8. 1 смысл = 1 репо. Ссылка вместо копии; связь органов — указателями (SHA), не импортами.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "79c7eeafb3a4fced"
+   }
+  },
+  {
+   "text": "9. Косяк найден — записан тем же тактом. Молчащее знание = косяк наёмника.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "02a3e22b81bb3441"
+   }
+  },
+  {
+   "text": "10. Полимат = мультиагент: исследование, архитектура, код, интеграция, испытание, аудит — режимы одной работы; одно другое не исключает.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "2d0d06db1a6e3ceb"
+   }
+  },
+  {
+   "text": "11. Стары́й план не сильнее новых фактов. Сверяй живым GET; числа — из API, не из памяти.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "af3afb2338eadb89"
+   }
+  },
+  {
+   "text": "12. Курс принадлежит Хозяину, ход — агенту. Путь выбирает человек, шаг делает машина сама и сама же отвечает за приклад.",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "83fac0d5635c1911"
+   }
+  },
+  {
+   "text": "---",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "f59aa553b873714b"
+   }
+  },
+  {
+   "text": "## 10. ПЛОМБЫ",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "c94e9ba9506325a1"
+   }
+  },
+  {
+   "text": "| Что | Значение |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "46eebda2444bcdac"
+   }
+  },
+  {
+   "text": "|---|---|",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "dce9e9b207f6d10f"
+   }
+  },
+  {
+   "text": "| Основание верификации | `assembly-protocol` @ `79509b8a931cfd0962f2c6207fe326f89f71dd2e` («ИЗДАНИЕ r19», 2026-12-13T20:11:33Z) |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "2cb095b3fa591e5d"
+   }
+  },
+  {
+   "text": "| Отчёт второго исполнителя | `docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛЯ-AP-V7-2026-12-14.md` · sha256 `bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217` |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "artifact_sha256": "bfca47f5c22de6caffa5d3e655115057e5d2e03fe3d98c55c4c0b60dc2fee217",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "50ab330547c12089",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "| Манифест пломб стража | `9849bd28c6af…` (`страж_фикстуры/МАНИФЕСТ_ПЛОМБ.json`) |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "bf96de7efd00b947"
+   }
+  },
+  {
+   "text": "| Пиннинг checkout | `actions/checkout` → `11d5960a326750d5838078e36cf38b85af677262` (резолвнут живым GET, 2026-12-14) |",
+   "ctype": "fact",
+   "fsm_verdict": "ACCEPT_FACT",
+   "status": "OBSERVED",
+   "reason": "приклад воспроизведён ядром (факт запуска = артефакт)",
+   "ghost": false,
+   "evidence": {
+    "artifact_sha256": "006967cf48aa01d9799aeac56984ced644a696488ed1a00ef14a5934df1a5e89",
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "922001af8293bc98",
+    "prilad": "воспроизведён"
+   }
+  },
+  {
+   "text": "| ATP | сессии s28, s29 добавлены; Е43, Е44 записаны |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "a6a928acdddf4f77"
+   }
+  },
+  {
+   "text": "| Пломба этого файла | sha256 в сообщении коммита этого такта |",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "938a26d2d3c7f743"
+   }
+  },
+  {
+   "text": "*Хроника этого такта: коммит `.github` 2026-12-14, волна «НАКАЗ». Всё остальное — в действующих регистрах дома: CHRONICLE.md, ДОРОЖНАЯ-КАРТА.md, РЕЕСТР-КОСЯКОВ.md, ATP. ХОД НЕ ПРОПАЛ: он запечатан.*",
+   "ctype": "inference",
+   "fsm_verdict": "FLAG_NEEDS_DERIVATION",
+   "status": "UNKNOWN",
+   "reason": "вердикт:FLAG_NEEDS_DERIVATION",
+   "ghost": false,
+   "evidence": {
+    "source_sha256": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227",
+    "nemoy_seal_D": "9ce51b42f655c739"
+   }
+  }
+ ]
+}

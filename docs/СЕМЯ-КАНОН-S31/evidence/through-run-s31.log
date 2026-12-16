@@ -1,0 +1,12 @@
+| 107 | |---|---| | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 108 | | Основание верификации | `assembly-protocol` @ `79509b8a931 | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 109 | | Отчёт второго исполнителя | `docs/ОТЧЁТ-ВТОРОГО-ИСПОЛНИТЕЛ | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 110 | | Манифест пломб стража | `9849bd28c6af…` (`страж_фикстуры/М | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 111 | | Пиннинг checkout | `actions/checkout` → `11d5960a326750d58 | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 112 | | ATP | сессии s28, s29 добавлены; Е43, Е44 записаны | | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 113 | | Пломба этого файла | sha256 в сообщении коммита этого такт | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+| 114 | *Хроника этого такта: коммит `.github` 2026-12-14, волна «НА | FLAG_NEEDS_DERIVATION | UNKNOWN | вердикт:FLAG_NEEDS_DERIVATION |
+
+Привидения-прогоны пойманы: 9 из 114 утверждений.
+
+артефакты: /tmp/seed_v02/(S-отчёт.md, nemoy.jsonl, claims.json, verdicts.csv)

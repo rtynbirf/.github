@@ -1,0 +1,57 @@
+name: "ГОЛОГРАММА-ДОКТОР · eof-страж осколков"
+
+# Волна 49.2 (2026-12-15): вскрыт класс — генератор вне GitHub-контура льёт
+# осколки hologram.json в тела аккаунта БЕЗ завершающего \n (хвост 0x7d);
+# на момент вскрытия 85/90 осколков были битые; CI тел с pre-commit
+# end-of-file-fixer честно краснеет на каждом таком пуше.
+# Закон дома: лечим КЛАСС автоматом, а не симптом руками (канон волны 8).
+# Каждый тик: обход всех тел аккаунта → осколку без \n добавляется ровно
+# один байт \n (contents API, честный blob-sha); уже целые НЕ трогаются
+# (никаких пустых коммитов); отсутствующий файл — честный «пропуск».
+# Отчёт: reports/hologram-eof-doctor-latest.json (пломба в конце прогона).
+
+on:
+  schedule:
+    - cron: "*/30 * * * *"   # каждые 30 мин: заливка осколков извне идёт каждые ~13 мин,
+                             # окно красноты CI тел ограничиваем получасом (волна 49.2)
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+
+concurrency:
+  group: hologram-eof-doctor
+  cancel-in-progress: false
+
+jobs:
+  heal:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # канон пинов дома
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # канон пинов дома
+        with:
+          python-version: "3.12"
+      - name: Лечение осколков (класс, не симптом)
+        env:
+          GH_TOKEN: ${{ secrets.ACCOUNT_TOKEN }}
+        run: python3 tools/hologram_eof_doctor.py
+      - name: Пломба прогона — отчёт в репо (state-only, skip ci)
+        if: always()
+        run: |
+          git config user.name "hologram-eof-doctor[bot]"
+          git config user.email "hologram-eof-doctor[bot]@users.noreply.github.com"
+          git pull --rebase --autostash origin main
+          git add reports/hologram-eof-doctor-latest.json
+          if git diff --cached --quiet; then
+            echo "no changes — отчёт без новизны, коммит не нужен"
+          else
+            git commit -m "ГОЛОГРАММА-ДОКТОР: пломба отчёта [skip ci]"
+            ok=""
+            for i in 1 2 3; do
+              if git push origin HEAD:main; then ok=1; break; fi
+              git fetch origin main
+              git pull --rebase origin main
+            done
+            [ -n "$ok" ] || { echo "push не прошёл за 3 попытки (правило 4)"; exit 1; }
+          fi

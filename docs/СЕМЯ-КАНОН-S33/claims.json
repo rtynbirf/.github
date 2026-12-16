@@ -1,0 +1,236 @@
+[
+ {
+  "claim_id": "S33-SEED-SELFTEST-EXIT0",
+  "statement": "Самотест семени семантического ядра v0.3 завершился с exit code 0 (exit-код записан в логе).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.selftest",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "exit code самопрогона прибора семени",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 2, колонка exit_code = 0",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 0,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 2,
+    "csv_column": "exit_code",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-SELFTEST-17OF17",
+  "statement": "Самотест семени v0.3 зелёный: 17 векторов OK из 17 (В1-В9 общие, В10/В11 от s31, В12-В17 приклад-верификатора).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.selftest",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число векторов OK",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 2, колонка selftest_ok = 17",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 17,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 2,
+    "csv_column": "selftest_ok",
+    "tolerance": 0.0
+   },
+   {
+    "description": "число векторов всего",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 2, колонка selftest_total = 17",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 17,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 2,
+    "csv_column": "selftest_total",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-THROUGH-114",
+  "statement": "Сквозной прогон семени v0.3 с расширенным sidecar на живом источнике НАКАЗ-ПОТОМКАМ произвёл 114 утверждений с целой хеш-цепью Немоя (130 узлов).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число утверждений сквозного прогона",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 3, колонка claims_count = 114",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 114,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 3,
+    "csv_column": "claims_count",
+    "tolerance": 0.0
+   },
+   {
+    "description": "узлов генеалогии Немоя в прогоне",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 3, колонка nemoy_nodes = 130",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 130,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 3,
+    "csv_column": "nemoy_nodes",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-GHOSTS-1",
+  "statement": "После расширения sidecar гейт привидений-прогонов ловит 1 привидение из 114 (было 7): шесть сняты воспроизведёнными прикладами, оставшееся — честная структурная граница тела 1 (артефакты СНХ в доме отсутствуют).",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число пойманных привидений-прогонов после расширения sidecar",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 3, колонка ghosts_caught = 1",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 1,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 3,
+    "csv_column": "ghosts_caught",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-PRILADY-12OF12",
+  "statement": "Ядро воспроизвело все 12 прикладов sidecar (6 прежних такта s32 + 6 доприкладов s33), несошедшихся 0 — fail-closed не сработал ни разу.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "число прикладов, воспроизведённых ядром",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 3, колонка prilady_ok = 12",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 12,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 3,
+    "csv_column": "prilady_ok",
+    "tolerance": 0.0
+   },
+   {
+    "description": "число несошедшихся прикладов",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 3, колонка prilady_failed = 0",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 0,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 3,
+    "csv_column": "prilady_failed",
+    "tolerance": 0.0
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-NAKAZ-UNTOUCHED",
+  "statement": "Расширение sidecar не переписало запечатанный НАКАЗ: sha256 текста НАКАЗа совпадает с doc_sha256 sidecar (a35b2cd2…) — MEANING ≠ TRANSPORT.",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.nakaz.seal",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "1 = sha256 НАКАЗа == doc_sha256 sidecar (сверено сборщиком)",
+    "method": "measurement",
+    "result": "CSV s33_evidence.csv, строка 4, колонка nakaz_untouched = 1",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "живой прогон прибора дома в песочнице такта s33 (2026-12-15), stdout записан в evidence/ с exit-кодом, число прочитано из лога скриптом-сборщиком",
+    "instrument": "rtynbirf/.github tools (semantic_core_seed.py v0.3)",
+    "unit": "count",
+    "measurement_value": 1,
+    "quantity": "count",
+    "raw_data_ref": "evidence/s33_evidence.csv",
+    "raw_data_sha256": "102fa83fe9ddafaa198430fbca3adbe75873d0860e120437fdf7e6f9880d996d",
+    "csv_row": 4,
+    "csv_column": "nakaz_untouched",
+    "tolerance": 0.0
+   },
+   {
+    "description": "пломба sha256sum НАКАЗа и sidecar",
+    "method": "log_analysis",
+    "result": "дословный хвост evidence/nakaz-seal-s33.log",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "stdout живого прогона сохранён в evidence/ целиком; выдержка verbatim, пломба sha256 файла",
+    "raw_data_ref": "evidence/nakaz-seal-s33.log",
+    "raw_data_sha256": "ce0a23b8dd7dec92b7c5bce16285caafd39a1e0621f6fdfc78a3d8a783ea6ca0",
+    "excerpt": "a35b2cd2750533f2f26ae651e055910f51aae401d88116dc54b5ead12c250227  НАКАЗ-ПОТОМКАМ-2026-12-14.md\neac911d383b2d264f7574cc4ee0b4eddb09347324580bab8e11be3d981c666af  НАКАЗ-ПОТОМКАМ-2026-12-14.приклады.json"
+   }
+  ]
+ },
+ {
+  "claim_id": "S33-SEED-NEMOY-CHAIN",
+  "statement": "Хеш-цепь Немоя сквозного прогона цела: генеалогия 130 узлов, вердикт прибора «цепь цела».",
+  "kind": "observation",
+  "scope": "rtynbirf/.github такт s33",
+  "scope_id": "s33.seed.v03.through",
+  "status": "SUPPORTED",
+  "evidence": [
+   {
+    "description": "голова S-отчёта прогона: генеалогия и сверка цепи",
+    "method": "log_analysis",
+    "result": "дословная голова evidence/through-run-s33.log",
+    "source": "https://github.com/rtynbirf/.github",
+    "protocol": "stdout живого прогона сохранён в evidence/ целиком; выдержка verbatim, пломба sha256 файла",
+    "raw_data_ref": "evidence/through-run-s33.log",
+    "raw_data_sha256": "c7061e7f775dd591e29884f3d1df4b9a59b276692c4713f42ac9e8d9bb795669",
+    "excerpt": "# S · ОТЧЁТ ЯДРА (человекочитаемый)\nГенеалогия: 130 узлов; сверка цепи: цепь цела\n| № | Утверждение | Вердикт КВ-ФСМ | Статус | Причина |\n|---|---|---|---|---|"
+   }
+  ]
+ }
+]

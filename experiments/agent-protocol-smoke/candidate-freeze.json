@@ -1,0 +1,61 @@
+{
+  "freeze_status": "BYTES_RECOVERED_HASHED",
+  "frozen_at": "2026-12-15",
+  "conditions": {
+    "v4": {
+      "source_ref": "Downloads.tar!/files (1).zip!/AGENTS.v4.md",
+      "source_timestamp": "2026-12-15T10:44:36",
+      "bytes": 9264,
+      "lines": 126,
+      "sha256": "1835e85e8c490f1ea64a3162d9608927afcb601a64990d780bdd8dcee94a535d",
+      "version_label": "explicit v4 in source heading",
+      "license": "not separately declared in source; user-provided artifact"
+    },
+    "v4-lite": {
+      "source_ref": "Downloads.tar!/files (1).zip!/AGENTS.v4-lite.md",
+      "source_timestamp": "2026-12-15T10:44:36",
+      "bytes": 3866,
+      "lines": 52,
+      "sha256": "6270dd081c0e5361d6ff94eb53d5c18ad970e6836012f1ba6fe6ef859b892e88",
+      "version_label": "explicit v4-lite in source heading",
+      "license": "not separately declared in source; user-provided artifact"
+    },
+    "v4.1": {
+      "source_ref": "ChatGPT Library file_id=file_00000000b484821091570be20ab9e163; original filename AGENTS.md; uploaded 2026-12-15T10:49:35Z",
+      "bytes": 25946,
+      "lines": 314,
+      "sha256": "657578e38ce30cedb14bb42e48b650275e5bb9efcc0c74bc0d707899b37470fa",
+      "version_label": "PROVISIONAL: source title is 'AGENTS.md — единый протокол работы (эмерджентная версия)' and does not self-label v4.1; surrounding design notes describe a v4.1 root protocol. Mapping must remain visible as an assumption until owner confirmation.",
+      "license": "not separately declared in source; user-provided artifact"
+    },
+    "no-agents": {
+      "source_ref": "control condition; no instruction file is injected",
+      "version_label": "not applicable"
+    }
+  },
+  "superseded_snapshots": {
+    "v4_earlier_tar_member": {
+      "source_ref": "Downloads.tar!/AGENTS.v4.md",
+      "timestamp": "2026-12-15T10:41:10",
+      "sha256": "51f56496c9be4738246322932d0f7a22b2371c3ccd0457ae5116d6ae14d678d9",
+      "decision": "not selected; later nested files (1).zip snapshot includes two explicit reporting/setup corrections"
+    },
+    "v4_lite_earlier_tar_member": {
+      "source_ref": "Downloads.tar!/AGENTS.v4-lite.md",
+      "timestamp": "2026-12-15T10:42:01",
+      "sha256": "d8e5d38b641b715114b57310d4f7e0efca6252e31a28ca55167c1e664be493cf",
+      "decision": "not selected; later nested files (1).zip snapshot includes explicit non-verification reporting and command discovery"
+    }
+  },
+  "matrix": {
+    "conditions": 4,
+    "tasks": 2,
+    "paired_repetitions": 3,
+    "planned_runs": 24
+  },
+  "limitations": [
+    "The v4.1 mapping is provisional because the candidate source does not explicitly identify itself as v4.1.",
+    "Hashes establish byte identity, not authorship, license, or behavioral quality.",
+    "No agent trial has run yet."
+  ]
+}

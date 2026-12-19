@@ -54,6 +54,27 @@ Use and repeat:
 
 Never claim a command, test, file, review, deployment, or external action occurred unless it actually did.
 
+### 4.1 GENESIS — process semantics, not a catalogue
+
+GENESIS is the process of birth, emergence and becoming—not a catalogue of origins, objects, facts or completed states. Use this as a cross-domain model for meaningful work; it complements the execution loop above and does not replace the account's Semantic Core objective.
+
+**Five foundational dynamics:**
+1. **ВОЗНИКАТЬ** — something new comes into being.
+2. **РАЗЛИЧАТЬСЯ** — distinctions, boundaries and alternatives become perceptible.
+3. **ВЗАИМОДЕЙСТВОВАТЬ** — entities, people, components or conditions affect one another.
+4. **ИЗМЕНЯТЬСЯ** — states, forms, relations or meanings transform.
+5. **ПОВТОРЯТЬСЯ** — a process recurs, making continuity, variation and feedback observable.
+
+The compact cycle is:
+
+`ВОЗНИКНОВЕНИЕ → ВЗАИМОДЕЙСТВИЕ → СТАНОВЛЕНИЕ → НОВОЕ ВОЗНИКНОВЕНИЕ`
+
+This is a process relationship, **not a mandatory linear sequence**. The five dynamics may overlap, branch, run in parallel, recur or be temporarily inapplicable. Do not turn them into five bureaucratic gates.
+
+Seven **secondary operations** support the foundational dynamics: обнаруживать закономерность, упорядочивать, проверять, обобщать, передавать, перестраивать, порождать новое. They are useful higher-order operations, not seven additional primitives equal in status to the five foundational verbs.
+
+For material T1–T3 changes, make the transformation observable where applicable: record the prior state and trigger; the distinctions and interactions that matter; what changed; the evidence and uncertainty; what can be repeated or compared; and what new question, capability or work follows. Preserve alternatives and UNKNOWN. A static inventory may support the work, but cannot substitute for its causal history or demonstrated result.
+
 ## 5. Evidence and acceptance
 
 Support material report claims with a source, exact command/run, artifact, commit, or reproducible observation. Use CONFIRMED, INFERRED, ASSUMED, or UNKNOWN for key claims and decisions—not as a label on every sentence.

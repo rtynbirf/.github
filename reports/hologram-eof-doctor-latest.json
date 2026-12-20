@@ -1,224 +1,46 @@
 {
  "guard": "ГОЛОГРАММА-ДОКТОР",
- "generated_at": "2026-12-20T19:44:08Z",
+ "generated_at": "2026-12-20T22:59:55Z",
  "token_mode": "ACCOUNT_TOKEN (аутентифицированный срез)",
  "law": "класс, не симптом: генератор вне контура — дом самолечится каждый тик",
  "repos_total": 92,
  "shards_present": 91,
- "already_ok": 4,
- "fixed_count": 57,
+ "already_ok": 61,
+ "fixed_count": 30,
  "fixed_list": [
-  "factum",
-  "inv-automat",
-  "singulyar",
-  "rtynbirf.github.io",
-  "revo",
-  "yazyk-skvoz-epohi",
-  "ruvson",
-  "uace-pml",
-  "runtime-protocol",
-  "polymat-hive",
-  "uace-polymat",
-  "ruvson-rse2",
-  "neutral-browser",
-  "rent-mechanism-q43",
-  "polymath-gen",
-  "rumu",
-  "relomat",
-  "karaoke-dream",
-  "polymath-tools-atlas",
-  "release-vault",
-  "repo-doctrine",
-  "polimat-hub",
-  "noosetka",
-  "domovoy",
-  "repo-seed",
-  "meta-layer-kit",
-  "polymath-atlas",
-  "polimat-task174",
-  "polymath-os",
-  "polymath-core",
-  "polymath-stckg-core",
-  "os-forge",
-  "svobodny-dom",
-  "polymath-multiagent",
-  "lean-canon",
-  "combain-v2",
-  "lfs-core",
-  "nous",
-  "mirror-vault",
-  "edinyy-svod",
-  "khozyain",
-  "ekonomika",
-  "index",
-  "meta",
-  "cell-rs",
-  "github-runbook",
-  "cell65-host",
-  "linguistic-code",
-  "domovoy-tweaker",
-  "code",
-  "domovenok",
-  "dogovor",
-  "POLYMATH-ATLAS-GESTALT-CANON",
-  "agryp",
-  "ekspozicii",
-  "lex-domus",
-  "disciplina-myshleniya"
+  "rtynbirf",
+  ".github",
+  "genesis-v05",
+  "H-PE11-PHOENIX",
+  "windows-chronicle",
+  "web-evolution-1991-2026",
+  "uace",
+  "ruvson-lyrics",
+  "singulyar-llm",
+  "universal-agent",
+  "voice-atlas-llm",
+  "task-graph-propagator",
+  "red-thread-debt-audit",
+  "polymath-atlas-v107",
+  "nemoy-svidetel",
+  "pid-integrity",
+  "phoenix-engine",
+  "github-doctrine",
+  "language-through-the-ages",
+  "hologram",
+  "global-practice-atlas",
+  "free-man",
+  "kb",
+  "assembly-protocol",
+  "cell-swarm",
+  "global-video-platforms-registry",
+  "invariant-manifest",
+  "domovoy-ritual",
+  "commons",
+  "markitdown"
  ],
  "absent": [
   "door-zero"
  ],
- "fails": [
-  {
-   "repo": "windows-chronicle",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "rtynbirf",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "web-evolution-1991-2026",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "uace",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "ruvson-lyrics",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "singulyar-llm",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "universal-agent",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "voice-atlas-llm",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "task-graph-propagator",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "red-thread-debt-audit",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "polymath-atlas-v107",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "nemoy-svidetel",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "pid-integrity",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "phoenix-engine",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "github-doctrine",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "language-through-the-ages",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "hologram",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "global-practice-atlas",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "free-man",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "kb",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "assembly-protocol",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "cell-swarm",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "global-video-platforms-registry",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "invariant-manifest",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": ".github",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "domovoy-ritual",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "H-PE11-PHOENIX",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "commons",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "markitdown",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  },
-  {
-   "repo": "genesis-v05",
-   "code": "fail_403",
-   "err": "HTTP Error 403: Forbidden"
-  }
- ]
+ "fails": []
 }

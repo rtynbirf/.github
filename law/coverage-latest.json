@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-19T10:07:18Z",
+  "generated_at": "2026-12-20T10:18:58Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -383,7 +383,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "ffbe67f9db91d96ebf4a5931a6f0b87cdf6e324c",
+      "agents_sha": "2d95cda46b7d3e8282216af81ac4b89b3435705f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1283,7 +1283,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "f8f98d82409dabb728ac96f1275b7b5c67030881",
+      "agents_sha": "92f4aac036c26e9c7be498d3db319e9a2e411322",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -1435,7 +1435,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "aad2f45c9cd90325a807cb30e63092053981f499",
+      "agents_sha": "f13ffb608b4f6ce9d980b3c9f9158af882554d58",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",

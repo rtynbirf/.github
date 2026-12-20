@@ -1,102 +1,224 @@
 {
  "guard": "ГОЛОГРАММА-ДОКТОР",
- "generated_at": "2026-12-20T15:30:20Z",
+ "generated_at": "2026-12-20T19:44:08Z",
  "token_mode": "ACCOUNT_TOKEN (аутентифицированный срез)",
  "law": "класс, не симптом: генератор вне контура — дом самолечится каждый тик",
- "repos_total": 91,
- "shards_present": 90,
+ "repos_total": 92,
+ "shards_present": 91,
  "already_ok": 4,
- "fixed_count": 86,
+ "fixed_count": 57,
  "fixed_list": [
   "factum",
+  "inv-automat",
   "singulyar",
-  ".github",
-  "index",
-  "rtynbirf",
-  "genesis-v05",
-  "lex-domus",
+  "rtynbirf.github.io",
   "revo",
+  "yazyk-skvoz-epohi",
+  "ruvson",
+  "uace-pml",
+  "runtime-protocol",
+  "polymat-hive",
+  "uace-polymat",
+  "ruvson-rse2",
+  "neutral-browser",
+  "rent-mechanism-q43",
+  "polymath-gen",
+  "rumu",
+  "relomat",
+  "karaoke-dream",
+  "polymath-tools-atlas",
+  "release-vault",
+  "repo-doctrine",
   "polimat-hub",
   "noosetka",
-  "H-PE11-PHOENIX",
-  "inv-automat",
-  "polymath-gen",
-  "meta",
-  "dogovor",
-  "ekonomika",
-  "nemoy-svidetel",
-  "runtime-protocol",
-  "global-practice-atlas",
-  "ruvson",
-  "lfs-core",
-  "cell-swarm",
-  "relomat",
-  "domovoy-tweaker",
-  "kb",
-  "polymath-core",
-  "code",
-  "polymat-hive",
-  "repo-doctrine",
-  "repo-seed",
-  "cell65-host",
-  "edinyy-svod",
-  "phoenix-engine",
-  "neutral-browser",
-  "voice-atlas-llm",
-  "invariant-manifest",
-  "ekspozicii",
-  "agryp",
-  "combain-v2",
-  "hologram",
-  "cell-rs",
-  "polymath-os",
-  "ruvson-lyrics",
-  "meta-layer-kit",
-  "release-vault",
-  "github-doctrine",
-  "rtynbirf.github.io",
-  "lean-canon",
-  "free-man",
-  "uace",
   "domovoy",
-  "assembly-protocol",
-  "khozyain",
-  "karaoke-dream",
-  "mirror-vault",
-  "uace-polymat",
-  "windows-chronicle",
-  "rent-mechanism-q43",
-  "polymath-multiagent",
-  "polymath-stckg-core",
-  "red-thread-debt-audit",
-  "task-graph-propagator",
-  "universal-agent",
-  "yazyk-skvoz-epohi",
-  "polymath-tools-atlas",
-  "singulyar-llm",
-  "ruvson-rse2",
-  "polymath-atlas-v107",
-  "polimat-task174",
+  "repo-seed",
+  "meta-layer-kit",
   "polymath-atlas",
-  "web-evolution-1991-2026",
+  "polimat-task174",
+  "polymath-os",
+  "polymath-core",
+  "polymath-stckg-core",
   "os-forge",
-  "uace-pml",
-  "rumu",
   "svobodny-dom",
+  "polymath-multiagent",
+  "lean-canon",
+  "combain-v2",
+  "lfs-core",
   "nous",
+  "mirror-vault",
+  "edinyy-svod",
+  "khozyain",
+  "ekonomika",
+  "index",
+  "meta",
+  "cell-rs",
   "github-runbook",
-  "commons",
-  "domovoy-ritual",
-  "global-video-platforms-registry",
-  "language-through-the-ages",
-  "domovenok",
+  "cell65-host",
   "linguistic-code",
+  "domovoy-tweaker",
+  "code",
+  "domovenok",
+  "dogovor",
   "POLYMATH-ATLAS-GESTALT-CANON",
-  "markitdown",
+  "agryp",
+  "ekspozicii",
+  "lex-domus",
   "disciplina-myshleniya"
  ],
  "absent": [
   "door-zero"
  ],
- "fails": []
+ "fails": [
+  {
+   "repo": "windows-chronicle",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "rtynbirf",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "web-evolution-1991-2026",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "uace",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "ruvson-lyrics",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "singulyar-llm",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "universal-agent",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "voice-atlas-llm",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "task-graph-propagator",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "red-thread-debt-audit",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "polymath-atlas-v107",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "nemoy-svidetel",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "pid-integrity",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "phoenix-engine",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "github-doctrine",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "language-through-the-ages",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "hologram",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "global-practice-atlas",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "free-man",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "kb",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "assembly-protocol",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "cell-swarm",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "global-video-platforms-registry",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "invariant-manifest",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": ".github",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "domovoy-ritual",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "H-PE11-PHOENIX",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "commons",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "markitdown",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  },
+  {
+   "repo": "genesis-v05",
+   "code": "fail_403",
+   "err": "HTTP Error 403: Forbidden"
+  }
+ ]
 }

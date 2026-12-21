@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-20T10:18:58Z",
+  "generated_at": "2026-12-21T11:56:11Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 91,
-    "live": 91,
+    "repos_total": 92,
+    "live": 92,
     "archived": 0,
     "ref_covered": 91,
     "block_covered": 82,
-    "no_reference": 0,
+    "no_reference": 1,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "91/91",
-    "block": "82/91"
+    "reference": "91/92",
+    "block": "82/92"
   },
   "exceptions": [],
   "repos": [
@@ -922,6 +922,19 @@
       "reason": "ссылка на закон + канонический блок"
     },
     {
+      "repo": "rtynbirf/pid-integrity",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "08ee2274dd2d0f4acb928946f1d26061fb4a57e7",
+      "ref_needles": [],
+      "block": false,
+      "covered_ref": false,
+      "state": "NO_REFERENCE",
+      "reason": "AGENTS.md живого репо не ссылается на закон"
+    },
+    {
       "repo": "rtynbirf/polimat-hub",
       "branch": "main",
       "archived": false,
@@ -1233,7 +1246,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "9db0f3c275bdf338ef80e7e9a607054f73f53728",
+      "agents_sha": "07b64c5b70aebcd053b4d9f886c7787aeaa3e279",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"
@@ -1568,17 +1581,24 @@
   "cross_check": {
     "mode": "public-listing+raw",
     "status": "MATCH",
-    "total": 91,
-    "live": 91,
+    "total": 92,
+    "live": 92,
     "ref_covered": 91,
     "block_covered": 82,
     "census_ref_covered": 91,
     "census_block_covered": 82,
     "reason": "независимый канал согласен с переписью"
   },
-  "verdict": "CLEAN",
-  "drift_events": [],
+  "verdict": "DRIFT",
+  "drift_events": [
+    {
+      "type": "UNCOVERED_NEW",
+      "repo": "rtynbirf/pid-integrity",
+      "detail": "новое живое репо без ссылки: NO_REFERENCE"
+    }
+  ],
   "sirena": {
-    "action": "none"
+    "action": "opened",
+    "issue": 61
   }
 }

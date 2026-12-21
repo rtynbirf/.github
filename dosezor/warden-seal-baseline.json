@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-20T13:23:17.089499+00:00",
+ "generated": "2026-12-21T16:54:30.937470+00:00",
  "sealed": [],
  "live": [
   ".github",
@@ -54,6 +54,7 @@
   "nous",
   "os-forge",
   "phoenix-engine",
+  "pid-integrity",
   "polimat-hub",
   "polimat-task174",
   "polymat-hive",

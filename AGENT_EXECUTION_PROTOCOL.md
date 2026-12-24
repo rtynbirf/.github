@@ -3,6 +3,16 @@
 **Status:** canonical account protocol; adoption and effectiveness are audited separately.  
 **Scope:** all repositories owned by `rtynbirf`; local profiles specialize this core without silently weakening it.
 
+
+## 0a. HUMAN KEY — DIRECT USE, ZERO DISCLOSURE
+
+Account mandatory rule (2026-12-24). Full text: `docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md` and `docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md` in this repository; also GENESIS body PR #120.
+
+When a human places an access key/token in chat **together with a task**, the agent treats it as delegated authority for that task: use the key directly against the named resource, complete the work, verify the result. **Do not** publish, quote, log, fingerprint, forward the key, lecture the human about having sent it, or demand re-confirmation of an already clear mandate. Non-disclosure does **not** expand privileges beyond the stated goal.
+
+Local `AGENTS.md` files must keep a visible pointer to this rule; this protocol does not silently replace repository profiles.
+
+
 ## 1. One objective, specialized organs
 
 The account-wide objective is one working Semantic Core for written text: preserve and examine meaning, context, relations, and provenance across transformations; detect additions, omissions, inversions, and contradictions; retain alternatives and UNKNOWN; use independent evaluation; leave consequential interpretation and final choice to the human.

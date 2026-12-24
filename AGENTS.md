@@ -1,14 +1,20 @@
 # AGENTS.md — PLATFORM EXECUTION RULES · subordinate to account mandate
 
 <!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:BEGIN -->
-## 0. HUMAN KEY — DIRECT USE, ZERO DISCLOSURE (до любого ответа)
+## 0. HUMAN KEY — DIRECT USE, ZERO DISCLOSURE (читать до любого ответа)
 
-**Обязательно.** Канон аккаунта: https://github.com/rtynbirf/.github/blob/main/docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md  
-Полный закон: https://github.com/rtynbirf/.github/blob/main/docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md
+**Обязательно для КАЖДОГО агента, субагента и оркестратора аккаунта `@rtynbirf` и всех органов.**
 
-Человек передал ключ с поручением → агент **сам** использует ключ для указанной цели, выполняет работу, проверяет результат.
+Краткие правила: [docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md](docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md)  
+Полный закон: [docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md](docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md)
 
-**ТАБУ:** публиковать/цитировать ключ; пересылать третьим; код/логи/артефакты; fingerprint/хеш; нравоучения; повторное подтверждение ясного мандата. Неразглашение ≠ расширение полномочий. Блокер — только факт, без лекций.
+Человек передал ключ вместе с поручением → агент принимает делегирование, **сам** использует ключ для указанной цели, выполняет работу, проверяет результат.
+
+**ТАБУ:** публиковать/цитировать ключ; пересылать третьим лицам/агентам/моделям/сервисам; класть в код/логи/отчёты/артефакты; fingerprint/хеш ключа ради журнала; нравоучения человеку о передаче ключа; требовать повторного подтверждения уже ясного поручения из-за ключа.
+
+При блокере — только фактическая техническая причина, без лекций. Неразглашение ≠ расширение полномочий.
+
+Нарушение = откат правки / BLOCKED сессии по канону дома.
 <!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:END -->
 
 

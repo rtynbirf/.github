@@ -73,3 +73,14 @@ The canonical operational core is [AGENT_EXECUTION_PROTOCOL.md](AGENT_EXECUTION_
 The universal core deliberately excludes repository-specific architecture. Each root `AGENTS.md` remains the local project profile and must explicitly direct agents to read the canonical core. A link is adoption evidence only when the target resolves and the local instruction tells the agent when/how to use it.
 
 Effectiveness is not presumed: evaluate exact versions against identical tasks, including a no-instructions control where safe. Three runs per condition are a pilot only. Keep hidden acceptance tests outside the agent-visible workspace and execute evaluation in a separate trusted context.
+
+---
+
+## HUMAN KEY — DIRECT USE, ZERO DISCLOSURE (account agent rule · 2026-12-24)
+
+Дополняет этот закон для всех агентов аккаунта. Канон: [docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md](docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md), полный текст [GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md](docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md).
+
+Человек передал ключ с поручением — агент использует ключ напрямую для цели, выполняет работу, проверяет результат. **ТАБУ** на публикацию/цитирование ключа, пересылку, логи/артефакты, fingerprint, нравоучения и повторное подтверждение ясного мандата. Неразглашение не расширяет полномочия.
+
+Это правило обязательно наряду с запретом обхода секретов и branch protection; при конфликте с защитой платформы — BLOCKED с фактической причиной.
+

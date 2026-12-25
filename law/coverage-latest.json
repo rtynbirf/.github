@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-24T20:42:52Z",
+  "generated_at": "2026-12-25T11:37:16Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -1580,8 +1580,14 @@
   ],
   "cross_check": {
     "mode": "public-listing+raw",
-    "status": "UNKNOWN",
-    "reason": "raw-канал: 39 AGENTS.md недоступны — сверка неполна, не красный"
+    "status": "MATCH",
+    "total": 92,
+    "live": 92,
+    "ref_covered": 91,
+    "block_covered": 82,
+    "census_ref_covered": 91,
+    "census_block_covered": 82,
+    "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
   "drift_events": [],

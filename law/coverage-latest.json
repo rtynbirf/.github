@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-26T11:02:33Z",
+  "generated_at": "2026-12-27T11:14:09Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 92,
-    "live": 92,
+    "repos_total": 93,
+    "live": 93,
     "archived": 0,
-    "ref_covered": 91,
-    "block_covered": 82,
+    "ref_covered": 92,
+    "block_covered": 83,
     "no_reference": 1,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "91/92",
-    "block": "82/92"
+    "reference": "92/93",
+    "block": "83/93"
   },
   "exceptions": [],
   "repos": [
@@ -1122,6 +1122,22 @@
       "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
     },
     {
+      "repo": "rtynbirf/protochelovek",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "e6e4a1bafc8f2238a042ccdd71e9d3b15259d5cb",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
+    },
+    {
       "repo": "rtynbirf/red-thread-debt-audit",
       "branch": "main",
       "archived": false,
@@ -1581,16 +1597,22 @@
   "cross_check": {
     "mode": "public-listing+raw",
     "status": "MATCH",
-    "total": 92,
-    "live": 92,
-    "ref_covered": 91,
-    "block_covered": 82,
-    "census_ref_covered": 91,
-    "census_block_covered": 82,
+    "total": 93,
+    "live": 93,
+    "ref_covered": 92,
+    "block_covered": 83,
+    "census_ref_covered": 92,
+    "census_block_covered": 83,
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": [],
+  "drift_events": [
+    {
+      "type": "COVERED_NEW",
+      "repo": "rtynbirf/protochelovek",
+      "detail": "новое живое репо с ссылкой на закон"
+    }
+  ],
   "sirena": {
     "action": "none"
   }

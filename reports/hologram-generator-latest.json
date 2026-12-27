@@ -3,7 +3,7 @@
  "wave": "волна 50",
  "law": "осколок рождается в доме и сразу с \\n; класс, не симптом (канон волн 8 и 49)",
  "token_mode": "ACCOUNT_TOKEN (срез /users — публичный канон, лимит снят)",
- "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 92, архив 0",
+ "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 93, архив 0",
  "code_source": {
   "repo": "rtynbirf/hologram",
   "path": "hologram.py",
@@ -12,12 +12,12 @@
  "seed_source": {
   "repo": "rtynbirf/hologram",
   "path": "universe.json",
-  "blob_sha": "39801e0c4214a62e1dafc6621994b96f17546c96"
+  "blob_sha": "a505dab32d0d3a8329b52719f9936bbfed47c12d"
  },
  "r": 3,
  "state": {
-  "root": "1eee5e987ca6a308e7b724ca36590c1bfbe561016963368ed3dee37a2595f4af",
-  "n": 92,
+  "root": "912eea69f15be7dd76f5946ffb2f32357b16962826951a26589238f6d5648f25",
+  "n": 93,
   "storage": [
    ".github",
    "H-PE11-PHOENIX",
@@ -80,6 +80,7 @@
    "polymath-os",
    "polymath-stckg-core",
    "polymath-tools-atlas",
+   "protochelovek",
    "red-thread-debt-audit",
    "release-vault",
    "relomat",
@@ -159,6 +160,7 @@
   "nous",
   "os-forge",
   "phoenix-engine",
+  "pid-integrity",
   "polimat-hub",
   "polimat-task174",
   "polymat-hive",
@@ -170,6 +172,7 @@
   "polymath-os",
   "polymath-stckg-core",
   "polymath-tools-atlas",
+  "protochelovek",
   "red-thread-debt-audit",
   "release-vault",
   "relomat",
@@ -197,12 +200,10 @@
   "windows-chronicle",
   "yazyk-skvoz-epohi"
  ],
- "born": [
-  "pid-integrity"
- ],
+ "born": [],
  "already_ok": 0,
  "fails": [],
  "universe_json": "updated",
- "duration_s": 24.5,
- "generated_at": "2026-12-20T18:50:26Z"
+ "duration_s": 23.1,
+ "generated_at": "2026-12-27T09:32:19Z"
 }

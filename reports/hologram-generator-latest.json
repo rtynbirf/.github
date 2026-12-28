@@ -3,7 +3,7 @@
  "wave": "волна 50",
  "law": "осколок рождается в доме и сразу с \\n; класс, не симптом (канон волн 8 и 49)",
  "token_mode": "ACCOUNT_TOKEN (срез /users — публичный канон, лимит снят)",
- "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 93, архив 0",
+ "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 94, архив 0",
  "code_source": {
   "repo": "rtynbirf/hologram",
   "path": "hologram.py",
@@ -12,12 +12,12 @@
  "seed_source": {
   "repo": "rtynbirf/hologram",
   "path": "universe.json",
-  "blob_sha": "a505dab32d0d3a8329b52719f9936bbfed47c12d"
+  "blob_sha": "58991edf5702e1f56e6a1c3760c231e60e543f1d"
  },
  "r": 3,
  "state": {
-  "root": "912eea69f15be7dd76f5946ffb2f32357b16962826951a26589238f6d5648f25",
-  "n": 93,
+  "root": "7df9630af50f1d6e01424d412778bc59ee9e241128768d0546c2699d2a032dfc",
+  "n": 94,
   "storage": [
    ".github",
    "H-PE11-PHOENIX",
@@ -106,6 +106,7 @@
    "voice-atlas-llm",
    "web-evolution-1991-2026",
    "windows-chronicle",
+   "witness-protocol",
    "yazyk-skvoz-epohi"
   ]
  },
@@ -198,12 +199,13 @@
   "voice-atlas-llm",
   "web-evolution-1991-2026",
   "windows-chronicle",
+  "witness-protocol",
   "yazyk-skvoz-epohi"
  ],
  "born": [],
  "already_ok": 0,
  "fails": [],
  "universe_json": "updated",
- "duration_s": 23.1,
- "generated_at": "2026-12-27T09:32:19Z"
+ "duration_s": 22.7,
+ "generated_at": "2026-12-28T18:58:53Z"
 }

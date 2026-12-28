@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-27T11:14:09Z",
+  "generated_at": "2026-12-28T13:17:31Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 93,
-    "live": 93,
+    "repos_total": 94,
+    "live": 94,
     "archived": 0,
-    "ref_covered": 92,
-    "block_covered": 83,
+    "ref_covered": 93,
+    "block_covered": 84,
     "no_reference": 1,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "92/93",
-    "block": "83/93"
+    "reference": "93/94",
+    "block": "84/94"
   },
   "exceptions": [],
   "repos": [
@@ -1577,6 +1577,23 @@
       "reason": "ссылка на закон + канонический блок"
     },
     {
+      "repo": "rtynbirf/witness-protocol",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "c685c81667b0f06df7d5be675bcbc711a7acc974",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "закон завершённого результата"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
+    },
+    {
       "repo": "rtynbirf/yazyk-skvoz-epohi",
       "branch": "main",
       "archived": false,
@@ -1597,19 +1614,19 @@
   "cross_check": {
     "mode": "public-listing+raw",
     "status": "MATCH",
-    "total": 93,
-    "live": 93,
-    "ref_covered": 92,
-    "block_covered": 83,
-    "census_ref_covered": 92,
-    "census_block_covered": 83,
+    "total": 94,
+    "live": 94,
+    "ref_covered": 93,
+    "block_covered": 84,
+    "census_ref_covered": 93,
+    "census_block_covered": 84,
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
   "drift_events": [
     {
       "type": "COVERED_NEW",
-      "repo": "rtynbirf/protochelovek",
+      "repo": "rtynbirf/witness-protocol",
       "detail": "новое живое репо с ссылкой на закон"
     }
   ],

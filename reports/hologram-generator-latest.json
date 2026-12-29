@@ -3,7 +3,7 @@
  "wave": "волна 50",
  "law": "осколок рождается в доме и сразу с \\n; класс, не симптом (канон волн 8 и 49)",
  "token_mode": "ACCOUNT_TOKEN (срез /users — публичный канон, лимит снят)",
- "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 94, архив 0",
+ "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 95, архив 0",
  "code_source": {
   "repo": "rtynbirf/hologram",
   "path": "hologram.py",
@@ -12,12 +12,12 @@
  "seed_source": {
   "repo": "rtynbirf/hologram",
   "path": "universe.json",
-  "blob_sha": "58991edf5702e1f56e6a1c3760c231e60e543f1d"
+  "blob_sha": "45393a96bd6370f20ea6dcd3592334cfea8c8ccd"
  },
  "r": 3,
  "state": {
-  "root": "7df9630af50f1d6e01424d412778bc59ee9e241128768d0546c2699d2a032dfc",
-  "n": 94,
+  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
+  "n": 95,
   "storage": [
    ".github",
    "H-PE11-PHOENIX",
@@ -53,6 +53,7 @@
    "karaoke-dream",
    "kb",
    "khozyain",
+   "khozyain-mirror",
    "language-through-the-ages",
    "lean-canon",
    "lex-domus",
@@ -134,7 +135,6 @@
   "ekspozicii",
   "factum",
   "free-man",
-  "genesis-v05",
   "github-doctrine",
   "github-runbook",
   "global-practice-atlas",
@@ -146,6 +146,7 @@
   "karaoke-dream",
   "kb",
   "khozyain",
+  "khozyain-mirror",
   "language-through-the-ages",
   "lean-canon",
   "lex-domus",
@@ -204,8 +205,14 @@
  ],
  "born": [],
  "already_ok": 0,
- "fails": [],
+ "fails": [
+  {
+   "repo": "genesis-v05",
+   "code": "put_409",
+   "err": "{\"message\":\"Repository rule violations found\\n\\nChanges must be made through a p"
+  }
+ ],
  "universe_json": "updated",
- "duration_s": 22.7,
- "generated_at": "2026-12-28T18:58:53Z"
+ "duration_s": 29.3,
+ "generated_at": "2026-12-29T23:33:06Z"
 }

@@ -21,3 +21,8 @@
 Если действие блокируется полномочиями или защитой платформы, зафиксировать точный BLOCKER. Не имитировать завершение.
 
 Канонический закон: https://github.com/rtynbirf/.github/blob/main/REPOSITORY_LAW.md
+
+## HUMAN KEY — DIRECT USE, ZERO DISCLOSURE
+
+Агенты и исполнители: при передаче человеком ключа/токена вместе с поручением — прямое использование для указанной цели, без публикации, логов, fingerprint, пересылки и нравоучений. Канон: https://github.com/rtynbirf/.github/blob/main/docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md
+

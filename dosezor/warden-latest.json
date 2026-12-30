@@ -1,14 +1,14 @@
 {
- "generated": "2026-12-29T15:48:27.924082+00:00",
- "run_id": "52556331932",
- "run_url": "https://github.com/rtynbirf/.github/actions/runs/52556331932",
+ "generated": "2026-12-30T15:13:54.621504+00:00",
+ "run_id": "52778225448",
+ "run_url": "https://github.com/rtynbirf/.github/actions/runs/52778225448",
  "mode": "schedule",
  "verdict": "🟢 КАНОН, ПЕЧАТЬ И СНИМКИ ЗДОРОВЫ",
  "alarms": [],
  "seal": {
   "sealed": 0,
-  "live": 93,
-  "note": "сверено с baseline от 2026-12-28",
+  "live": 94,
+  "note": "сверено с baseline от 2026-12-29",
   "diff": {
    "unsealed": [],
    "newly_sealed": []
@@ -28,7 +28,7 @@
  "snapshots": {
   "account-sentinel-latest.json": {
    "generated": "2026-12-28T17:10:16.791713+00:00",
-   "age_days": 0.94
+   "age_days": 1.92
   }
  },
  "registry10_footprints": {

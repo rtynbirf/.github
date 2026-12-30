@@ -123,6 +123,11 @@
   }
  ],
  "universe_json": "already_ok",
+<<<<<<< Updated upstream
  "duration_s": 19.7,
  "generated_at": "2026-12-30T03:44:22Z"
+=======
+ "duration_s": 21.3,
+ "generated_at": "2026-12-30T08:33:38Z"
+>>>>>>> Stashed changes
 }

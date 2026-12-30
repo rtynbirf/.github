@@ -1,8 +1,6 @@
 name: protocol source gates
 on:
-  push:
-    branches: [feat/protocol-source-of-truth]
-    paths: ["protocol/**", "tests/test_protocol_gates.py", ".github/workflows/protocol-source-gates.yml"]
+  workflow_dispatch:
   pull_request:
     paths: ["protocol/**", "tests/test_protocol_gates.py", ".github/workflows/protocol-source-gates.yml"]
 permissions:

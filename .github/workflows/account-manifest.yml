@@ -1,0 +1,38 @@
+name: ACCOUNT/1 · каталог организма
+# Единый машинный каталог: один файл = весь аккаунт (канон «АККАУНТ=API без
+# адаптеров вендоров»: любой клиент на любом транспорте читает организм из
+# голого клона). Мерkle-корень делает дрейф состава видимым явно.
+on:
+  schedule:
+    - cron: '17 3 * * *'   # ежедневно: каталог обязан быть свежим
+  workflow_dispatch: {}
+permissions:
+  contents: write          # только коммит ACCOUNT.json при изменении
+concurrency:
+  group: account-manifest
+  cancel-in-progress: true
+jobs:
+  build-verify-commit:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (W8)
+      - name: Сборка каталога из живого API
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/account_manifest.py build --out ACCOUNT.json
+      - name: Свежесть = совпадение с живым API (пересборка в память)
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/account_manifest.py verify --out ACCOUNT.json
+      - name: Коммит при изменении (живой счётчик, не ручная правка)
+        run: |
+          if [ -n "$(git status --porcelain ACCOUNT.json)" ]; then
+            git config user.name "account-keeper"
+            git config user.email "account-keeper@users.noreply.github.com"
+            git add ACCOUNT.json
+            git commit -m "[account/1] каталог пересобран: живой API (мерkle-корень в файле)"
+            git push
+          else
+            echo "каталог свеж — коммита нет"
+          fi

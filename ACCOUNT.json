@@ -1,0 +1,1556 @@
+{
+ "generated_at": "2026-12-30T12:58:29Z",
+ "merkle_algorithm": "sha256(canonical_entry) per repo -> sha256(concat sorted)",
+ "merkle_root": "9daf4c8fe9558f34f521d9f8f8b0d6bd37dcfb37334c66a2d47f7e0dce657deb",
+ "owner": "rtynbirf",
+ "repositories": [
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": ".github",
+   "topics": [
+    "community-health",
+    "github-meta",
+    "org-profile",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "H-PE11-PHOENIX",
+   "topics": [
+    "build-automation",
+    "ops-log",
+    "pid1",
+    "powershell",
+    "windows",
+    "winpe"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Lean",
+   "license": "MIT",
+   "name": "POLYMATH-ATLAS-GESTALT-CANON",
+   "topics": [
+    "atlas",
+    "lean",
+    "pid1",
+    "polymath"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "agryp",
+   "topics": [
+    "agents",
+    "automation",
+    "pid1",
+    "supervisor"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "assembly-protocol",
+   "topics": [
+    "build-automation",
+    "pid1",
+    "protocol",
+    "python",
+    "verification"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "cell-rs",
+   "topics": [
+    "fault-tolerance",
+    "pid1",
+    "python",
+    "rust",
+    "sha256",
+    "swarm-cell"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "cell-swarm",
+   "topics": [
+    "emergent-architecture",
+    "fault-tolerance",
+    "multi-agent-systems",
+    "pid1",
+    "python",
+    "self-healing",
+    "swarm"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "cell65-host",
+   "topics": [
+    "anticensorship",
+    "chrome-extension",
+    "declarative-net-request",
+    "manifest-v3",
+    "pac-proxy",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "code",
+   "topics": [
+    "code",
+    "executable",
+    "pid1",
+    "scripts",
+    "tools"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "combain-v2",
+   "topics": [
+    "chat",
+    "messenger",
+    "pid1",
+    "self-hosted"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "commons",
+   "topics": [
+    "event-sourcing",
+    "genome",
+    "mcp",
+    "open-source",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "disciplina-myshleniya",
+   "topics": [
+    "automaton",
+    "discipline-of-thought",
+    "finite-state-machine",
+    "pid1",
+    "polimat",
+    "state-machine"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "dogovor",
+   "topics": [
+    "agent-governance",
+    "doctrine",
+    "governance",
+    "pid1",
+    "ssot"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "TypeScript",
+   "license": "MIT",
+   "name": "domovenok",
+   "topics": [
+    "dashboard",
+    "home-automation",
+    "nextjs",
+    "pid1",
+    "prisma",
+    "typescript"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "PowerShell",
+   "license": "MIT",
+   "name": "domovoy",
+   "topics": [
+    "book",
+    "domovoy",
+    "folklore",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "domovoy-ritual",
+   "topics": [
+    "discipline",
+    "finite-state-machine",
+    "home-automation",
+    "pid1",
+    "python",
+    "ritual"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "PowerShell",
+   "license": "MIT",
+   "name": "domovoy-tweaker",
+   "topics": [
+    "drift-detection",
+    "ledger",
+    "pid1",
+    "powershell",
+    "system-tuning",
+    "tweaker",
+    "windows"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "door-zero",
+   "topics": [
+    "api-guard",
+    "digital-sovereignty",
+    "http",
+    "http-api",
+    "minimalism",
+    "pid1",
+    "shell",
+    "sovereignty",
+    "zero-trust"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "edinyy-svod",
+   "topics": [
+    "book",
+    "constitution",
+    "doctrine",
+    "pid1",
+    "polymat",
+    "revo",
+    "svod"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "ekonomika",
+   "topics": [
+    "book",
+    "doctrine",
+    "economics",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "ekspozicii",
+   "topics": [
+    "book",
+    "doctrine",
+    "exposition",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "factum",
+   "topics": [
+    "alife",
+    "emergence",
+    "fsm",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "fond-host",
+   "topics": [
+    "cors",
+    "fond-host",
+    "minus-fund",
+    "pages",
+    "pid1",
+    "static-host"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "free-man",
+   "topics": [
+    "adblocker",
+    "chrome-extension",
+    "declarative-net-request",
+    "digital-sovereignty",
+    "local-first",
+    "manifest-v3",
+    "no-telemetry",
+    "pid1",
+    "privacy",
+    "self-defense",
+    "tracker-blocker"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "genesis-v05",
+   "topics": [
+    "audit",
+    "fail-closed",
+    "fixed-point",
+    "genesis",
+    "knaster-tarski",
+    "ledger",
+    "meta-operator",
+    "pid1",
+    "polymath",
+    "python",
+    "witness"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "github-doctrine",
+   "topics": [
+    "book",
+    "ci-cd",
+    "doctrine",
+    "github",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "github-runbook",
+   "topics": [
+    "best-practices",
+    "branch-protection",
+    "devops",
+    "github",
+    "pid1",
+    "python",
+    "runbook"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "global-practice-atlas",
+   "topics": [
+    "curated-catalog",
+    "data-audit",
+    "finite-state-machine",
+    "knowledge-graph",
+    "pid1",
+    "practice-atlas",
+    "python",
+    "typed-relations"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "global-video-platforms-registry",
+   "topics": [
+    "csv",
+    "dataset",
+    "open-data",
+    "pid1",
+    "python",
+    "registry",
+    "video-platforms"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "hologram",
+   "topics": [
+    "data-integrity",
+    "erasure-coding",
+    "merkle-tree",
+    "pid1",
+    "python",
+    "reed-solomon",
+    "sharding"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "index",
+   "topics": [
+    "hub",
+    "pid1",
+    "polymat",
+    "projects-registry",
+    "ssot"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "inv-automat",
+   "topics": [
+    "automaton",
+    "counter",
+    "pid1",
+    "polimat",
+    "state-machine"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "invariant-manifest",
+   "topics": [
+    "deterministic",
+    "fork3",
+    "hash-chain",
+    "invariant",
+    "manifest",
+    "mechanical-judge",
+    "mutation-testing",
+    "pid1",
+    "python",
+    "semantic-judge",
+    "stdlib-only"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "karaoke-dream",
+   "topics": [
+    "javascript",
+    "karaoke",
+    "music",
+    "pid1",
+    "real-time",
+    "webaudio"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "karta",
+   "topics": [
+    "account-map",
+    "karta",
+    "pid1",
+    "projects",
+    "registry",
+    "ssot"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "kb",
+   "topics": [
+    "documentation",
+    "kb",
+    "knowledge-base",
+    "pid1",
+    "reference"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "khozyain",
+   "topics": [
+    "ci",
+    "github-automation",
+    "governance",
+    "pid1",
+    "python",
+    "state-machine"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": false,
+   "language": "Python",
+   "license": "MIT",
+   "name": "khozyain-mirror",
+   "topics": [
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "CC-BY-4.0",
+   "name": "language-through-the-ages",
+   "topics": [
+    "exposition",
+    "history",
+    "html",
+    "linguistics",
+    "pid1",
+    "typography"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Lean",
+   "license": "MIT",
+   "name": "lean-canon",
+   "topics": [
+    "book",
+    "canon",
+    "formal-methods",
+    "lean",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "lex-domus",
+   "topics": [
+    "append-only",
+    "claim-evidence",
+    "hash-chain",
+    "house-law",
+    "ledger",
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "lex-naturae",
+   "topics": [
+    "audit",
+    "bom-tolerant",
+    "claim-verification",
+    "csv",
+    "evidence-ledger",
+    "lex-naturae",
+    "machine-verifiable",
+    "pid1",
+    "python",
+    "scientific-integrity",
+    "sha256"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "lfs-core",
+   "topics": [
+    "agent-infrastructure",
+    "audit",
+    "pid1",
+    "python",
+    "testing"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "linguistic-code",
+   "topics": [
+    "language",
+    "manifesto",
+    "philosophy",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "markitdown",
+   "topics": [
+    "document-conversion",
+    "docx",
+    "lab-cell",
+    "markdown",
+    "pdf",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "meta",
+   "topics": [
+    "automation",
+    "ci-cd",
+    "drift-detection",
+    "github-actions",
+    "gitops",
+    "governance",
+    "meta-map",
+    "pid1",
+    "snapshot"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "meta-layer-kit",
+   "topics": [
+    "audit",
+    "automation",
+    "ci-cd",
+    "drift-detection",
+    "github-actions",
+    "gitops",
+    "governance",
+    "meta-layer",
+    "open-source",
+    "pid1",
+    "snapshot"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "mirror-vault",
+   "topics": [
+    "archive",
+    "backup",
+    "mirror",
+    "pid1",
+    "polimat",
+    "vault"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "nemoy-svidetel",
+   "topics": [
+    "branch-reconciliation",
+    "emergence",
+    "genesis-engine",
+    "nemoy-svidetel",
+    "pid1",
+    "provenance",
+    "python",
+    "witness"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Rust",
+   "license": "NOASSERTION",
+   "name": "neutral-browser",
+   "topics": [
+    "browser",
+    "neutral",
+    "pid1",
+    "privacy"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "noosetka",
+   "topics": [
+    "console",
+    "control-panel",
+    "dashboard",
+    "pid1",
+    "polytopy",
+    "worlds"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "nous",
+   "topics": [
+    "ai-agents",
+    "constitution",
+    "governance",
+    "manifesto",
+    "pid1",
+    "python",
+    "singularity"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "os-forge",
+   "topics": [
+    "automation",
+    "batch-file",
+    "pid1",
+    "shell",
+    "system-diagnostics",
+    "windows"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "phoenix-engine",
+   "topics": [
+    "atlas",
+    "github-pages",
+    "interactive",
+    "knowledge-graph",
+    "pid1",
+    "polimat",
+    "provenance",
+    "vanilla-js"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "pid-integrity",
+   "topics": [
+    "invariants",
+    "physics",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "polimat-hub",
+   "topics": [
+    "architecture",
+    "multi-agent",
+    "operations-log",
+    "orchestration",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "polimat-task174",
+   "topics": [
+    "audit",
+    "canon",
+    "pid1",
+    "python",
+    "sha256",
+    "verification"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymat-hive",
+   "topics": [
+    "ai-agents",
+    "automation",
+    "autonomous-agents",
+    "copilot",
+    "gguf",
+    "github-actions",
+    "llama-cpp",
+    "multi-agent",
+    "pid1",
+    "polymat",
+    "russian"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "polymath-atlas",
+   "topics": [
+    "atlas",
+    "audit",
+    "formal-verification",
+    "lean4",
+    "pid1",
+    "polymath"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymath-atlas-v107",
+   "topics": [
+    "atlas",
+    "lean",
+    "pid1",
+    "polymath"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymath-core",
+   "topics": [
+    "book",
+    "core",
+    "pid1",
+    "polymat"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymath-gen",
+   "topics": [
+    "ai-agent",
+    "automation",
+    "media-generation",
+    "pid1",
+    "polymath",
+    "prompt-engineering",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymath-multiagent",
+   "topics": [
+    "agent",
+    "pid1",
+    "polymath",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "polymath-os",
+   "topics": [
+    "bootstrap",
+    "linux-from-scratch",
+    "media",
+    "operating-system",
+    "pid1",
+    "polymath",
+    "python",
+    "sovereignty"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Lean",
+   "license": "MIT",
+   "name": "polymath-stckg-core",
+   "topics": [
+    "formal-verification",
+    "lean",
+    "lean4",
+    "pid1",
+    "polymath",
+    "theorem-proving"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "polymath-tools-atlas",
+   "topics": [
+    "atlas",
+    "html",
+    "pid1",
+    "polymath"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "protochelovek",
+   "topics": [
+    "pid1"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "red-thread-debt-audit",
+   "topics": [
+    "audit",
+    "debt",
+    "economics",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "release-vault",
+   "topics": [
+    "backup",
+    "encryption",
+    "pid1",
+    "releases",
+    "vault"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "NOASSERTION",
+   "name": "relomat",
+   "topics": [
+    "finite-state-machine",
+    "pid1",
+    "python",
+    "stdlib",
+    "typed-relations"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "rent-mechanism-q43",
+   "topics": [
+    "economics",
+    "invariants",
+    "mechanism-design",
+    "pid1",
+    "python",
+    "rent"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "repo-doctrine",
+   "topics": [
+    "best-practices",
+    "devops",
+    "doctrine",
+    "documentation",
+    "github",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "repo-seed",
+   "topics": [
+    "automation",
+    "boilerplate",
+    "github",
+    "pid1",
+    "template"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "revo",
+   "topics": [
+    "ai",
+    "layout",
+    "pid1",
+    "prototype",
+    "revo"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "rtynbirf",
+   "topics": [
+    "ai-agents",
+    "digital-sovereignty",
+    "hive",
+    "local-first",
+    "offline-first",
+    "pid1",
+    "polymat",
+    "profile",
+    "swarm"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "rtynbirf.github.io",
+   "topics": [
+    "homepage",
+    "karaoke",
+    "pid1",
+    "player"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "rumu",
+   "topics": [
+    "anime",
+    "autopilot",
+    "offline-first",
+    "p2p",
+    "pid1",
+    "pwa",
+    "russian",
+    "sovereign",
+    "streaming",
+    "webtorrent"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "runtime-protocol",
+   "topics": [
+    "dynamical-systems",
+    "pid1",
+    "protocol",
+    "python",
+    "simulation",
+    "swarm"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "ruvson",
+   "topics": [
+    "book",
+    "lyrics",
+    "pid1",
+    "ruvson"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "ruvson-lyrics",
+   "topics": [
+    "archive",
+    "javascript",
+    "lyrics",
+    "music",
+    "pid1",
+    "songwriting"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "ruvson-rse2",
+   "topics": [
+    "ai",
+    "music-generation",
+    "pid1",
+    "pipeline",
+    "python",
+    "songwriting"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "MIT",
+   "name": "singulyar",
+   "topics": [
+    "karaoke",
+    "offline",
+    "pid1",
+    "player",
+    "ruvson"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "singulyar-a0-audit",
+   "topics": [
+    "a0-standard",
+    "audit",
+    "bridge-valid",
+    "capabilities-removal",
+    "constitution",
+    "freeze-sha256",
+    "governed-transitions",
+    "independent-audit",
+    "package-valid",
+    "pid1",
+    "r4",
+    "rfc8785",
+    "singulyar"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "singulyar-llm",
+   "topics": [
+    "fine-tuning",
+    "gguf",
+    "llm",
+    "local-ai",
+    "pid1",
+    "python",
+    "qwen"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "svobodny-dom",
+   "topics": [
+    "autonomy",
+    "browser-extension",
+    "chrome",
+    "house",
+    "pid1",
+    "shield"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "Apache-2.0",
+   "name": "task-graph-propagator",
+   "topics": [
+    "graph-algorithms",
+    "pid1",
+    "python",
+    "semirings",
+    "task-scheduling"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "uace",
+   "topics": [
+    "book",
+    "doctrine",
+    "pid1",
+    "uace"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "uace-pml",
+   "topics": [
+    "archive",
+    "browser",
+    "chat-export",
+    "evidence",
+    "javascript",
+    "pid1",
+    "uace",
+    "userscript"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "JavaScript",
+   "license": "MIT",
+   "name": "uace-polymat",
+   "topics": [
+    "chrome-extension",
+    "cookies",
+    "javascript",
+    "mv3",
+    "pid1",
+    "privacy",
+    "uace",
+    "userscript"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "universal-agent",
+   "topics": [
+    "agent",
+    "ai-agent",
+    "architecture",
+    "autonomous-agents",
+    "llm",
+    "pid1",
+    "python"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "MIT",
+   "name": "voice-atlas-llm",
+   "topics": [
+    "atlas",
+    "llm",
+    "lora",
+    "pid1",
+    "python",
+    "speech",
+    "tts",
+    "voice-cloning"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "CC-BY-4.0",
+   "name": "web-evolution-1991-2026",
+   "topics": [
+    "accessibility",
+    "exposition",
+    "html",
+    "pid1",
+    "timeline",
+    "web-history"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "windows-chronicle",
+   "topics": [
+    "chronicle",
+    "history",
+    "microsoft",
+    "pid1",
+    "python",
+    "windows"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "Python",
+   "license": "CC-BY-4.0",
+   "name": "witness-protocol",
+   "topics": [
+    "acceptance",
+    "agent-system",
+    "evidence",
+    "integrity",
+    "json-schema",
+    "pid1",
+    "protocol",
+    "provenance",
+    "stdlib",
+    "verification",
+    "witness"
+   ]
+  },
+  {
+   "archived": false,
+   "default_branch": "main",
+   "has_issues": true,
+   "language": "HTML",
+   "license": "NOASSERTION",
+   "name": "yazyk-skvoz-epohi",
+   "topics": [
+    "essay",
+    "finite-state-machine",
+    "html",
+    "linguistics",
+    "pid1",
+    "russian",
+    "typography"
+   ]
+  }
+ ],
+ "repository_count": 95,
+ "schema": "account/1",
+ "verification": {
+  "command": "python3 scripts/account_manifest.py verify",
+  "note": "пересборка из живого API должна давать тот же merkle_root (состав/топики меняются — дрейф виден явно)"
+ }
+}

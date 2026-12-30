@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-24T20:42:52Z",
+  "generated_at": "2026-12-29T12:43:28Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 92,
-    "live": 92,
+    "repos_total": 94,
+    "live": 94,
     "archived": 0,
-    "ref_covered": 91,
-    "block_covered": 82,
+    "ref_covered": 93,
+    "block_covered": 84,
     "no_reference": 1,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "91/92",
-    "block": "82/92"
+    "reference": "93/94",
+    "block": "84/94"
   },
   "exceptions": [],
   "repos": [
@@ -1122,6 +1122,22 @@
       "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
     },
     {
+      "repo": "rtynbirf/protochelovek",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "e6e4a1bafc8f2238a042ccdd71e9d3b15259d5cb",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
+    },
+    {
       "repo": "rtynbirf/red-thread-debt-audit",
       "branch": "main",
       "archived": false,
@@ -1561,6 +1577,23 @@
       "reason": "ссылка на закон + канонический блок"
     },
     {
+      "repo": "rtynbirf/witness-protocol",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "c685c81667b0f06df7d5be675bcbc711a7acc974",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "закон завершённого результата"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
+    },
+    {
       "repo": "rtynbirf/yazyk-skvoz-epohi",
       "branch": "main",
       "archived": false,
@@ -1580,8 +1613,14 @@
   ],
   "cross_check": {
     "mode": "public-listing+raw",
-    "status": "UNKNOWN",
-    "reason": "raw-канал: 39 AGENTS.md недоступны — сверка неполна, не красный"
+    "status": "MATCH",
+    "total": 94,
+    "live": 94,
+    "ref_covered": 93,
+    "block_covered": 84,
+    "census_ref_covered": 93,
+    "census_block_covered": 84,
+    "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
   "drift_events": [],

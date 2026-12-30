@@ -1,0 +1,42 @@
+{
+ "schema": "account-projections/1",
+ "generated_from": "ACCOUNT.json",
+ "merkle_root": "9daf4c8fe9558f34f521d9f8f8b0d6bd37dcfb37334c66a2d47f7e0dce657deb",
+ "generated_at": "2026-12-30T14:45:41Z",
+ "server": {
+  "name": "rtynbirf-organism",
+  "version": "1",
+  "description": "Статическая проекция организма: ресурсы читаются из git-клона без вендорского API (голый clone = полный организм)."
+ },
+ "resources": [
+  {
+   "uri": "account://catalog",
+   "name": "Каталог организма",
+   "description": "95 репозиториев, мерkle-корень 9daf4c8fe9558f34…",
+   "mimeType": "application/json",
+   "source": "ACCOUNT.json"
+  },
+  {
+   "uri": "account://integrity",
+   "name": "Целостность (мерkle-корень)",
+   "description": "Пересборка каталога из живого API обязана давать тот же корень",
+   "mimeType": "application/json",
+   "source": "scripts/account_manifest.py verify"
+  },
+  {
+   "uri": "account://repo/{name}",
+   "name": "Репозиторий по имени",
+   "description": "Запись каталога: ветка, лицензия, язык, темы",
+   "mimeType": "application/json",
+   "source": "ACCOUNT.json#/repositories",
+   "count": 95
+  },
+  {
+   "uri": "account://llms",
+   "name": "Указатель для агентов (llms.txt)",
+   "description": "Машинно-читаемый список всех тел организма",
+   "mimeType": "text/plain",
+   "source": "llms.txt"
+  }
+ ]
+}

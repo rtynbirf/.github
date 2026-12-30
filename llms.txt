@@ -1,31 +1,203 @@
-# .github
-> Дефолтные community health files аккаунта: issue-формы, PR-шаблон, SUPPORT, ACCESSIBILITY, CODE_OF_CONDUCT
+# rtynbirf — организм (account/1)
 
-Автоген 2026-11-08 · источник: живой GitHub API (номера и файлы не руками) · владелец rtynbirf · ветка `main`
+> Один файл = весь аккаунт: 95 репозиториев,
+> мерkle-корень 9daf4c8fe9558f34… Каталог: ACCOUNT.json.
+> Канон: АККАУНТ=API без адаптеров вендоров — git+манифесты, вендор = транспорт.
 
-## Мембрана
-- README.md — для человека (.github — дефолтные community health files)
-- AGENTS.md — нет в этом репо
-- LICENSE — MIT
-- topics: community-health, github-meta, meta-tools
+/.github [Python] [MIT]
+  topics: community-health, github-meta, org-profile, pid1
+/H-PE11-PHOENIX [Python] [MIT]
+  topics: build-automation, ops-log, pid1, powershell, windows, winpe
+/POLYMATH-ATLAS-GESTALT-CANON [Lean] [MIT]
+  topics: atlas, lean, pid1, polymath
+/agryp [Python] [MIT]
+  topics: agents, automation, pid1, supervisor
+/assembly-protocol [Python] [MIT]
+  topics: build-automation, pid1, protocol, python, verification
+/cell-rs [Python] [Apache-2.0]
+  topics: fault-tolerance, pid1, python, rust, sha256, swarm-cell
+/cell-swarm [Python] [Apache-2.0]
+  topics: emergent-architecture, fault-tolerance, multi-agent-systems, pid1, python, self-healing, swarm
+/cell65-host [JavaScript] [MIT]
+  topics: anticensorship, chrome-extension, declarative-net-request, manifest-v3, pac-proxy, pid1
+/code [Python] [NOASSERTION]
+  topics: code, executable, pid1, scripts, tools
+/combain-v2 [JavaScript] [MIT]
+  topics: chat, messenger, pid1, self-hosted
+/commons [Python] [Apache-2.0]
+  topics: event-sourcing, genome, mcp, open-source, pid1, python
+/disciplina-myshleniya [HTML] [MIT]
+  topics: automaton, discipline-of-thought, finite-state-machine, pid1, polimat, state-machine
+/dogovor [Python] [MIT]
+  topics: agent-governance, doctrine, governance, pid1, ssot
+/domovenok [TypeScript] [MIT]
+  topics: dashboard, home-automation, nextjs, pid1, prisma, typescript
+/domovoy [PowerShell] [MIT]
+  topics: book, domovoy, folklore, pid1
+/domovoy-ritual [Python] [MIT]
+  topics: discipline, finite-state-machine, home-automation, pid1, python, ritual
+/domovoy-tweaker [PowerShell] [MIT]
+  topics: drift-detection, ledger, pid1, powershell, system-tuning, tweaker, windows
+/door-zero [Python] [MIT]
+  topics: api-guard, digital-sovereignty, http, http-api, minimalism, pid1, shell, sovereignty, zero-trust
+/edinyy-svod [Python] [MIT]
+  topics: book, constitution, doctrine, pid1, polymat, revo, svod
+/ekonomika [Python] [MIT]
+  topics: book, doctrine, economics, pid1
+/ekspozicii [HTML] [MIT]
+  topics: book, doctrine, exposition, pid1
+/factum [Python] [MIT]
+  topics: alife, emergence, fsm, pid1, python
+/fond-host [Python] [MIT]
+  topics: cors, fond-host, minus-fund, pages, pid1, static-host
+/free-man [Python] [NOASSERTION]
+  topics: adblocker, chrome-extension, declarative-net-request, digital-sovereignty, local-first, manifest-v3, no-telemetry, pid1, privacy, self-defense, tracker-blocker
+/genesis-v05 [Python] [MIT]
+  topics: audit, fail-closed, fixed-point, genesis, knaster-tarski, ledger, meta-operator, pid1, polymath, python, witness
+/github-doctrine [Python] [MIT]
+  topics: book, ci-cd, doctrine, github, pid1
+/github-runbook [Python] [CC-BY-4.0]
+  topics: best-practices, branch-protection, devops, github, pid1, python, runbook
+/global-practice-atlas [Python] [NOASSERTION]
+  topics: curated-catalog, data-audit, finite-state-machine, knowledge-graph, pid1, practice-atlas, python, typed-relations
+/global-video-platforms-registry [Python] [CC-BY-4.0]
+  topics: csv, dataset, open-data, pid1, python, registry, video-platforms
+/hologram [Python] [MIT]
+  topics: data-integrity, erasure-coding, merkle-tree, pid1, python, reed-solomon, sharding
+/index [Python] [MIT]
+  topics: hub, pid1, polymat, projects-registry, ssot
+/inv-automat [Python] [MIT]
+  topics: automaton, counter, pid1, polimat, state-machine
+/invariant-manifest [Python] [MIT]
+  topics: deterministic, fork3, hash-chain, invariant, manifest, mechanical-judge, mutation-testing, pid1, python, semantic-judge, stdlib-only
+/karaoke-dream [Python] [MIT]
+  topics: javascript, karaoke, music, pid1, real-time, webaudio
+/karta [Python] [MIT]
+  topics: account-map, karta, pid1, projects, registry, ssot
+/kb [Python] [NOASSERTION]
+  topics: documentation, kb, knowledge-base, pid1, reference
+/khozyain [Python] [MIT]
+  topics: ci, github-automation, governance, pid1, python, state-machine
+/khozyain-mirror [Python] [MIT]
+  topics: pid1
+/language-through-the-ages [HTML] [CC-BY-4.0]
+  topics: exposition, history, html, linguistics, pid1, typography
+/lean-canon [Lean] [MIT]
+  topics: book, canon, formal-methods, lean, pid1
+/lex-domus [Python] [MIT]
+  topics: append-only, claim-evidence, hash-chain, house-law, ledger, pid1
+/lex-naturae [Python] [MIT]
+  topics: audit, bom-tolerant, claim-verification, csv, evidence-ledger, lex-naturae, machine-verifiable, pid1, python, scientific-integrity, sha256
+/lfs-core [Python] [MIT]
+  topics: agent-infrastructure, audit, pid1, python, testing
+/linguistic-code [Python] [MIT]
+  topics: language, manifesto, philosophy, pid1, python
+/markitdown [Python] [MIT]
+  topics: document-conversion, docx, lab-cell, markdown, pdf, pid1, python
+/meta [Python] [MIT]
+  topics: automation, ci-cd, drift-detection, github-actions, gitops, governance, meta-map, pid1, snapshot
+/meta-layer-kit [Python] [MIT]
+  topics: audit, automation, ci-cd, drift-detection, github-actions, gitops, governance, meta-layer, open-source, pid1, snapshot
+/mirror-vault [Python] [MIT]
+  topics: archive, backup, mirror, pid1, polimat, vault
+/nemoy-svidetel [Python] [MIT]
+  topics: branch-reconciliation, emergence, genesis-engine, nemoy-svidetel, pid1, provenance, python, witness
+/neutral-browser [Rust] [NOASSERTION]
+  topics: browser, neutral, pid1, privacy
+/noosetka [Python] [MIT]
+  topics: console, control-panel, dashboard, pid1, polytopy, worlds
+/nous [Python] [MIT]
+  topics: ai-agents, constitution, governance, manifesto, pid1, python, singularity
+/os-forge [Python] [MIT]
+  topics: automation, batch-file, pid1, shell, system-diagnostics, windows
+/phoenix-engine [HTML] [MIT]
+  topics: atlas, github-pages, interactive, knowledge-graph, pid1, polimat, provenance, vanilla-js
+/pid-integrity [Python] [MIT]
+  topics: invariants, physics, pid1, python
+/polimat-hub [Python] [Apache-2.0]
+  topics: architecture, multi-agent, operations-log, orchestration, pid1, python
+/polimat-task174 [Python] [CC-BY-4.0]
+  topics: audit, canon, pid1, python, sha256, verification
+/polymat-hive [Python] [MIT]
+  topics: ai-agents, automation, autonomous-agents, copilot, gguf, github-actions, llama-cpp, multi-agent, pid1, polymat, russian
+/polymath-atlas [Python] [NOASSERTION]
+  topics: atlas, audit, formal-verification, lean4, pid1, polymath
+/polymath-atlas-v107 [Python] [MIT]
+  topics: atlas, lean, pid1, polymath
+/polymath-core [Python] [MIT]
+  topics: book, core, pid1, polymat
+/polymath-gen [Python] [MIT]
+  topics: ai-agent, automation, media-generation, pid1, polymath, prompt-engineering, python
+/polymath-multiagent [Python] [MIT]
+  topics: agent, pid1, polymath, python
+/polymath-os [Python] [MIT]
+  topics: bootstrap, linux-from-scratch, media, operating-system, pid1, polymath, python, sovereignty
+/polymath-stckg-core [Lean] [MIT]
+  topics: formal-verification, lean, lean4, pid1, polymath, theorem-proving
+/polymath-tools-atlas [HTML] [MIT]
+  topics: atlas, html, pid1, polymath
+/protochelovek [Python] [MIT]
+  topics: pid1
+/red-thread-debt-audit [Python] [CC-BY-4.0]
+  topics: audit, debt, economics, pid1, python
+/release-vault [Python] [MIT]
+  topics: backup, encryption, pid1, releases, vault
+/relomat [Python] [NOASSERTION]
+  topics: finite-state-machine, pid1, python, stdlib, typed-relations
+/rent-mechanism-q43 [Python] [CC-BY-4.0]
+  topics: economics, invariants, mechanism-design, pid1, python, rent
+/repo-doctrine [Python] [CC-BY-4.0]
+  topics: best-practices, devops, doctrine, documentation, github, pid1, python
+/repo-seed [Python] [CC-BY-4.0]
+  topics: automation, boilerplate, github, pid1, template
+/revo [Python] [MIT]
+  topics: ai, layout, pid1, prototype, revo
+/rtynbirf [Python] [MIT]
+  topics: ai-agents, digital-sovereignty, hive, local-first, offline-first, pid1, polymat, profile, swarm
+/rtynbirf.github.io [HTML] [MIT]
+  topics: homepage, karaoke, pid1, player
+/rumu [Python] [MIT]
+  topics: anime, autopilot, offline-first, p2p, pid1, pwa, russian, sovereign, streaming, webtorrent
+/runtime-protocol [Python] [Apache-2.0]
+  topics: dynamical-systems, pid1, protocol, python, simulation, swarm
+/ruvson [Python] [MIT]
+  topics: book, lyrics, pid1, ruvson
+/ruvson-lyrics [JavaScript] [MIT]
+  topics: archive, javascript, lyrics, music, pid1, songwriting
+/ruvson-rse2 [Python] [MIT]
+  topics: ai, music-generation, pid1, pipeline, python, songwriting
+/singulyar [HTML] [MIT]
+  topics: karaoke, offline, pid1, player, ruvson
+/singulyar-a0-audit [Python] [MIT]
+  topics: a0-standard, audit, bridge-valid, capabilities-removal, constitution, freeze-sha256, governed-transitions, independent-audit, package-valid, pid1, r4, rfc8785, singulyar
+/singulyar-llm [Python] [Apache-2.0]
+  topics: fine-tuning, gguf, llm, local-ai, pid1, python, qwen
+/svobodny-dom [JavaScript] [MIT]
+  topics: autonomy, browser-extension, chrome, house, pid1, shield
+/task-graph-propagator [Python] [Apache-2.0]
+  topics: graph-algorithms, pid1, python, semirings, task-scheduling
+/uace [JavaScript] [MIT]
+  topics: book, doctrine, pid1, uace
+/uace-pml [JavaScript] [MIT]
+  topics: archive, browser, chat-export, evidence, javascript, pid1, uace, userscript
+/uace-polymat [JavaScript] [MIT]
+  topics: chrome-extension, cookies, javascript, mv3, pid1, privacy, uace, userscript
+/universal-agent [Python] [MIT]
+  topics: agent, ai-agent, architecture, autonomous-agents, llm, pid1, python
+/voice-atlas-llm [Python] [MIT]
+  topics: atlas, llm, lora, pid1, python, speech, tts, voice-cloning
+/web-evolution-1991-2026 [HTML] [CC-BY-4.0]
+  topics: accessibility, exposition, html, pid1, timeline, web-history
+/windows-chronicle [Python] [CC-BY-4.0]
+  topics: chronicle, history, microsoft, pid1, python, windows
+/witness-protocol [Python] [CC-BY-4.0]
+  topics: acceptance, agent-system, evidence, integrity, json-schema, pid1, protocol, provenance, stdlib, verification, witness
+/yazyk-skvoz-epohi [HTML] [NOASSERTION]
+  topics: essay, finite-state-machine, html, linguistics, pid1, russian, typography
 
-## Карта корня
-- .github/
-- ACCESSIBILITY.md
-- CODE_OF_CONDUCT.md
-- CONTRIBUTING.md
-- ISSUE_TEMPLATE/
-- LICENSE
-- README.md
-- SECURITY.md
-- SUPPORT.md
-- pull_request_template.md
+## Проверка целостности
 
-## CI
-- workflow: ci
+- каталог: python3 scripts/account_manifest.py verify
+- проекции: python3 scripts/account_projections.py check
+- целое из осколков: hologram (контур r=3)
 
-## Ссылки
-- [GitHub](https://github.com/rtynbirf/.github)
-- [README](https://github.com/rtynbirf/.github/blob/main/README.md)
-- [raw llms.txt](https://raw.githubusercontent.com/rtynbirf/.github/main/llms.txt)
-- [PULSE.md](PULSE.md): живой пульс репозитория — прогоны, пломбы, здоровье.

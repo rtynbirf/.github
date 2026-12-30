@@ -25,13 +25,15 @@ jobs:
         env:
           GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
         run: python3 scripts/account_manifest.py verify --out ACCOUNT.json
+      - name: Проекции из каталога (llms.txt + MCP-манифест)
+        run: python3 scripts/account_projections.py build
       - name: Коммит при изменении (живой счётчик, не ручная правка)
         run: |
-          if [ -n "$(git status --porcelain ACCOUNT.json)" ]; then
+          if [ -n "$(git status --porcelain ACCOUNT.json llms.txt .well-known/)" ]; then
             git config user.name "account-keeper"
             git config user.email "account-keeper@users.noreply.github.com"
-            git add ACCOUNT.json
-            git commit -m "[account/1] каталог пересобран: живой API (мерkle-корень в файле)"
+            git add ACCOUNT.json llms.txt .well-known/
+            git commit -m "[account/1] каталог и проекции пересобраны: живой API (мерkle-корень в файле)"
             git push
           else
             echo "каталог свеж — коммита нет"

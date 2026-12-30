@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-29T12:43:28Z",
+  "generated_at": "2026-12-30T11:57:38Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 94,
-    "live": 94,
+    "repos_total": 95,
+    "live": 95,
     "archived": 0,
-    "ref_covered": 93,
-    "block_covered": 84,
+    "ref_covered": 94,
+    "block_covered": 85,
     "no_reference": 1,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "93/94",
-    "block": "84/94"
+    "reference": "94/95",
+    "block": "85/95"
   },
   "exceptions": [],
   "repos": [
@@ -634,6 +634,23 @@
     },
     {
       "repo": "rtynbirf/khozyain",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": "cde631cd68f15682ac29c270480e850754675455",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "закон завершённого результата"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
+    },
+    {
+      "repo": "rtynbirf/khozyain-mirror",
       "branch": "main",
       "archived": false,
       "private": false,
@@ -1614,16 +1631,22 @@
   "cross_check": {
     "mode": "public-listing+raw",
     "status": "MATCH",
-    "total": 94,
-    "live": 94,
-    "ref_covered": 93,
-    "block_covered": 84,
-    "census_ref_covered": 93,
-    "census_block_covered": 84,
+    "total": 95,
+    "live": 95,
+    "ref_covered": 94,
+    "block_covered": 85,
+    "census_ref_covered": 94,
+    "census_block_covered": 85,
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": [],
+  "drift_events": [
+    {
+      "type": "COVERED_NEW",
+      "repo": "rtynbirf/khozyain-mirror",
+      "detail": "новое живое репо с ссылкой на закон"
+    }
+  ],
   "sirena": {
     "action": "none"
   }

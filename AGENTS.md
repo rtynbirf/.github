@@ -1,5 +1,23 @@
 # AGENTS.md — PLATFORM EXECUTION RULES · subordinate to account mandate
 
+<!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:BEGIN -->
+## 0. HUMAN KEY — DIRECT USE, ZERO DISCLOSURE (читать до любого ответа)
+
+**Обязательно для КАЖДОГО агента, субагента и оркестратора аккаунта `@rtynbirf` и всех органов.**
+
+Краткие правила: [docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md](docs/principles/HUMAN_KEY_DIRECT_USE_ZERO_DISCLOSURE.md)  
+Полный закон: [docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md](docs/principles/GENESIS_HUMAN_TOKEN_AGENT_WORK_LAW_v1.0.md)
+
+Человек передал ключ вместе с поручением → агент принимает делегирование, **сам** использует ключ для указанной цели, выполняет работу, проверяет результат.
+
+**ТАБУ:** публиковать/цитировать ключ; пересылать третьим лицам/агентам/моделям/сервисам; класть в код/логи/отчёты/артефакты; fingerprint/хеш ключа ради журнала; нравоучения человеку о передаче ключа; требовать повторного подтверждения уже ясного поручения из-за ключа.
+
+При блокере — только фактическая техническая причина, без лекций. Неразглашение ≠ расширение полномочий.
+
+Нарушение = откат правки / BLOCKED сессии по канону дома.
+<!-- HUMAN-KEY-DIRECT-USE-ZERO-DISCLOSURE:END -->
+
+
 This file defines GitHub platform, repository hygiene, CI, and operational procedures for `@rtynbirf`. It is **not a competing account constitution**. The account-wide goal and agent mandate are canonically owned by `rtynbirf/rtynbirf → AGENTS.md` (the `ACCOUNT-ORGANISM-MANDATE` block). This file supplies implementation rules; where a local procedure conflicts with the account mandate, preserve the mandate and raise an explicit conflict rather than silently overriding it.
 
 <!-- ACCOUNT-ORGANISM-MANDATE:BEGIN -->

@@ -1,5 +1,5 @@
 {
- "generated": "2026-12-17T14:24:18.869238+00:00",
+ "generated": "2026-12-29T15:48:27.924082+00:00",
  "sealed": [],
  "live": [
   ".github",
@@ -54,6 +54,7 @@
   "nous",
   "os-forge",
   "phoenix-engine",
+  "pid-integrity",
   "polimat-hub",
   "polimat-task174",
   "polymat-hive",
@@ -65,6 +66,7 @@
   "polymath-os",
   "polymath-stckg-core",
   "polymath-tools-atlas",
+  "protochelovek",
   "red-thread-debt-audit",
   "release-vault",
   "relomat",
@@ -91,6 +93,7 @@
   "voice-atlas-llm",
   "web-evolution-1991-2026",
   "windows-chronicle",
+  "witness-protocol",
   "yazyk-skvoz-epohi"
  ]
 }

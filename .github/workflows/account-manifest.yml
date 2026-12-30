@@ -34,7 +34,11 @@ jobs:
             git config user.email "account-keeper@users.noreply.github.com"
             git add ACCOUNT.json llms.txt .well-known/
             git commit -m "[account/1] каталог и проекции пересобраны: живой API (мерkle-корень в файле)"
-            git push
+            for i in 1 2 3; do
+              git pull --rebase origin main || true
+              git push && break
+              echo "push отклонён (гонка), попытка $i" && sleep 5
+            done
           else
             echo "каталог свеж — коммита нет"
           fi

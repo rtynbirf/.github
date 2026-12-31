@@ -4,7 +4,7 @@
   "base_branch": "main",
   "tier": "machine_reproducible",
   "action": "поправка A1 к CRITERION_LAW (issue #79): прецедентность L0–L3, слово владельца как ввод; приёмка критерий-гейтом по Ст. 1 и Ст. 6 (машина-ветвь)",
-  "max_files": 9,
+  "max_files": 10,
   "allowed_paths": [
     "CRITERION_LAW.md",
     "tools/criterion_precedence.py",

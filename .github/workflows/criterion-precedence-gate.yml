@@ -1,7 +1,8 @@
-name: criterion precedence gate (A1)
+name: criterion gates (A1)
 # ПОПРАВКА A1 к CRITERION_LAW.md (issue #79): машино-проверяемая модель
-# прецедентности «слово владельца — ввод в закон, не рантайм-обход».
-# Гейт гоняет полис A1 (360 состояний) и тесты приёмки на точном SHA.
+# прецедентности «слово владельца — ввод в закон, не рантайм-обход»
+# + ИСПОЛНИМЫЙ КРИТЕРИЙ-ГЕЙТ по Ст. 1 (манифесты в law/manifests/).
+# Гейт гоняет полис A1 (120 состояний) и тесты приёмки на точном SHA.
 on:
   push:
     branches:
@@ -9,13 +10,19 @@ on:
     paths:
       - "CRITERION_LAW.md"
       - "tools/criterion_precedence.py"
+      - "tools/criterion_gate.py"
       - "tests/test_criterion_precedence.py"
+      - "tests/test_criterion_gate.py"
+      - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
   pull_request:
     paths:
       - "CRITERION_LAW.md"
       - "tools/criterion_precedence.py"
+      - "tools/criterion_gate.py"
       - "tests/test_criterion_precedence.py"
+      - "tests/test_criterion_gate.py"
+      - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
   workflow_dispatch: {}
 
@@ -37,7 +44,9 @@ jobs:
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
         with:
           python-version: "3.12"
-      - name: Policy A1 self-check (360-state precedence matrix)
+      - name: Policy A1 self-check (120-state precedence matrix)
         run: python3 tools/criterion_precedence.py --check
       - name: Precedence acceptance tests (issue #79)
         run: python3 -m unittest discover -s tests -p "test_criterion_precedence.py" -v
+      - name: Criterion-gate tests (Ст. 1/5/6, offline DI)
+        run: python3 -m unittest discover -s tests -p "test_criterion_gate.py" -v

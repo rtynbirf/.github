@@ -1,0 +1,11 @@
+{
+  "repo": "rtynbirf/polymath-multiagent",
+  "pr": 84,
+  "base_branch": "main",
+  "tier": "independent_live",
+  "action": "SECURITY USE-056 (reviewer authorization): фиксация честной границы — live staging критерии не заменяются машиной",
+  "max_files": 100,
+  "allowed_paths": ["**"],
+  "forbidden_paths": [],
+  "note": "Живые критерии: реальный staging Singulyar endpoint, назначенная сессия ревьюера, сессия постороннего пользователя, одноразовый staging-пакет, разрешение action_required-гейта в GitHub Actions. Ничего из этого машина не синтезирует; вердикт BLOCKED остаётся до появления подлинных входов."
+}

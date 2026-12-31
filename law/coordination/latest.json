@@ -1,0 +1,1832 @@
+{
+ "schema": "COORD-BENCH-1",
+ "fetched_at": "2026-12-31T10:54:32Z",
+ "source": "users/rtynbirf/events/public",
+ "aggregates": {
+  "window": {
+   "from": "2026-12-29T23:32:40Z",
+   "to": "2026-12-31T10:49:11Z"
+  },
+  "events_fetched": 300,
+  "by_type": {
+   "PushEvent": 183,
+   "IssueCommentEvent": 47,
+   "DeleteEvent": 26,
+   "PullRequestEvent": 25,
+   "IssuesEvent": 10,
+   "PullRequestReviewEvent": 5,
+   "CreateEvent": 4
+  },
+  "coordination_events": 87,
+  "production_events": 187,
+  "coordination_to_production": 0.465,
+  "comments": 47,
+  "pushes": 183,
+  "merged_prs": 11,
+  "distinct_repos": 83,
+  "verdicts_in_window": 68,
+  "coordination_actions_per_verdict": 1.28
+ },
+ "digests": [
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T10:49:11Z",
+   "a": "created"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:47:44Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:44:55Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:44:54Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:44:56Z",
+   "a": "closed"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T10:43:00Z",
+   "a": "created"
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/nous",
+   "ts": "2026-12-30T19:04:21Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T16:07:17Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:42:22Z",
+   "a": "opened"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T22:09:21Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T10:41:03Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T22:08:20Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T22:07:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-30T12:44:26Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/os-forge",
+   "ts": "2026-12-30T12:43:26Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/windows-chronicle",
+   "ts": "2026-12-30T18:59:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-30T18:59:29Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/protochelovek",
+   "ts": "2026-12-30T18:59:08Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/karaoke-dream",
+   "ts": "2026-12-30T12:42:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/hologram",
+   "ts": "2026-12-30T12:42:42Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovoy",
+   "ts": "2026-12-30T12:42:10Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T13:21:46Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/singulyar-llm",
+   "ts": "2026-12-30T13:21:34Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ruvson-lyrics",
+   "ts": "2026-12-30T13:21:30Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/runtime-protocol",
+   "ts": "2026-12-30T13:21:27Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/revo",
+   "ts": "2026-12-30T13:21:23Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/relomat",
+   "ts": "2026-12-30T13:21:18Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:28:24Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:28:23Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-atlas",
+   "ts": "2026-12-31T00:40:05Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/nous",
+   "ts": "2026-12-31T00:39:54Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/neutral-browser",
+   "ts": "2026-12-31T00:39:51Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/mirror-vault",
+   "ts": "2026-12-31T00:39:48Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-runbook",
+   "ts": "2026-12-30T13:18:11Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/combain-v2",
+   "ts": "2026-12-30T13:17:54Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:23:15Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:23:16Z",
+   "a": "closed"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:18:41Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:18:27Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:18:25Z",
+   "a": "merged"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T10:17:33Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T10:17:13Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T10:16:23Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T10:16:12Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:16:08Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T10:15:32Z",
+   "a": "opened"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T21:52:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T21:51:50Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/meta",
+   "ts": "2026-12-30T18:48:07Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lex-domus",
+   "ts": "2026-12-31T00:28:37Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/khozyain-mirror",
+   "ts": "2026-12-31T00:28:33Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/invariant-manifest",
+   "ts": "2026-12-31T00:28:28Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-31T00:28:13Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovenok",
+   "ts": "2026-12-31T00:28:08Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/combain-v2",
+   "ts": "2026-12-31T00:28:03Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-doctrine",
+   "ts": "2026-12-30T18:44:16Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:03:34Z",
+   "a": "merged"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/assembly-protocol",
+   "ts": "2026-12-30T18:43:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-runbook",
+   "ts": "2026-12-30T15:43:43Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T10:01:31Z",
+   "a": "opened"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T18:43:02Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T10:00:41Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:58:50Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:58:49Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T09:58:16Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:58:15Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:58:15Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-31T09:53:23Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-runbook",
+   "ts": "2026-12-30T18:39:26Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:53:13Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:52:22Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:52:23Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:52:09Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestReviewEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:51:48Z",
+   "a": "created"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-31T09:51:20Z",
+   "a": "opened"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rumu",
+   "ts": "2026-12-30T18:38:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/universal-agent",
+   "ts": "2026-12-30T18:38:12Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/inv-automat",
+   "ts": "2026-12-30T18:38:12Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/invariant-manifest",
+   "ts": "2026-12-30T18:38:11Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:50:20Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:50:22Z",
+   "a": "closed"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-31T09:49:13Z",
+   "a": "closed"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ekonomika",
+   "ts": "2026-12-30T12:18:59Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-31T09:49:06Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:48:59Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-31T09:48:54Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T21:37:36Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T18:36:58Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/svobodny-dom",
+   "ts": "2026-12-31T00:16:01Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/meta",
+   "ts": "2026-12-31T00:15:58Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/nemoy-svidetel",
+   "ts": "2026-12-31T00:15:56Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-31T00:15:52Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/singulyar-llm",
+   "ts": "2026-12-31T00:15:51Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-31T00:15:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/index",
+   "ts": "2026-12-31T00:15:48Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-31T09:44:17Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-31T09:44:10Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-31T09:44:07Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-31T09:44:05Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T16:11:11Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/kb",
+   "ts": "2026-12-30T18:32:21Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ruvson-lyrics",
+   "ts": "2026-12-30T18:32:15Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/cell-swarm",
+   "ts": "2026-12-31T09:38:36Z",
+   "a": "opened"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/meta",
+   "ts": "2026-12-30T18:31:18Z",
+   "a": null
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/cell-swarm",
+   "ts": "2026-12-31T09:34:50Z",
+   "a": "merged"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/cell-swarm",
+   "ts": "2026-12-31T09:33:44Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:32:50Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:32:49Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T09:32:38Z",
+   "a": "merged"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T09:32:39Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:32:33Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "genesis-engine-project/genesis",
+   "ts": "2026-12-31T09:30:12Z",
+   "a": "opened"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T09:28:35Z",
+   "a": "opened"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-31T09:25:21Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T09:19:44Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:18:42Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:18:28Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/web-evolution-1991-2026",
+   "ts": "2026-12-30T12:44:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/uace-pml",
+   "ts": "2026-12-30T12:44:37Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/nemoy-svidetel",
+   "ts": "2026-12-30T12:43:16Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/linguistic-code",
+   "ts": "2026-12-30T12:43:07Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:09:06Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T09:09:01Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lean-canon",
+   "ts": "2026-12-30T12:19:04Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T08:26:05Z",
+   "a": "created"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T08:25:36Z",
+   "a": "opened"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T18:37:29Z",
+   "a": "closed"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:25:27Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T18:38:02Z",
+   "a": "closed"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:25:25Z",
+   "a": "created"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:25:25Z",
+   "a": "opened"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T08:24:04Z",
+   "a": "merged"
+  },
+  {
+   "t": "PullRequestReviewEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T08:24:03Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-30T11:30:53Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-30T12:16:06Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T11:29:15Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymat-hive",
+   "ts": "2026-12-30T11:28:46Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymat-hive",
+   "ts": "2026-12-30T11:28:37Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymat-hive",
+   "ts": "2026-12-30T11:28:17Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T08:17:38Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/hologram",
+   "ts": "2026-12-30T15:27:11Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T08:17:19Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T08:17:20Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T08:17:18Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:16:58Z",
+   "a": "merged"
+  },
+  {
+   "t": "PullRequestReviewEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:17:00Z",
+   "a": "created"
+  },
+  {
+   "t": "IssuesEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-31T08:17:00Z",
+   "a": "closed"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/index",
+   "ts": "2026-12-30T11:26:35Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/github-doctrine",
+   "ts": "2026-12-30T11:25:57Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/fond-host",
+   "ts": "2026-12-30T11:25:34Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ekspozicii",
+   "ts": "2026-12-30T11:24:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/door-zero",
+   "ts": "2026-12-30T11:24:10Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/code",
+   "ts": "2026-12-30T11:23:51Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T01:31:25Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/index",
+   "ts": "2026-12-30T01:31:20Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T07:47:00Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T07:46:58Z",
+   "a": "created"
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-31T07:46:57Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T01:31:24Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/index",
+   "ts": "2026-12-30T01:31:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ruvson",
+   "ts": "2026-12-30T14:24:14Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-stckg-core",
+   "ts": "2026-12-30T14:23:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-atlas",
+   "ts": "2026-12-30T14:23:32Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/phoenix-engine",
+   "ts": "2026-12-30T14:23:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/inv-automat",
+   "ts": "2026-12-30T14:22:47Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/hologram",
+   "ts": "2026-12-30T14:22:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/free-man",
+   "ts": "2026-12-30T14:22:36Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/cell65-host",
+   "ts": "2026-12-30T14:22:14Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/agryp",
+   "ts": "2026-12-30T14:22:05Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-30T14:52:20Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/agryp",
+   "ts": "2026-12-30T10:53:21Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:52:54Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T20:07:01Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/cell-swarm",
+   "ts": "2026-12-30T10:50:46Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rtynbirf.github.io",
+   "ts": "2026-12-30T10:49:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/karaoke-dream",
+   "ts": "2026-12-30T10:47:35Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/invariant-manifest",
+   "ts": "2026-12-30T10:47:19Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/cell-rs",
+   "ts": "2026-12-30T10:45:43Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/repo-seed",
+   "ts": "2026-12-30T11:30:10Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-seed",
+   "ts": "2026-12-30T11:30:02Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-30T11:29:31Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T11:27:52Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/runtime-protocol",
+   "ts": "2026-12-30T10:38:04Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/neutral-browser",
+   "ts": "2026-12-30T10:37:11Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-doctrine",
+   "ts": "2026-12-30T11:26:05Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ekspozicii",
+   "ts": "2026-12-30T11:25:03Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/domovoy-tweaker",
+   "ts": "2026-12-30T10:34:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/uace",
+   "ts": "2026-12-30T19:51:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-tools-atlas",
+   "ts": "2026-12-30T13:51:53Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T22:22:08Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/global-video-platforms-registry",
+   "ts": "2026-12-30T13:51:46Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T13:51:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/agryp",
+   "ts": "2026-12-30T13:51:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/protochelovek",
+   "ts": "2026-12-30T19:50:58Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-stckg-core",
+   "ts": "2026-12-30T19:50:55Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/os-forge",
+   "ts": "2026-12-30T19:50:40Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/nemoy-svidetel",
+   "ts": "2026-12-30T19:50:35Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T19:49:48Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/commons",
+   "ts": "2026-12-30T19:49:30Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:32:59Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-31T06:29:32Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestReviewEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-31T06:29:29Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestReviewEvent",
+   "r": "rtynbirf/singulyar",
+   "ts": "2026-12-31T06:29:25Z",
+   "a": "created"
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:28:09Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:28:03Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:27:46Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:26:48Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/linguistic-code",
+   "ts": "2026-12-30T14:23:02Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/domovoy",
+   "ts": "2026-12-30T10:25:27Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:24:43Z",
+   "a": null
+  },
+  {
+   "t": "CreateEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-30T10:23:52Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/polimat-hub",
+   "ts": "2026-12-30T10:22:23Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/uace",
+   "ts": "2026-12-30T10:21:37Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/ekspozicii",
+   "ts": "2026-12-30T10:21:31Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/voice-atlas-llm",
+   "ts": "2026-12-30T10:21:21Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lfs-core",
+   "ts": "2026-12-30T19:33:10Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/H-PE11-PHOENIX",
+   "ts": "2026-12-30T19:32:16Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-30T16:44:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lean-canon",
+   "ts": "2026-12-30T10:17:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/uace-pml",
+   "ts": "2026-12-29T23:33:03Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/meta-layer-kit",
+   "ts": "2026-12-29T23:32:51Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/global-practice-atlas",
+   "ts": "2026-12-29T23:32:46Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/free-man",
+   "ts": "2026-12-29T23:32:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovoy",
+   "ts": "2026-12-29T23:32:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
+   "ts": "2026-12-29T23:32:40Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/uace-pml",
+   "ts": "2026-12-30T19:28:47Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/universal-agent",
+   "ts": "2026-12-30T19:28:48Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rumu",
+   "ts": "2026-12-30T19:28:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/relomat",
+   "ts": "2026-12-30T19:28:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/release-vault",
+   "ts": "2026-12-30T19:28:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-tools-atlas",
+   "ts": "2026-12-30T19:28:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/os-forge",
+   "ts": "2026-12-30T19:28:40Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lean-canon",
+   "ts": "2026-12-30T19:28:37Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/H-PE11-PHOENIX",
+   "ts": "2026-12-30T19:28:30Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-os",
+   "ts": "2026-12-30T10:14:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-core",
+   "ts": "2026-12-30T10:12:44Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/lfs-core",
+   "ts": "2026-12-30T10:11:05Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lfs-core",
+   "ts": "2026-12-30T10:10:50Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T10:09:29Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/kb",
+   "ts": "2026-12-30T10:09:04Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/hologram",
+   "ts": "2026-12-30T10:07:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/hologram",
+   "ts": "2026-12-30T10:07:21Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/free-man",
+   "ts": "2026-12-30T10:06:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/svobodny-dom",
+   "ts": "2026-12-30T13:21:35Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/free-man",
+   "ts": "2026-12-30T10:06:09Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rtynbirf",
+   "ts": "2026-12-30T13:21:24Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-seed",
+   "ts": "2026-12-30T13:21:22Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-tools-atlas",
+   "ts": "2026-12-30T13:21:13Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/noosetka",
+   "ts": "2026-12-30T13:20:54Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/factum",
+   "ts": "2026-12-30T10:05:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ekonomika",
+   "ts": "2026-12-30T10:04:30Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T10:04:14Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/inv-automat",
+   "ts": "2026-12-30T13:18:17Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T05:45:43Z",
+   "a": "created"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovoy-ritual",
+   "ts": "2026-12-30T10:02:47Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/combain-v2",
+   "ts": "2026-12-30T10:02:20Z",
+   "a": null
+  },
+  {
+   "t": "IssueCommentEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-31T05:43:39Z",
+   "a": "created"
+  },
+  {
+   "t": "PullRequestEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-30T20:15:26Z",
+   "a": "closed"
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/agryp",
+   "ts": "2026-12-30T10:53:36Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:53:14Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:53:10Z",
+   "a": null
+  },
+  {
+   "t": "CreateEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:52:30Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/cell-swarm",
+   "ts": "2026-12-30T10:50:52Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/ruvson-lyrics",
+   "ts": "2026-12-30T10:50:27Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/ruvson",
+   "ts": "2026-12-30T10:50:02Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/release-vault",
+   "ts": "2026-12-30T10:49:13Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/universal-agent",
+   "ts": "2026-12-29T23:33:03Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/rtynbirf.github.io",
+   "ts": "2026-12-29T23:32:59Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-multiagent",
+   "ts": "2026-12-29T23:32:56Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-gen",
+   "ts": "2026-12-29T23:32:55Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/polymath-atlas",
+   "ts": "2026-12-29T23:32:54Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/language-through-the-ages",
+   "ts": "2026-12-29T23:32:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/github-doctrine",
+   "ts": "2026-12-29T23:32:45Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/H-PE11-PHOENIX",
+   "ts": "2026-12-29T23:32:40Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/lean-canon",
+   "ts": "2026-12-30T10:48:31Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/kb",
+   "ts": "2026-12-30T10:47:56Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-30T13:52:42Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovoy-tweaker",
+   "ts": "2026-12-30T13:51:44Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/.github",
+   "ts": "2026-12-30T13:51:43Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/factum",
+   "ts": "2026-12-30T16:23:32Z",
+   "a": null
+  },
+  {
+   "t": "DeleteEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T19:02:02Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/repo-doctrine",
+   "ts": "2026-12-29T23:32:58Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/release-vault",
+   "ts": "2026-12-29T23:32:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/pid-integrity",
+   "ts": "2026-12-29T23:32:53Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/nous",
+   "ts": "2026-12-29T23:32:52Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/meta",
+   "ts": "2026-12-29T23:32:50Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/lex-domus",
+   "ts": "2026-12-29T23:32:49Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/domovoy-ritual",
+   "ts": "2026-12-29T23:32:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/disciplina-myshleniya",
+   "ts": "2026-12-29T23:32:42Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/code",
+   "ts": "2026-12-29T23:32:42Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/svobodny-dom",
+   "ts": "2026-12-30T18:59:31Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/release-vault",
+   "ts": "2026-12-30T18:59:11Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/mirror-vault",
+   "ts": "2026-12-30T18:58:41Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T13:45:19Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T16:15:57Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T13:43:31Z",
+   "a": null
+  },
+  {
+   "t": "CreateEvent",
+   "r": "rtynbirf/genesis-v05",
+   "ts": "2026-12-30T21:30:07Z",
+   "a": null
+  },
+  {
+   "t": "CreateEvent",
+   "r": "rtynbirf/khozyain",
+   "ts": "2026-12-30T16:13:47Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/edinyy-svod",
+   "ts": "2026-12-30T10:34:43Z",
+   "a": null
+  },
+  {
+   "t": "PushEvent",
+   "r": "rtynbirf/witness-protocol",
+   "ts": "2026-12-30T10:33:16Z",
+   "a": null
+  }
+ ]
+}

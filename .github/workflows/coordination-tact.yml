@@ -1,0 +1,126 @@
+name: "КООРДИНАЦИЯ-ЗАМЕР — Silo-Bench дома (issue #83)"
+
+# Плановый замер координационных издержек флота: публичная лента событий
+# + журнал критерия -> law/coordination/{latest.json,REPORT.md}.
+# Паттерн ЗАКОН-СТРАЖА (LAW-03): A-HUSH — concurrency-очередь, зуб 1
+# (пломба: fetch→rebase→push ×3), зуб 2 («тревога однажды»: один issue
+# с меткой alarm:coordination при красном, закрытие стражем при зелёном).
+# Замер — индикатор, не гейт: дрейф чисел не краснит такт.
+on:
+  schedule:
+    - cron: "41 5 * * 1"
+  workflow_dispatch: {}
+
+permissions:
+  contents: write
+  issues: write
+
+concurrency:
+  group: coordination-tact
+  cancel-in-progress: false
+
+jobs:
+  tact:
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1 (SHA верифицирован в ci.yml)
+        with:
+          persist-credentials: false
+
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0
+        with:
+          python-version: "3.12"
+
+      - name: Прошлый снимок для сверки (дельты в отчёте)
+        run: |
+          git fetch origin main --depth=2
+          if git show FETCH_HEAD~1:law/coordination/latest.json > /tmp/prev.json 2>/dev/null \
+             || git show FETCH_HEAD:law/coordination/latest.json > /tmp/prev.json 2>/dev/null; then
+            echo "прошлый снимок найден"
+          else
+            echo '{}' > /tmp/prev.json
+            echo "первый снимок — без сверки"
+          fi
+
+      - name: Замер (лента + журнал критерия)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          python3 tools/coordination_bench.py \
+            --live --pages 3 \
+            --ledger criterion_ledger.jsonl \
+            --out law/coordination/latest.json \
+            --report law/coordination/REPORT.md \
+            --compare-with /tmp/prev.json
+
+      - name: Пломба такта (commit → rebase → push ×3, урон WCH-04/05)
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          git config user.name "coordination-tact[bot]"
+          git config user.email "coordination-tact[bot]@users.noreply.github.com"
+          git remote set-url origin "https://x-access-token:${GH_TOKEN}@github.com/${GITHUB_REPOSITORY}.git"
+          git add law/coordination/latest.json law/coordination/REPORT.md
+          if git diff --cached --quiet -- law/coordination/; then
+            echo "снимок не изменился — пломбить нечего"; exit 0
+          fi
+          git commit -m "[координация-замер] тик: снимок снят [skip ci]"
+          git fetch origin main
+          if ! git rebase origin/main; then
+            git checkout --theirs -- law/coordination/ 2>/dev/null || true
+            git add law/coordination/
+            GIT_EDITOR=true git rebase --continue || git rebase --skip || true
+          fi
+          pushed=0
+          for i in 1 2 3; do
+            if grep -rq '^<<<<<<< ' law/coordination/; then
+              echo "КОНФЛИКТ-МАРКЕРЫ в снимке — честный красный"; exit 1
+            fi
+            if git push; then pushed=1; break; fi
+            echo "push отклонён (гонка пломб), попытка $i — rebase на свежий main"
+            git fetch origin main
+            if ! git rebase origin/main; then
+              git checkout --theirs -- law/coordination/ 2>/dev/null || true
+              git add law/coordination/
+              GIT_EDITOR=true git rebase --continue || git rebase --skip || true
+            fi
+          done
+          if [ "$pushed" != "1" ]; then
+            echo "push не прошёл после 3 попыток — честный красный"; exit 1
+          fi
+
+      - name: Тревога однажды (зуб 2) — открыть при красном
+        if: failure()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          n=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
+            "https://api.github.com/search/issues?q=repo:rtynbirf/.github+state:open+label:alarm:coordination" \
+            | python3 -c "import json,sys;print(json.load(sys.stdin).get('total_count',0))")
+          if [ "$n" = "0" ]; then
+            curl -sS -X POST -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              https://api.github.com/repos/rtynbirf/.github/issues \
+              -d '{"title":"[alarm:coordination] плановый координационный замер упал","body":"Автоматический тревожный тикет (зуб 2, A-HUSH): workflow КООРДИНАЦИЯ-ЗАМЕР завершился красным. Диагностика: журнал прогона по ссылке workflow. Лечить корень, страж разрядится сам.","labels":["alarm:coordination"]}' \
+              > /dev/null
+            echo "тревога открыта"
+          else
+            echo "тревога уже открыта (${n}) — не дублируем"
+          fi
+
+      - name: Разрядка тревоги при зелёном (зуб 2)
+        if: success()
+        env:
+          GH_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: |
+          ids=$(curl -sS -H "Authorization: Bearer ${GH_TOKEN}" \
+            "https://api.github.com/search/issues?q=repo:rtynbirf/.github+state:open+label:alarm:coordination" \
+            | python3 -c "import json,sys;print(' '.join(str(i['number']) for i in json.load(sys.stdin).get('items',[])))")
+          for n in $ids; do
+            curl -sS -X PATCH -H "Authorization: Bearer ${GH_TOKEN}" \
+              -H "Accept: application/vnd.github+json" \
+              "https://api.github.com/repos/rtynbirf/.github/issues/$n" \
+              -d '{"state":"closed","state_reason":"completed"}' > /dev/null
+            echo "тревога #$n закрыта зелёным тактом"
+          done

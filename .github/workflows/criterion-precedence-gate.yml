@@ -12,9 +12,11 @@ on:
       - "tools/criterion_precedence.py"
       - "tools/criterion_gate.py"
       - "tools/criterion_ledger.py"
+      - "tools/coordination_bench.py"
       - "tests/test_criterion_precedence.py"
       - "tests/test_criterion_gate.py"
       - "tests/test_criterion_ledger.py"
+      - "tests/test_coordination_bench.py"
       - "criterion_ledger.jsonl"
       - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
@@ -24,9 +26,11 @@ on:
       - "tools/criterion_precedence.py"
       - "tools/criterion_gate.py"
       - "tools/criterion_ledger.py"
+      - "tools/coordination_bench.py"
       - "tests/test_criterion_precedence.py"
       - "tests/test_criterion_gate.py"
       - "tests/test_criterion_ledger.py"
+      - "tests/test_coordination_bench.py"
       - "criterion_ledger.jsonl"
       - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
@@ -60,3 +64,5 @@ jobs:
         run: |
           python3 -m unittest discover -s tests -p "test_criterion_ledger.py" -v
           python3 tools/criterion_ledger.py --verify criterion_ledger.jsonl
+      - name: Coordination bench tests (issue #83, offline DI)
+        run: python3 -m unittest discover -s tests -p "test_coordination_bench.py" -v

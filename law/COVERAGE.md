@@ -1,4 +1,4 @@
-# ЗАКОН-СТРАЖ · покрытие законом завершённого результата 2026-12-31T09:50:49Z
+# ЗАКОН-СТРАЖ · покрытие законом завершённого результата 2026-12-31T10:23:41Z
 
 Вердикт: **CLEAN** · listing: `public` · владелец: `rtynbirf`
 
@@ -12,21 +12,9 @@
 | тел всего / живых / archived | 95 / 95 / 0 | перепись |
 | inaccessible/unknown | 0 | UNKNOWN ≠ FALSE |
 
-## Журнал дрейфа (против прошлого снапшота)
+## Журнал дрейфа
 
-| событие | тело | деталь |
-|---|---|---|
-| **BLOCK_ADDED** | rtynbirf/POLYMATH-ATLAS-GESTALT-CANON | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/cell-rs | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/edinyy-svod | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/github-runbook | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/karaoke-dream | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/markitdown | канонический блок появился |
-| **RECOVERED** | rtynbirf/pid-integrity | ссылка на закон восстановлена |
-| **BLOCK_ADDED** | rtynbirf/pid-integrity | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/polymat-hive | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/polymath-tools-atlas | канонический блок появился |
-| **BLOCK_ADDED** | rtynbirf/universal-agent | канонический блок появился |
+Дрейфа нет (снапшот первый или изменений против прошлого нет).
 
 ## Независимый канал (перекрёстная сверка)
 

@@ -1,7 +1,7 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-31T09:50:49Z",
+  "generated_at": "2026-12-31T10:23:41Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
@@ -1654,63 +1654,7 @@
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
-  "drift_events": [
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/cell-rs",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/edinyy-svod",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/github-runbook",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/karaoke-dream",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/markitdown",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "RECOVERED",
-      "repo": "rtynbirf/pid-integrity",
-      "detail": "ссылка на закон восстановлена"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/pid-integrity",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/polymat-hive",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/polymath-tools-atlas",
-      "detail": "канонический блок появился"
-    },
-    {
-      "type": "BLOCK_ADDED",
-      "repo": "rtynbirf/universal-agent",
-      "detail": "канонический блок появился"
-    }
-  ],
+  "drift_events": [],
   "sirena": {
     "action": "none"
   }

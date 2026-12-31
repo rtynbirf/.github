@@ -1,4 +1,4 @@
-# ЗАКОН-СТРАЖ · покрытие законом завершённого результата 2026-12-30T11:57:38Z
+# ЗАКОН-СТРАЖ · покрытие законом завершённого результата 2026-12-31T09:50:49Z
 
 Вердикт: **CLEAN** · listing: `public` · владелец: `rtynbirf`
 
@@ -6,8 +6,8 @@
 
 | метрика | значение | базис |
 |---|---|---|
-| reference (ссылка на закон) | **94/95** | живые репо, критерий LAW-02 |
-| block (канонический BEGIN/END) | **85/95** | живые репо, строже |
+| reference (ссылка на закон) | **95/95** | живые репо, критерий LAW-02 |
+| block (канонический BEGIN/END) | **95/95** | живые репо, строже |
 | исключения (окаменелости) | 0 | — |
 | тел всего / живых / archived | 95 / 95 / 0 | перепись |
 | inaccessible/unknown | 0 | UNKNOWN ≠ FALSE |
@@ -16,29 +16,23 @@
 
 | событие | тело | деталь |
 |---|---|---|
-| **COVERED_NEW** | rtynbirf/khozyain-mirror | новое живое репо с ссылкой на закон |
+| **BLOCK_ADDED** | rtynbirf/POLYMATH-ATLAS-GESTALT-CANON | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/cell-rs | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/edinyy-svod | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/github-runbook | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/karaoke-dream | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/markitdown | канонический блок появился |
+| **RECOVERED** | rtynbirf/pid-integrity | ссылка на закон восстановлена |
+| **BLOCK_ADDED** | rtynbirf/pid-integrity | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/polymat-hive | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/polymath-tools-atlas | канонический блок появился |
+| **BLOCK_ADDED** | rtynbirf/universal-agent | канонический блок появился |
 
 ## Независимый канал (перекрёстная сверка)
 
 Статус: **MATCH** · независимый канал согласен с переписью
 
 Канал: public-listing + raw.githubusercontent.com (другой сервер и другой код-путь, чем listings-API переписи). Приватная поверхность в этом канале невидима — UNKNOWN, не FALSE.
-
-## Живые тела без ссылки на закон (красная зона)
-
-- rtynbirf/pid-integrity — AGENTS.md живого репо не ссылается на закон
-
-## Живые тела с собственной секцией закона без канонического блока (известный разрыв раскатки, метрика block)
-
-- rtynbirf/POLYMATH-ATLAS-GESTALT-CANON
-- rtynbirf/cell-rs
-- rtynbirf/edinyy-svod
-- rtynbirf/github-runbook
-- rtynbirf/karaoke-dream
-- rtynbirf/markitdown
-- rtynbirf/polymat-hive
-- rtynbirf/polymath-tools-atlas
-- rtynbirf/universal-agent
 
 ## Остаточные границы (честно)
 

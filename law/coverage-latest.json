@@ -1,23 +1,23 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2026-12-30T11:57:38Z",
+  "generated_at": "2026-12-31T09:50:49Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
     "repos_total": 95,
     "live": 95,
     "archived": 0,
-    "ref_covered": 94,
-    "block_covered": 85,
-    "no_reference": 1,
+    "ref_covered": 95,
+    "block_covered": 95,
+    "no_reference": 0,
     "no_agents": 0,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "94/95",
-    "block": "85/95"
+    "reference": "95/95",
+    "block": "95/95"
   },
   "exceptions": [],
   "repos": [
@@ -60,16 +60,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "d61f9cdf71d199db1641abbd2199129fd9392631",
+      "agents_sha": "1c56cb12925b8e75ae24c32fd2c2b920037e9e00",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/agryp",
@@ -111,16 +112,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "597cbfab3973be0b78e41b02d3b73aefb68f5cdd",
+      "agents_sha": "aabb2271f8eb4149332556529b1cb94b8bc9db95",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/cell-swarm",
@@ -332,16 +334,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "ef92eaf4ef98c1a841512b3b45c14d550d7beadb",
+      "agents_sha": "4e9958397a52efee4c72419dfb20d0689a5d1bdb",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/ekonomika",
@@ -468,16 +471,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "35cb956c3618aa61664be46f0856ae6e15dd0fb7",
+      "agents_sha": "0337ef153adeb9277dc1b64e878f94da292d718b",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/global-practice-atlas",
@@ -587,16 +591,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "b0ecd079530494c49114246e49b2b6116d4df9a8",
+      "agents_sha": "10d16ee8736fb99e92ac036503442425db41cb8f",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/karta",
@@ -638,7 +643,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "cde631cd68f15682ac29c270480e850754675455",
+      "agents_sha": "ccc13b91738f4621fe4d56f347fffa6b54380254",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -774,16 +779,17 @@
       "archived": false,
       "private": false,
       "fork": true,
-      "agents_sha": "a396d2044fbabdd2dab25a6f2e8f54c4631be2de",
+      "agents_sha": "f52a82ec1a8a110b412bf77e369dbaadda30949d",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/meta",
@@ -944,12 +950,16 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "f69549753bb280fcaa71dcd882e694e63cd193ce",
-      "ref_needles": [],
-      "block": false,
-      "covered_ref": false,
-      "state": "NO_REFERENCE",
-      "reason": "AGENTS.md живого репо не ссылается на закон"
+      "agents_sha": "2e5ccbac5bceed6a931a91af15a5a0879f0979e3",
+      "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
+        "REPOSITORY_LAW",
+        "закон завершённого результата"
+      ],
+      "block": true,
+      "covered_ref": true,
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/polimat-hub",
@@ -991,16 +1001,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "107e961309b33c59da8b1d297bdf0edfeedd7f17",
+      "agents_sha": "d63771ee2acf95d863280e3a9c6fbb72096f8732",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/polymath-atlas",
@@ -1127,16 +1138,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "70f67c898a076f2260dc60b99cb74cf356a12eba",
+      "agents_sha": "f0115932aa67ca01cf643992bd2cd448b0e2b51c",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/protochelovek",
@@ -1279,7 +1291,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "faf1df87a545f0717d6e0cd8f9922b7021450614",
+      "agents_sha": "202132d5ca9b95121f9cc84741fbbf8d4ddcbe11",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW"
@@ -1532,15 +1544,17 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "0ad11d1e48be56b15142a20328929957f540925a",
+      "agents_sha": "2f5f36a16f5ae0571c768a05872e332143139642",
       "ref_needles": [
+        "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
+        "закон завершённого результата",
         "Закон завершённого результата"
       ],
-      "block": false,
+      "block": true,
       "covered_ref": true,
-      "state": "COVERED_REF",
-      "reason": "ссылка на закон есть, канонического блока нет (собственная секция)"
+      "state": "COVERED_BLOCK",
+      "reason": "ссылка на закон + канонический блок"
     },
     {
       "repo": "rtynbirf/voice-atlas-llm",
@@ -1633,18 +1647,68 @@
     "status": "MATCH",
     "total": 95,
     "live": 95,
-    "ref_covered": 94,
-    "block_covered": 85,
-    "census_ref_covered": 94,
-    "census_block_covered": 85,
+    "ref_covered": 95,
+    "block_covered": 95,
+    "census_ref_covered": 95,
+    "census_block_covered": 95,
     "reason": "независимый канал согласен с переписью"
   },
   "verdict": "CLEAN",
   "drift_events": [
     {
-      "type": "COVERED_NEW",
-      "repo": "rtynbirf/khozyain-mirror",
-      "detail": "новое живое репо с ссылкой на закон"
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/POLYMATH-ATLAS-GESTALT-CANON",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/cell-rs",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/edinyy-svod",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/github-runbook",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/karaoke-dream",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/markitdown",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "RECOVERED",
+      "repo": "rtynbirf/pid-integrity",
+      "detail": "ссылка на закон восстановлена"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/pid-integrity",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/polymat-hive",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/polymath-tools-atlas",
+      "detail": "канонический блок появился"
+    },
+    {
+      "type": "BLOCK_ADDED",
+      "repo": "rtynbirf/universal-agent",
+      "detail": "канонический блок появился"
     }
   ],
   "sirena": {

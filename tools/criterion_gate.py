@@ -40,6 +40,7 @@ from __future__ import annotations
 import argparse
 import fnmatch
 import json
+from pathlib import Path
 import os
 import sys
 import urllib.error
@@ -261,9 +262,13 @@ def main(argv: list) -> int:
           file=sys.stderr)
 
     if args.append_ledger:
-        with open(args.append_ledger, "a", encoding="utf-8") as f:
-            f.write(line + "\n")
-        print(f"записано append-only в {args.append_ledger}", file=sys.stderr)
+        # Запись в журнале — сцепленная (n/prev/h): issue #81, Ст. 5.
+        sys.path.insert(0, str(Path(__file__).resolve().parent))
+        from criterion_ledger import append_entry
+        entry = append_entry(args.append_ledger, entry)
+        print(f"записано append-only (в цепи, n={entry.get('n')}, "
+              f"h={entry.get('h', '')[:12]}…) в {args.append_ledger}",
+              file=sys.stderr)
 
     return EXIT[entry["verdict"]]
 

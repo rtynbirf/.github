@@ -1,0 +1,19 @@
+{
+  "repo": "rtynbirf/.github",
+  "pr": 82,
+  "base_branch": "main",
+  "tier": "machine_reproducible",
+  "action": "журнал критерия как хеш-цепь (issue #81): генезис-обязательство 67-строчного префикса, n/prev/h, verify-гейт в CI; приёмка критерий-гейтом (Ст. 1, Ст. 6 машина-ветвь)",
+  "max_files": 8,
+  "allowed_paths": [
+    "tools/criterion_ledger.py",
+    "tools/criterion_gate.py",
+    "tests/test_criterion_ledger.py",
+    ".github/workflows/criterion-precedence-gate.yml",
+    ".github/workflows/smoke.yml",
+    "law/manifests/*.json",
+    "criterion_ledger.jsonl"
+  ],
+  "forbidden_paths": ["CRITERION_LAW.md", "REPOSITORY_LAW.md", "AGENTS.md", "scripts/**", "protocol/**"],
+  "note": "История журнала не переписывается: criterion_ledger.jsonl в диффе отсутствует (цепь стартует append-only на main после merge). Прибор: самотест 13/13 классов подделок; юнит-тесты 17; verify текущего main-журнала: ЦЕПЬ ЦЕЛА (генезис-префикс валиден)."
+}

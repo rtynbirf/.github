@@ -15,3 +15,8 @@ jobs:
       - run: python3 tests/test_smoke.py
       - run: python3 tests/test_account_mandate_sync.py
       - run: python3 tests/test_law_coverage.py
+      # Критерий-люкс (issue #81): полис A1, гейт, хеш-цепь журнала — на каждом пуше
+      - run: python3 tests/test_criterion_precedence.py
+      - run: python3 tests/test_criterion_gate.py
+      - run: python3 tests/test_criterion_ledger.py
+      - run: python3 tools/criterion_ledger.py --verify criterion_ledger.jsonl

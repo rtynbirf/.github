@@ -11,8 +11,11 @@ on:
       - "CRITERION_LAW.md"
       - "tools/criterion_precedence.py"
       - "tools/criterion_gate.py"
+      - "tools/criterion_ledger.py"
       - "tests/test_criterion_precedence.py"
       - "tests/test_criterion_gate.py"
+      - "tests/test_criterion_ledger.py"
+      - "criterion_ledger.jsonl"
       - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
   pull_request:
@@ -20,8 +23,11 @@ on:
       - "CRITERION_LAW.md"
       - "tools/criterion_precedence.py"
       - "tools/criterion_gate.py"
+      - "tools/criterion_ledger.py"
       - "tests/test_criterion_precedence.py"
       - "tests/test_criterion_gate.py"
+      - "tests/test_criterion_ledger.py"
+      - "criterion_ledger.jsonl"
       - "law/manifests/**"
       - ".github/workflows/criterion-precedence-gate.yml"
   workflow_dispatch: {}
@@ -50,3 +56,7 @@ jobs:
         run: python3 -m unittest discover -s tests -p "test_criterion_precedence.py" -v
       - name: Criterion-gate tests (Ст. 1/5/6, offline DI)
         run: python3 -m unittest discover -s tests -p "test_criterion_gate.py" -v
+      - name: Criterion-ledger chain tests + verify (Ст. 5, issue #81)
+        run: |
+          python3 -m unittest discover -s tests -p "test_criterion_ledger.py" -v
+          python3 tools/criterion_ledger.py --verify criterion_ledger.jsonl

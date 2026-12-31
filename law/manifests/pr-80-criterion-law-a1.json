@@ -1,0 +1,20 @@
+{
+  "repo": "rtynbirf/.github",
+  "pr": 80,
+  "base_branch": "main",
+  "tier": "machine_reproducible",
+  "action": "поправка A1 к CRITERION_LAW (issue #79): прецедентность L0–L3, слово владельца как ввод; приёмка критерий-гейтом по Ст. 1 и Ст. 6 (машина-ветвь)",
+  "max_files": 10,
+  "allowed_paths": [
+    "CRITERION_LAW.md",
+    "tools/criterion_precedence.py",
+    "tools/criterion_gate.py",
+    "tests/test_criterion_precedence.py",
+    "tests/test_criterion_gate.py",
+    ".github/workflows/criterion-precedence-gate.yml",
+    "criterion_ledger.jsonl",
+    "law/manifests/*.json"
+  ],
+  "forbidden_paths": [],
+  "note": "Дифф аддитивен: закон +38 строк, полис/тесты/гейт/манифесты — новые файлы; журнал +2 строки append-only. Дословное сохранение спорного предложения ст. 3 проверено тестом test_original_owner_override_sentence_preserved_verbatim."
+}

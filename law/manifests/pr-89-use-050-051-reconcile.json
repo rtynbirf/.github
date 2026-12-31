@@ -1,0 +1,14 @@
+{
+  "repo": "rtynbirf/polymath-multiagent",
+  "pr": 89,
+  "base_branch": "main",
+  "tier": "machine_reproducible",
+  "action": "docs(USE): reconcile STATUS/TASKS с текущим main (USE-050/051 VERIFIED, USE-057 merged); снят интеграционный блокер 16-behind; приёмка критерий-гейтом",
+  "max_files": 2,
+  "allowed_paths": [
+    "projects/USE/STATUS.md",
+    "projects/USE/TASKS.md"
+  ],
+  "forbidden_paths": ["prototype/**", ".github/**", "*.py", "dm/**", "INV_LEDGER.jsonl", "MISTAKES.md", "universal/**", "polymath/**", "tests/**"],
+  "note": "Чистый docs-only дифф против main; обе истории STATUS сохранены; буллет USE-057 обновлён фактом merge PR #90 (d461430a76c1272005ca2ad76a347a42490113d3)."
+}

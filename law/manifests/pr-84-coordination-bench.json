@@ -1,0 +1,19 @@
+{
+  "repo": "rtynbirf/.github",
+  "pr": 84,
+  "base_branch": "main",
+  "tier": "machine_reproducible",
+  "action": "домашний Silo-Bench: измерение координационных издержек флота (issue #83); приёмка критерий-гейтом (Ст. 1, Ст. 6 машина-ветвь)",
+  "max_files": 8,
+  "allowed_paths": [
+    "tools/coordination_bench.py",
+    "tests/test_coordination_bench.py",
+    ".github/workflows/coordination-tact.yml",
+    ".github/workflows/criterion-precedence-gate.yml",
+    ".github/workflows/smoke.yml",
+    "law/coordination/**",
+    "law/manifests/*.json"
+  ],
+  "forbidden_paths": ["CRITERION_LAW.md", "REPOSITORY_LAW.md", "AGENTS.md", "criterion_ledger.jsonl", "scripts/**", "protocol/**"],
+  "note": "Прибор откалиброван по сырой ленте до публикации: merge=action'merged'; метрика коммитов отсутствует (лента не отдаёт size) — UNKNOWN, не ложный ноль. Первый снимок: 300 событий, 87 коорд./187 prod, 11 слитых PR, 1.28 действий на вердикт. Замер — индикатор, не гейт."
+}

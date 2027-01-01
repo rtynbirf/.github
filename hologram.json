@@ -2,7 +2,7 @@
  "hologram": 1,
  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
  "n": 95,
- "storage": 89,
+ "storage": 61,
  "r": 3,
  "self": {
   "name": ".github",
@@ -403,6 +403,18 @@
    "name": "mirror-vault",
    "desc": "Зеркало-хранилище аккаунта rtynbirf: release-активы = части полного зеркала. Сборка: скачать все активы release mirror-2026-12-01 в одну папку, bash СОБРАТЬ-ЗЕРКАЛО.sh",
    "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "noosetka",
+   "desc": "НООСЕТКА · ПУЛЬТ МИРОВ — бейдж-виджет дома: состояние миров вымеряется, не декларируется. GHOST → WIRE → LIVE → READY · REVE: layout → render",
+   "lang": "Python",
+   "cluster": ""
+  },
+  {
+   "name": "polymath-stckg-core",
+   "desc": "ST-CKG → Lean 4 bridge contract: 11 machine-verified theorems, 0 sorry, kernel-audited axiom surface. GATE 7R runs as CI — the contract defends itself.",
+   "lang": "Lean",
    "cluster": ""
   },
   {

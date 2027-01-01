@@ -8,4 +8,4 @@ permissions:
 jobs:
   witness:
     # SSOT: rtynbirf/khozyain · автомат свидетеля · НОСИТЕЛЬ СМЕРТЕН = КОММИТ НЕТ
-    uses: rtynbirf/khozyain/.github/workflows/witness.yml@be64e5710168543f7e866c478cba31af5c67df56 # main · SHA резолвнут живым GET (T4, пиннинг, 2026-12-14)
+    uses: rtynbirf/khozyain/.github/workflows/witness.yml@52283a401293813d3d8cc83a4b6b069508451868 # main · SHA резолвнут живым GET (T4, пиннинг, 2026-12-14)

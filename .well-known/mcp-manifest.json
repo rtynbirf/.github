@@ -1,8 +1,8 @@
 {
  "schema": "account-projections/1",
  "generated_from": "ACCOUNT.json",
- "merkle_root": "9daf4c8fe9558f34f521d9f8f8b0d6bd37dcfb37334c66a2d47f7e0dce657deb",
- "generated_at": "2026-12-31T10:50:41Z",
+ "merkle_root": "8f471651d27531cf80b0312d3259c729ff9f9d7455e14a78a082c9ff9f085c56",
+ "generated_at": "2027-01-01T10:59:59Z",
  "server": {
   "name": "rtynbirf-organism",
   "version": "1",
@@ -12,7 +12,7 @@
   {
    "uri": "account://catalog",
    "name": "Каталог организма",
-   "description": "95 репозиториев, мерkle-корень 9daf4c8fe9558f34…",
+   "description": "95 репозиториев, мерkle-корень 8f471651d27531cf…",
    "mimeType": "application/json",
    "source": "ACCOUNT.json"
   },

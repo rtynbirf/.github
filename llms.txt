@@ -1,7 +1,7 @@
 # rtynbirf — организм (account/1)
 
 > Один файл = весь аккаунт: 95 репозиториев,
-> мерkle-корень 9daf4c8fe9558f34… Каталог: ACCOUNT.json.
+> мерkle-корень 8f471651d27531cf… Каталог: ACCOUNT.json.
 > Канон: АККАУНТ=API без адаптеров вендоров — git+манифесты, вендор = транспорт.
 
 /.github [Python] [MIT]
@@ -137,7 +137,7 @@
 /polymath-tools-atlas [HTML] [MIT]
   topics: atlas, html, pid1, polymath
 /protochelovek [Python] [MIT]
-  topics: pid1
+  topics: corpus-audit, pid1, provenance, research-corpus, semantic-core
 /red-thread-debt-audit [Python] [CC-BY-4.0]
   topics: audit, debt, economics, pid1, python
 /release-vault [Python] [MIT]

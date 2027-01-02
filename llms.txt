@@ -1,7 +1,7 @@
 # rtynbirf — организм (account/1)
 
 > Один файл = весь аккаунт: 95 репозиториев,
-> мерkle-корень 8f471651d27531cf… Каталог: ACCOUNT.json.
+> мерkle-корень 4c1fd5d72daaadc9… Каталог: ACCOUNT.json.
 > Канон: АККАУНТ=API без адаптеров вендоров — git+манифесты, вендор = транспорт.
 
 /.github [Python] [MIT]
@@ -32,10 +32,13 @@
   topics: agent-governance, doctrine, governance, pid1, ssot
 /domovenok [TypeScript] [MIT]
   topics: dashboard, home-automation, nextjs, pid1, prisma, typescript
+  (архив)
 /domovoy [PowerShell] [MIT]
   topics: book, domovoy, folklore, pid1
+  (архив)
 /domovoy-ritual [Python] [MIT]
   topics: discipline, finite-state-machine, home-automation, pid1, python, ritual
+  (архив)
 /domovoy-tweaker [PowerShell] [MIT]
   topics: drift-detection, ledger, pid1, powershell, system-tuning, tweaker, windows
 /door-zero [Python] [MIT]
@@ -44,18 +47,22 @@
   topics: book, constitution, doctrine, pid1, polymat, revo, svod
 /ekonomika [Python] [MIT]
   topics: book, doctrine, economics, pid1
+  (архив)
 /ekspozicii [HTML] [MIT]
   topics: book, doctrine, exposition, pid1
+  (архив)
 /factum [Python] [MIT]
   topics: alife, emergence, fsm, pid1, python
 /fond-host [Python] [MIT]
   topics: cors, fond-host, minus-fund, pages, pid1, static-host
 /free-man [Python] [NOASSERTION]
   topics: adblocker, chrome-extension, declarative-net-request, digital-sovereignty, local-first, manifest-v3, no-telemetry, pid1, privacy, self-defense, tracker-blocker
+  (архив)
 /genesis-v05 [Python] [MIT]
   topics: audit, fail-closed, fixed-point, genesis, knaster-tarski, ledger, meta-operator, pid1, polymath, python, witness
 /github-doctrine [Python] [MIT]
   topics: book, ci-cd, doctrine, github, pid1
+  (архив)
 /github-runbook [Python] [CC-BY-4.0]
   topics: best-practices, branch-protection, devops, github, pid1, python, runbook
 /global-practice-atlas [Python] [NOASSERTION]
@@ -82,8 +89,10 @@
   topics: pid1
 /language-through-the-ages [HTML] [CC-BY-4.0]
   topics: exposition, history, html, linguistics, pid1, typography
+  (архив)
 /lean-canon [Lean] [MIT]
   topics: book, canon, formal-methods, lean, pid1
+  (архив)
 /lex-domus [Python] [MIT]
   topics: append-only, claim-evidence, hash-chain, house-law, ledger, pid1
 /lex-naturae [Python] [MIT]
@@ -92,6 +101,7 @@
   topics: agent-infrastructure, audit, pid1, python, testing
 /linguistic-code [Python] [MIT]
   topics: language, manifesto, philosophy, pid1, python
+  (архив)
 /markitdown [Python] [MIT]
   topics: document-conversion, docx, lab-cell, markdown, pdf, pid1, python
 /meta [Python] [MIT]
@@ -110,6 +120,7 @@
   topics: ai-agents, constitution, governance, manifesto, pid1, python, singularity
 /os-forge [Python] [MIT]
   topics: automation, batch-file, pid1, shell, system-diagnostics, windows
+  (архив)
 /phoenix-engine [HTML] [MIT]
   topics: atlas, github-pages, interactive, knowledge-graph, pid1, polimat, provenance, vanilla-js
 /pid-integrity [Python] [MIT]
@@ -122,30 +133,38 @@
   topics: ai-agents, automation, autonomous-agents, copilot, gguf, github-actions, llama-cpp, multi-agent, pid1, polymat, russian
 /polymath-atlas [Python] [NOASSERTION]
   topics: atlas, audit, formal-verification, lean4, pid1, polymath
+  (архив)
 /polymath-atlas-v107 [Python] [MIT]
   topics: atlas, lean, pid1, polymath
+  (архив)
 /polymath-core [Python] [MIT]
   topics: book, core, pid1, polymat
+  (архив)
 /polymath-gen [Python] [MIT]
   topics: ai-agent, automation, media-generation, pid1, polymath, prompt-engineering, python
+  (архив)
 /polymath-multiagent [Python] [MIT]
   topics: agent, pid1, polymath, python
 /polymath-os [Python] [MIT]
   topics: bootstrap, linux-from-scratch, media, operating-system, pid1, polymath, python, sovereignty
 /polymath-stckg-core [Lean] [MIT]
   topics: formal-verification, lean, lean4, pid1, polymath, theorem-proving
+  (архив)
 /polymath-tools-atlas [HTML] [MIT]
   topics: atlas, html, pid1, polymath
+  (архив)
 /protochelovek [Python] [MIT]
   topics: corpus-audit, pid1, provenance, research-corpus, semantic-core
 /red-thread-debt-audit [Python] [CC-BY-4.0]
   topics: audit, debt, economics, pid1, python
+  (архив)
 /release-vault [Python] [MIT]
   topics: backup, encryption, pid1, releases, vault
 /relomat [Python] [NOASSERTION]
   topics: finite-state-machine, pid1, python, stdlib, typed-relations
 /rent-mechanism-q43 [Python] [CC-BY-4.0]
   topics: economics, invariants, mechanism-design, pid1, python, rent
+  (архив)
 /repo-doctrine [Python] [CC-BY-4.0]
   topics: best-practices, devops, doctrine, documentation, github, pid1, python
 /repo-seed [Python] [CC-BY-4.0]
@@ -162,10 +181,12 @@
   topics: dynamical-systems, pid1, protocol, python, simulation, swarm
 /ruvson [Python] [MIT]
   topics: book, lyrics, pid1, ruvson
+  (архив)
 /ruvson-lyrics [JavaScript] [MIT]
   topics: archive, javascript, lyrics, music, pid1, songwriting
 /ruvson-rse2 [Python] [MIT]
   topics: ai, music-generation, pid1, pipeline, python, songwriting
+  (архив)
 /singulyar [HTML] [MIT]
   topics: karaoke, offline, pid1, player, ruvson
 /singulyar-a0-audit [Python] [MIT]
@@ -176,24 +197,31 @@
   topics: autonomy, browser-extension, chrome, house, pid1, shield
 /task-graph-propagator [Python] [Apache-2.0]
   topics: graph-algorithms, pid1, python, semirings, task-scheduling
+  (архив)
 /uace [JavaScript] [MIT]
   topics: book, doctrine, pid1, uace
+  (архив)
 /uace-pml [JavaScript] [MIT]
   topics: archive, browser, chat-export, evidence, javascript, pid1, uace, userscript
 /uace-polymat [JavaScript] [MIT]
   topics: chrome-extension, cookies, javascript, mv3, pid1, privacy, uace, userscript
+  (архив)
 /universal-agent [Python] [MIT]
   topics: agent, ai-agent, architecture, autonomous-agents, llm, pid1, python
+  (архив)
 /voice-atlas-llm [Python] [MIT]
   topics: atlas, llm, lora, pid1, python, speech, tts, voice-cloning
 /web-evolution-1991-2026 [HTML] [CC-BY-4.0]
   topics: accessibility, exposition, html, pid1, timeline, web-history
+  (архив)
 /windows-chronicle [Python] [CC-BY-4.0]
   topics: chronicle, history, microsoft, pid1, python, windows
+  (архив)
 /witness-protocol [Python] [CC-BY-4.0]
   topics: acceptance, agent-system, evidence, integrity, json-schema, pid1, protocol, provenance, stdlib, verification, witness
 /yazyk-skvoz-epohi [HTML] [NOASSERTION]
   topics: essay, finite-state-machine, html, linguistics, pid1, russian, typography
+  (архив)
 
 ## Проверка целостности
 

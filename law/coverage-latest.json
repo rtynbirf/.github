@@ -1,25 +1,54 @@
 {
   "schema_version": "1.0",
   "guard": "ЗАКОН-СТРАЖ",
-  "generated_at": "2027-01-01T12:55:00Z",
+  "generated_at": "2027-01-02T11:34:37Z",
   "owner": "rtynbirf",
   "listing_mode": "public",
   "totals": {
-    "repos_total": 95,
-    "live": 95,
-    "archived": 0,
-    "ref_covered": 95,
-    "block_covered": 95,
+    "repos_total": 96,
+    "live": 68,
+    "archived": 28,
+    "ref_covered": 67,
+    "block_covered": 67,
     "no_reference": 0,
-    "no_agents": 0,
+    "no_agents": 1,
     "inaccessible_or_net": 0,
     "private_invisible_owner_mode": 0
   },
   "coverage": {
-    "reference": "95/95",
-    "block": "95/95"
+    "reference": "67/68",
+    "block": "67/68"
   },
-  "exceptions": [],
+  "exceptions": [
+    "rtynbirf/domovenok",
+    "rtynbirf/domovoy",
+    "rtynbirf/domovoy-ritual",
+    "rtynbirf/ekonomika",
+    "rtynbirf/ekspozicii",
+    "rtynbirf/free-man",
+    "rtynbirf/github-doctrine",
+    "rtynbirf/language-through-the-ages",
+    "rtynbirf/lean-canon",
+    "rtynbirf/linguistic-code",
+    "rtynbirf/os-forge",
+    "rtynbirf/polymath-atlas",
+    "rtynbirf/polymath-atlas-v107",
+    "rtynbirf/polymath-core",
+    "rtynbirf/polymath-gen",
+    "rtynbirf/polymath-stckg-core",
+    "rtynbirf/polymath-tools-atlas",
+    "rtynbirf/red-thread-debt-audit",
+    "rtynbirf/rent-mechanism-q43",
+    "rtynbirf/ruvson",
+    "rtynbirf/ruvson-rse2",
+    "rtynbirf/task-graph-propagator",
+    "rtynbirf/uace",
+    "rtynbirf/uace-polymat",
+    "rtynbirf/universal-agent",
+    "rtynbirf/web-evolution-1991-2026",
+    "rtynbirf/windows-chronicle",
+    "rtynbirf/yazyk-skvoz-epohi"
+  ],
   "repos": [
     {
       "repo": "rtynbirf/.github",
@@ -210,6 +239,19 @@
       "reason": "ссылка на закон + канонический блок"
     },
     {
+      "repo": "rtynbirf/dashboard",
+      "branch": "main",
+      "archived": false,
+      "private": false,
+      "fork": false,
+      "agents_sha": null,
+      "ref_needles": [],
+      "block": false,
+      "covered_ref": false,
+      "state": "NO_AGENTS",
+      "reason": "AGENTS.md отсутствует на default branch (404)"
+    },
+    {
       "repo": "rtynbirf/disciplina-myshleniya",
       "branch": "main",
       "archived": false,
@@ -246,7 +288,7 @@
     {
       "repo": "rtynbirf/domovenok",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "40a96a9034be330a7d3c767f3c6fb6d6d8ada663",
@@ -258,12 +300,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/domovoy",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "d6e8036dd4887a7607f17e22f0ee2163fcdfc43c",
@@ -275,12 +317,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/domovoy-ritual",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "0ac192fb96b0a82e2aae187ad4fe4f9767bad478",
@@ -292,7 +334,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/domovoy-tweaker",
@@ -349,7 +391,7 @@
     {
       "repo": "rtynbirf/ekonomika",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "99f1fd61328597f31bd709e4968854780c9a2462",
@@ -361,12 +403,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/ekspozicii",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "b15829b9e277de9acd94f220b05f7c014981fab7",
@@ -378,7 +420,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/factum",
@@ -417,7 +459,7 @@
     {
       "repo": "rtynbirf/free-man",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "e4dd66118693b3a822b7969126efe97bc5a1b6aa",
@@ -429,7 +471,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/genesis-v05",
@@ -451,7 +493,7 @@
     {
       "repo": "rtynbirf/github-doctrine",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "e16a7dbe8df98a2cd71d2e35e6582f029a0d8752",
@@ -463,7 +505,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/github-runbook",
@@ -660,7 +702,7 @@
       "archived": false,
       "private": false,
       "fork": false,
-      "agents_sha": "cde631cd68f15682ac29c270480e850754675455",
+      "agents_sha": "ccc13b91738f4621fe4d56f347fffa6b54380254",
       "ref_needles": [
         "PRODUCT-COMPLETION-LAW",
         "REPOSITORY_LAW",
@@ -674,7 +716,7 @@
     {
       "repo": "rtynbirf/language-through-the-ages",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "043dc7e1662021ef9188fae9619a13ed43c7d97b",
@@ -686,12 +728,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/lean-canon",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "19793b7be0193b68f053562c8efa71d3297ceae4",
@@ -703,7 +745,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/lex-domus",
@@ -759,7 +801,7 @@
     {
       "repo": "rtynbirf/linguistic-code",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "60bdb882655e4296bed95bc94f99c1db8dbc69b6",
@@ -771,7 +813,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/markitdown",
@@ -913,7 +955,7 @@
     {
       "repo": "rtynbirf/os-forge",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "090918541a8f103514a216b3426e58c91d95df7a",
@@ -925,7 +967,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/phoenix-engine",
@@ -1016,7 +1058,7 @@
     {
       "repo": "rtynbirf/polymath-atlas",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "1135ee1fb1496215be76f10618c6154ae6ca85dd",
@@ -1028,12 +1070,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/polymath-atlas-v107",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "bb75b3e35120f7efb8f89df867786fcedd5050cd",
@@ -1045,12 +1087,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/polymath-core",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "d4e3a9e4de92d21eb141ae993c423f526fd0742d",
@@ -1062,12 +1104,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/polymath-gen",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "eea0fd959885780ae2fbe156d81bcefa306a6212",
@@ -1079,7 +1121,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/polymath-multiagent",
@@ -1118,7 +1160,7 @@
     {
       "repo": "rtynbirf/polymath-stckg-core",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "5206ec2428fc9945602886885dff0af30af78a06",
@@ -1130,12 +1172,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/polymath-tools-atlas",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "f0115932aa67ca01cf643992bd2cd448b0e2b51c",
@@ -1148,7 +1190,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/protochelovek",
@@ -1169,7 +1211,7 @@
     {
       "repo": "rtynbirf/red-thread-debt-audit",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "02ab14628cfabffe59460e67a3595ff520a3ded2",
@@ -1181,7 +1223,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/release-vault",
@@ -1220,7 +1262,7 @@
     {
       "repo": "rtynbirf/rent-mechanism-q43",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "340c9d36ba9f1cf54cff18432cd57ebbc087b9da",
@@ -1232,7 +1274,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/repo-doctrine",
@@ -1355,7 +1397,7 @@
     {
       "repo": "rtynbirf/ruvson",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "0130b4e7f377ab371d2aca5033ab37739eb6f1ea",
@@ -1367,7 +1409,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/ruvson-lyrics",
@@ -1389,7 +1431,7 @@
     {
       "repo": "rtynbirf/ruvson-rse2",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "f636f6616911846e53674d5ae3e45b115ad668d6",
@@ -1401,7 +1443,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/singulyar",
@@ -1473,7 +1515,7 @@
     {
       "repo": "rtynbirf/task-graph-propagator",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "d4440f5947b92e4d1f63d0028c9ef04a3eb722de",
@@ -1485,12 +1527,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/uace",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "a63ad81e08af44e511d39412aa9372af9de32d86",
@@ -1502,7 +1544,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/uace-pml",
@@ -1524,7 +1566,7 @@
     {
       "repo": "rtynbirf/uace-polymat",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "4a889b3cf705abd199162462fdcd7d953faf6831",
@@ -1536,12 +1578,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/universal-agent",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "2f5f36a16f5ae0571c768a05872e332143139642",
@@ -1554,7 +1596,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/voice-atlas-llm",
@@ -1576,7 +1618,7 @@
     {
       "repo": "rtynbirf/web-evolution-1991-2026",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "d41f04de66c6372ac0e3d067e7e595b8018522ed",
@@ -1588,12 +1630,12 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/windows-chronicle",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "fe5d68ac069f588f3adeecd45df2b0074beb02cc",
@@ -1605,7 +1647,7 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     },
     {
       "repo": "rtynbirf/witness-protocol",
@@ -1627,7 +1669,7 @@
     {
       "repo": "rtynbirf/yazyk-skvoz-epohi",
       "branch": "main",
-      "archived": false,
+      "archived": true,
       "private": false,
       "fork": false,
       "agents_sha": "ab517c02c44108fc48016c2bb92aaaef38489c5b",
@@ -1639,22 +1681,157 @@
       "block": true,
       "covered_ref": true,
       "state": "COVERED_BLOCK",
-      "reason": "ссылка на закон + канонический блок"
+      "reason": "EXCEPTION_ARCHIVED: окаменелость не переписывается по конструкции (LAW-02)"
     }
   ],
   "cross_check": {
     "mode": "public-listing+raw",
-    "status": "MATCH",
-    "total": 95,
-    "live": 95,
-    "ref_covered": 95,
-    "block_covered": 95,
-    "census_ref_covered": 95,
-    "census_block_covered": 95,
-    "reason": "независимый канал согласен с переписью"
+    "status": "UNKNOWN",
+    "reason": "raw-канал: 1 AGENTS.md недоступны — сверка неполна, не красный"
   },
   "verdict": "CLEAN",
-  "drift_events": [],
+  "drift_events": [
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/domovenok",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/domovoy",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/domovoy-ritual",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/ekonomika",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/ekspozicii",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/free-man",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/github-doctrine",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/language-through-the-ages",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/lean-canon",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/linguistic-code",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/os-forge",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-atlas",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-atlas-v107",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-core",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-gen",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-stckg-core",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/polymath-tools-atlas",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/red-thread-debt-audit",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/rent-mechanism-q43",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/ruvson",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/ruvson-rse2",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/task-graph-propagator",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/uace",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/uace-polymat",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/universal-agent",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/web-evolution-1991-2026",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/windows-chronicle",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    },
+    {
+      "type": "ARCHIVED",
+      "repo": "rtynbirf/yazyk-skvoz-epohi",
+      "detail": "живое репо стало окаменелостью (исключение по конструкции)"
+    }
+  ],
   "sirena": {
     "action": "none"
   }

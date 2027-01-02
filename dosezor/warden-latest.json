@@ -1,17 +1,48 @@
 {
- "generated": "2027-01-01T15:51:35.281135+00:00",
- "run_id": "53161551463",
- "run_url": "https://github.com/rtynbirf/.github/actions/runs/53161551463",
+ "generated": "2027-01-02T14:33:16.963403+00:00",
+ "run_id": "53311186358",
+ "run_url": "https://github.com/rtynbirf/.github/actions/runs/53311186358",
  "mode": "schedule",
- "verdict": "🟢 КАНОН, ПЕЧАТЬ И СНИМКИ ЗДОРОВЫ",
- "alarms": [],
+ "verdict": "🚨 ДИВЕРГЕНЦИЙ: 1",
+ "alarms": [
+  "НОВАЯ ПЕЧАТЬ (стало archived): domovenok, domovoy, domovoy-ritual, ekonomika, ekspozicii, free-man, github-doctrine, language-through-the-ages, lean-canon, linguistic-code, os-forge, polymath-atlas, polymath-atlas-v107, polymath-core, polymath-gen, polymath-stckg-core, polymath-tools-atlas, red-thread-debt-audit, rent-mechanism-q43, ruvson, ruvson-rse2, task-graph-propagator, uace, uace-polymat, universal-agent, web-evolution-1991-2026, windows-chronicle, yazyk-skvoz-epohi"
+ ],
  "seal": {
-  "sealed": 0,
-  "live": 94,
-  "note": "сверено с baseline от 2026-12-31",
+  "sealed": 28,
+  "live": 67,
+  "note": "сверено с baseline от 2027-01-01",
   "diff": {
    "unsealed": [],
-   "newly_sealed": []
+   "newly_sealed": [
+    "domovenok",
+    "domovoy",
+    "domovoy-ritual",
+    "ekonomika",
+    "ekspozicii",
+    "free-man",
+    "github-doctrine",
+    "language-through-the-ages",
+    "lean-canon",
+    "linguistic-code",
+    "os-forge",
+    "polymath-atlas",
+    "polymath-atlas-v107",
+    "polymath-core",
+    "polymath-gen",
+    "polymath-stckg-core",
+    "polymath-tools-atlas",
+    "red-thread-debt-audit",
+    "rent-mechanism-q43",
+    "ruvson",
+    "ruvson-rse2",
+    "task-graph-propagator",
+    "uace",
+    "uace-polymat",
+    "universal-agent",
+    "web-evolution-1991-2026",
+    "windows-chronicle",
+    "yazyk-skvoz-epohi"
+   ]
   }
  },
  "canon_workflows": {
@@ -28,7 +59,7 @@
  "snapshots": {
   "account-sentinel-latest.json": {
    "generated": "2026-12-28T17:10:16.791713+00:00",
-   "age_days": 3.95
+   "age_days": 4.89
   }
  },
  "registry10_footprints": {
@@ -45,5 +76,5 @@
    "url": "https://github.com/rtynbirf/github-runbook/issues/10#issuecomment-6771112727"
   }
  },
- "fingerprint": "ba4788b226aa8dc2"
+ "fingerprint": "da3f743d4852ce92"
 }

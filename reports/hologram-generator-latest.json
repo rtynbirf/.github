@@ -3,7 +3,7 @@
  "wave": "волна 50",
  "law": "осколок рождается в доме и сразу с \\n; класс, не симптом (канон волн 8 и 49)",
  "token_mode": "ACCOUNT_TOKEN (срез /users — публичный канон, лимит снят)",
- "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 95, архив 28",
+ "universe_source": "github-api /users/rtynbirf/repos (публичный срез канона): тел 96, архив 28",
  "code_source": {
   "repo": "rtynbirf/hologram",
   "path": "hologram.py",
@@ -16,8 +16,8 @@
  },
  "r": 3,
  "state": {
-  "root": "05393409d291731dbd910eddfe4e16fec33ece40a1f7596a123db6d32aaa96de",
-  "n": 95,
+  "root": "2686391b3e5aec799fc9150398f37ec4f66c5faaf7b7a876aee60b1b6d0f9c4d",
+  "n": 96,
   "storage": [
    ".github",
    "H-PE11-PHOENIX",
@@ -30,6 +30,7 @@
    "code",
    "combain-v2",
    "commons",
+   "dashboard",
    "disciplina-myshleniya",
    "dogovor",
    "domovoy-tweaker",
@@ -95,6 +96,7 @@
   "code",
   "combain-v2",
   "commons",
+  "dashboard",
   "disciplina-myshleniya",
   "dogovor",
   "domovoy-tweaker",
@@ -149,7 +151,7 @@
  "born": [],
  "already_ok": 0,
  "fails": [],
- "universe_json": "already_ok",
- "duration_s": 15.6,
- "generated_at": "2027-01-01T18:32:34Z"
+ "universe_json": "updated",
+ "duration_s": 15.2,
+ "generated_at": "2027-01-02T14:03:50Z"
 }
